@@ -1,88 +1,148 @@
 {
- "actualizat": "2026-11-21 20:30",
+ "actualizat": "2026-11-28 20:18",
  "surse": [
-  "https://24news.ro/liga-3-academica-recea-invinsa-categoric-la-dej/amp/",
-  "https://2mnews.ro/dej-complexul-de-inferioritate-academica-recea-a-pierdut-din-nou-cu-unirea-dej-la-scor-de-forfait-de-aceasta-data-in-deplasare/",
-  "https://www.monitorulcj.ro/sport/142060-victorie-pentru-unirea-dej-academica-recea-a-fost-invinsa-iar-de-alex-bourceanu",
-  "https://graiulsalajului.ro/scm-zalau-a-obtinut-a-saptea-victorie-si-a-revenit-pe-podiumul-ligii-a-iii-a-a-243050",
-  "https://www.magazinsalajean.ro/sport/victorie-la-cluj-zalauanii-par-ca-si-revin",
-  "https://dnews24.ro/liga-3-rezultatele-consemnate-in-etapa-a-14-a-din-seria-8/",
-  "https://www.bihon.ro/sport-local/s-au-anihilat-reciproc-transilvania-sport-academy-si-cs-bihorul-beius-n-au-gasit-drumul-spre-gol-5470305/",
-  "https://www.bihon.ro/sport-local/lotus-baile-felix-s-a-intors-cu-toate-punctele-de-la-tasnad-5470287/",
-  "https://dincolodesport.eu/s-a-incheiat-meciul-unirea-tasnad-lotus-baile-felix/",
-  "https://24news.ro/minaur-obtine-azi-o-victorie-importanta-cu-crisul-santandrei/amp/"
+  "https://2mnews.ro/victorie-categorica-in-deplasare-minaur-baia-mare-a-castigat-din-nou-cu-scor-de-forfait-la-dej-isi-pastreaza-pozitia-de-lider-si-se-pregateste-pentru-derbyul-seriei-cu-virusii-lu/",
+  "https://24news.ro/fotbal-cs-minaur-baia-mare-si-csm-sighetu-marmatiei-victorii-in-deplasare-in-liga-a-iii-a-academica-recea-a-revenit-spectaculos-de-la-0-2/amp/",
+  "https://www.graiul.ro/2026/11/27/sarabanda-de-goluri-in-jocurile-echipelor-maramuresene-in-etapa-15/",
+  "https://2mnews.ro/remontada-de-recea-o-nebunie-de-meci-academica-a-revenit-de-la-0-2-a-marcat-de-cinci-ori-in-38-de-minute-si-a-reintrat-in-cartile-play-off-ului/",
+  "https://2mnews.ro/au-oprit-sirul-infrangerilor-sighetenii-au-invins-lotus-baile-felix-in-deplasarea-de-la-sanmartin-si-au-urcat-un-loc-in-clasamentul-seriei/",
+  "https://www.bihon.ro/sport-local/infrangeri-in-liga-3-lotus-baile-felix-si-crisul-santandrei-au-pierdut-meciurile-jucate-in-etapa-a-15-a-5476410/",
+  "https://www.bihon.ro/sport-local/victorie-pentru-bihorul-beius-si-infrangere-la-scor-pentru-transilvania-sport-academy-in-etapa-a-15-a-din-liga-3-5476974/",
+  "https://dincolodesport.eu/s-a-incheiat-meciul-bihorul-beius-unirea-tasnad/",
+  "https://liga2.prosport.ro/liga-3/etapa-15-din-liga-3-25-de-meciuri-sunt-programate-astazi-dintre-lideri-doar-cs-drobeta-si-minaur-baia-mare-intra-la-joc-vineri-19408836",
+  "https://superscore.live/ro-RO/fotbal/competitii/liga-3/i5ry2e11"
  ],
  "clasament": [
   {
    "loc": 1,
    "echipa": "Minaur Baia Mare",
-   "meciuri": 14,
-   "pct": 35
+   "meciuri": 15,
+   "v": 12,
+   "e": 2,
+   "i": 1,
+   "gm": 43,
+   "gp": 9,
+   "pct": 38
   },
   {
    "loc": 2,
    "echipa": "Sănătatea Cluj",
-   "meciuri": 14,
-   "pct": 31
+   "meciuri": 15,
+   "v": 10,
+   "e": 4,
+   "i": 1,
+   "gm": 29,
+   "gp": 9,
+   "pct": 34
   },
   {
    "loc": 3,
    "echipa": "SCM Zalău",
-   "meciuri": 14,
-   "pct": 25
+   "meciuri": 15,
+   "v": 8,
+   "e": 4,
+   "i": 3,
+   "gm": 36,
+   "gp": 15,
+   "pct": 28
   },
   {
    "loc": 4,
-   "echipa": "Crișul Sântandrei",
-   "meciuri": 14,
+   "echipa": "Academica Recea",
+   "meciuri": 15,
+   "v": 8,
+   "e": 0,
+   "i": 7,
+   "gm": 34,
+   "gp": 32,
    "pct": 24
   },
   {
    "loc": 5,
-   "echipa": "Academica Recea",
-   "meciuri": 14,
-   "pct": 21
+   "echipa": "Crișul Sântandrei",
+   "meciuri": 15,
+   "v": 7,
+   "e": 3,
+   "i": 5,
+   "gm": 23,
+   "gp": 19,
+   "pct": 24
   },
   {
    "loc": 6,
-   "echipa": "Lotus Băile Felix",
-   "meciuri": 14,
-   "pct": 19
+   "echipa": "CSM Sighetu Marmației",
+   "meciuri": 15,
+   "v": 6,
+   "e": 3,
+   "i": 6,
+   "gm": 26,
+   "gp": 23,
+   "pct": 21
   },
   {
    "loc": 7,
-   "echipa": "CSM Sighetu Marmației",
-   "meciuri": 14,
-   "pct": 18
+   "echipa": "Bihorul Beiuș",
+   "meciuri": 15,
+   "v": 5,
+   "e": 6,
+   "i": 4,
+   "gm": 15,
+   "gp": 17,
+   "pct": 21
   },
   {
    "loc": 8,
-   "echipa": "Bihorul Beiuș",
-   "meciuri": 14,
-   "pct": 18
+   "echipa": "Lotus Băile Felix",
+   "meciuri": 15,
+   "v": 5,
+   "e": 4,
+   "i": 6,
+   "gm": 26,
+   "gp": 26,
+   "pct": 19
   },
   {
    "loc": 9,
    "echipa": "Viitorul Cluj",
-   "meciuri": 14,
+   "meciuri": 15,
+   "v": 4,
+   "e": 4,
+   "i": 7,
+   "gm": 27,
+   "gp": 29,
    "pct": 16
   },
   {
    "loc": 10,
    "echipa": "Unirea Dej",
-   "meciuri": 14,
+   "meciuri": 15,
+   "v": 3,
+   "e": 2,
+   "i": 10,
+   "gm": 10,
+   "gp": 25,
    "pct": 11
   },
   {
    "loc": 11,
    "echipa": "Unirea Tășnad",
-   "meciuri": 14,
+   "meciuri": 15,
+   "v": 2,
+   "e": 5,
+   "i": 8,
+   "gm": 11,
+   "gp": 33,
    "pct": 11
   },
   {
    "loc": 12,
    "echipa": "Transilvania Sport Academy",
-   "meciuri": 14,
+   "meciuri": 15,
+   "v": 0,
+   "e": 3,
+   "i": 12,
+   "gm": 10,
+   "gp": 53,
    "pct": 3
   }
  ],
@@ -467,7 +527,30 @@
    "runda": "15",
    "gazde": "Unirea Dej",
    "oaspeti": "Minaur Baia Mare",
-   "scor": null
+   "scor": [
+    0,
+    3
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": [
+     {
+      "nume": "Stănescu",
+      "minut": "75",
+      "tip": ""
+     },
+     {
+      "nume": "Șandru",
+      "minut": "86",
+      "tip": ""
+     },
+     {
+      "nume": "Mercioiu",
+      "minut": "88",
+      "tip": ""
+     }
+    ]
+   }
   },
   {
    "id": "s8r15b",
@@ -475,7 +558,51 @@
    "runda": "15",
    "gazde": "Academica Recea",
    "oaspeti": "Viitorul Cluj",
-   "scor": null
+   "scor": [
+    5,
+    2
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Simion",
+      "minut": "54",
+      "tip": ""
+     },
+     {
+      "nume": "A. Mărieș",
+      "minut": "61",
+      "tip": ""
+     },
+     {
+      "nume": "Milandru",
+      "minut": "79",
+      "tip": "autogol"
+     },
+     {
+      "nume": "A. Mărieș",
+      "minut": "84",
+      "tip": ""
+     },
+     {
+      "nume": "Ghiță",
+      "minut": "90+2",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Dinu",
+      "minut": "21",
+      "tip": ""
+     },
+     {
+      "nume": "Chiș",
+      "minut": "41",
+      "tip": ""
+     }
+    ]
+   }
   },
   {
    "id": "s8r15c",
@@ -483,7 +610,46 @@
    "runda": "15",
    "gazde": "Lotus Băile Felix",
    "oaspeti": "CSM Sighetu Marmației",
-   "scor": null
+   "scor": [
+    2,
+    4
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Hosu",
+      "minut": "10",
+      "tip": "penalty"
+     },
+     {
+      "nume": "Sala",
+      "minut": "45",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "R. Mărieș",
+      "minut": "18",
+      "tip": "penalty"
+     },
+     {
+      "nume": "Gherasim",
+      "minut": "44",
+      "tip": ""
+     },
+     {
+      "nume": "Makongo",
+      "minut": "59",
+      "tip": ""
+     },
+     {
+      "nume": "Oltean",
+      "minut": "83",
+      "tip": ""
+     }
+    ]
+   }
   },
   {
    "id": "s8r15d",
@@ -491,7 +657,20 @@
    "runda": "15",
    "gazde": "Sănătatea Cluj",
    "oaspeti": "Crișul Sântandrei",
-   "scor": null
+   "scor": [
+    1,
+    0
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Fofana",
+      "minut": "",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
   },
   {
    "id": "s8r15e",
@@ -499,7 +678,36 @@
    "runda": "15",
    "gazde": "Bihorul Beiuș",
    "oaspeti": "Unirea Tășnad",
-   "scor": null
+   "scor": [
+    3,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Mocuța",
+      "minut": "11",
+      "tip": ""
+     },
+     {
+      "nume": "Maghiar",
+      "minut": "63",
+      "tip": ""
+     },
+     {
+      "nume": "Matiuța",
+      "minut": "88",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Matei",
+      "minut": "84",
+      "tip": ""
+     }
+    ]
+   }
   },
   {
    "id": "s8r15f",
@@ -507,6 +715,102 @@
    "runda": "15",
    "gazde": "SCM Zalău",
    "oaspeti": "Transilvania Sport Academy",
+   "scor": [
+    8,
+    0
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Fils Ndoh",
+      "minut": "12",
+      "tip": ""
+     },
+     {
+      "nume": "Neag",
+      "minut": "17",
+      "tip": ""
+     },
+     {
+      "nume": "Neag",
+      "minut": "23",
+      "tip": ""
+     },
+     {
+      "nume": "Danale",
+      "minut": "37",
+      "tip": ""
+     },
+     {
+      "nume": "D. Pop",
+      "minut": "55",
+      "tip": ""
+     },
+     {
+      "nume": "Frențiu",
+      "minut": "66",
+      "tip": ""
+     },
+     {
+      "nume": "Amasihohu",
+      "minut": "76",
+      "tip": ""
+     },
+     {
+      "nume": "Costea",
+      "minut": "78",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s8r16a",
+   "data": "2026-12-04T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Viitorul Cluj",
+   "oaspeti": "Unirea Dej",
+   "scor": null
+  },
+  {
+   "id": "s8r16b",
+   "data": "2026-12-04T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Crișul Sântandrei",
+   "oaspeti": "Lotus Băile Felix",
+   "scor": null
+  },
+  {
+   "id": "s8r16c",
+   "data": "2026-12-04T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Unirea Tășnad",
+   "oaspeti": "SCM Zalău",
+   "scor": null
+  },
+  {
+   "id": "s8r16d",
+   "data": "2026-12-05T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Transilvania Sport Academy",
+   "oaspeti": "Academica Recea",
+   "scor": null
+  },
+  {
+   "id": "s8r16e",
+   "data": "2026-12-05T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Minaur Baia Mare",
+   "oaspeti": "Sănătatea Cluj",
+   "scor": null
+  },
+  {
+   "id": "s8r16f",
+   "data": "2026-12-05T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "CSM Sighetu Marmației",
+   "oaspeti": "Bihorul Beiuș",
    "scor": null
   }
  ]
