@@ -1,109 +1,149 @@
 {
- "actualizat": "2026-11-21 20:15",
+ "actualizat": "2026-11-28 20:10",
  "surse": [
+  "https://superscore.live/ro-RO/fotbal/competitii/liga-3/i5ry2e11",
+  "https://liga2.prosport.ro/liga-3/etapa-15-din-liga-3-25-de-meciuri-sunt-programate-astazi-dintre-lideri-doar-cs-drobeta-si-minaur-baia-mare-intra-la-joc-vineri-19408836",
   "https://liga2.prosport.ro/liga-3/etapa-14-din-liga-3-primul-meci-al-zilei-se-disputa-acum-altele-19-incep-la-ora-1400-doar-doua-echipe-sunt-neinvinse-in-acest-sezon-19407947",
-  "https://liga2.prosport.ro/liga-3-clasament",
-  "https://www.gorjonline.ro/csm-targu-jiu-remiza-pe-teren-propriu-cu-pausesti-otasau-scor-1-1/",
-  "https://gazetaoltului.ro/sport/1-academica-bals-a-spulberat-petrolul-hartiesti-victorie-cu-7-0/",
-  "https://www.gazetanoua.ro/academica-bals-a-defilat-la-colonesti-7-0-cu-petrolul-hartiesti.html",
-  "https://www.gazetanoua.ro/oltul-curtisoara-infrangere-pe-terenul-celor-de-la-universitatea-craiova-ii.html",
-  "https://newsflux.ro/oltul-curtisoara-infrangere-usturatoare-in-deplasarea-de-la-universitatea-craiova-ii/"
+  "https://igj.ro/sport/echipa-de-fotbal-csm-targu-jiu-a-fost-invinsa-de-liderul-cs-drobeta-turnu-severin-cu-4-2.html",
+  "https://www.zvj.ro/articole-74824-Minerii+din+Lupeni+++i+au+luat+revan++a.html",
+  "https://gazetaoltului.ro/sport/oltul-curtisoara-umilita-la-filiasi-dan-ignat-isi-pierde-rabdarea/",
+  "https://gazetaoltului.ro/sport/academica-bals-de-neoprit-cinci-goluri-in-poarta-unirii-bascov/",
+  "https://newsflux.ro/academica-bals-serie-pozitiva-de-cinci-meciuri-victorie-la-scor-cu-unirea-bascov-oltul-curtisoara-o-noua-infrangere-drastica/",
+  "https://www.gazetanoua.ro/academica-bals-al-cincilea-rezultat-pozitiv-consecutiv-victorie-clara-cu-unirea-bascov.html",
+  "https://arges-sport.ro/aro-remiza-cu-medias-unirea-bascov-pierde-la-curtisoara/",
+  "https://arges-sport.ro/unirea-bascov-si-aro-campulung-invinse-in-etapa-a-14-a/"
  ],
  "clasament": [
   {
    "loc": 1,
    "echipa": "CS Drobeta Turnu Severin",
-   "meciuri": 13,
-   "gm": 33,
+   "meciuri": 15,
+   "v": 11,
+   "e": 3,
+   "i": 1,
+   "gm": 38,
+   "gp": 11,
+   "pct": 36
+  },
+  {
+   "loc": 2,
+   "echipa": "Minerul Lupeni",
+   "meciuri": 15,
+   "v": 10,
+   "e": 2,
+   "i": 3,
+   "gm": 24,
    "gp": 8,
    "pct": 32
   },
   {
-   "loc": 2,
-   "echipa": "CSM Târgu Jiu",
-   "meciuri": 14,
-   "gm": 24,
-   "gp": 13,
-   "pct": 28
-  },
-  {
    "loc": 3,
-   "echipa": "Minerul Lupeni",
-   "meciuri": 13,
-   "gm": 20,
-   "gp": 8,
-   "pct": 26
+   "echipa": "CSM Târgu Jiu",
+   "meciuri": 15,
+   "v": 8,
+   "e": 4,
+   "i": 3,
+   "gm": 26,
+   "gp": 17,
+   "pct": 28
   },
   {
    "loc": 4,
    "echipa": "Universitatea Craiova 2",
-   "meciuri": 14,
-   "gm": 23,
+   "meciuri": 15,
+   "v": 7,
+   "e": 5,
+   "i": 3,
+   "gm": 24,
    "gp": 13,
-   "pct": 23
+   "pct": 26
   },
   {
    "loc": 5,
    "echipa": "Jiul Petroșani",
-   "meciuri": 13,
-   "gm": 18,
-   "gp": 16,
-   "pct": 21
+   "meciuri": 15,
+   "v": 6,
+   "e": 4,
+   "i": 5,
+   "gm": 19,
+   "gp": 18,
+   "pct": 22
   },
   {
    "loc": 6,
    "echipa": "Oltul Curtișoara",
-   "meciuri": 14,
-   "gm": 22,
-   "gp": 26,
+   "meciuri": 15,
+   "v": 7,
+   "e": 0,
+   "i": 8,
+   "gm": 23,
+   "gp": 30,
    "pct": 21
   },
   {
    "loc": 7,
    "echipa": "FC Păușești Otăsău",
-   "meciuri": 14,
-   "gm": 18,
-   "gp": 18,
+   "meciuri": 15,
+   "v": 4,
+   "e": 7,
+   "i": 4,
+   "gm": 20,
+   "gp": 22,
    "pct": 19
   },
   {
    "loc": 8,
-   "echipa": "ACSO Filiași",
-   "meciuri": 13,
-   "gm": 18,
-   "gp": 20,
-   "pct": 15
+   "echipa": "Vulturii Fărcășești",
+   "meciuri": 15,
+   "v": 5,
+   "e": 3,
+   "i": 7,
+   "gm": 24,
+   "gp": 23,
+   "pct": 18
   },
   {
    "loc": 9,
-   "echipa": "Unirea Bascov",
-   "meciuri": 13,
-   "gm": 18,
-   "gp": 21,
-   "pct": 15
+   "echipa": "ACSO Filiași",
+   "meciuri": 15,
+   "v": 5,
+   "e": 3,
+   "i": 7,
+   "gm": 23,
+   "gp": 24,
+   "pct": 18
   },
   {
    "loc": 10,
    "echipa": "Academica Balș",
-   "meciuri": 14,
-   "gm": 21,
-   "gp": 18,
-   "pct": 13
+   "meciuri": 15,
+   "v": 4,
+   "e": 4,
+   "i": 7,
+   "gm": 26,
+   "gp": 20,
+   "pct": 16
   },
   {
    "loc": 11,
-   "echipa": "Vulturii Fărcășești",
-   "meciuri": 13,
-   "gm": 17,
-   "gp": 20,
-   "pct": 12
+   "echipa": "Unirea Bascov",
+   "meciuri": 15,
+   "v": 4,
+   "e": 3,
+   "i": 8,
+   "gm": 20,
+   "gp": 29,
+   "pct": 15
   },
   {
    "loc": 12,
    "echipa": "Petrolul Hârtiești",
-   "meciuri": 14,
+   "meciuri": 15,
+   "v": 0,
+   "e": 0,
+   "i": 15,
    "gm": 6,
-   "gp": 57,
+   "gp": 58,
    "pct": 0
   }
  ],
@@ -307,7 +347,30 @@
    "runda": "14",
    "gazde": "Unirea Bascov",
    "oaspeti": "Minerul Lupeni",
-   "scor": null
+   "scor": [
+    0,
+    3
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": [
+     {
+      "nume": "Alexe",
+      "minut": "29",
+      "tip": ""
+     },
+     {
+      "nume": "Blaj",
+      "minut": "65",
+      "tip": ""
+     },
+     {
+      "nume": "Tiganj",
+      "minut": "89",
+      "tip": ""
+     }
+    ]
+   }
   },
   {
    "id": "s6r14b",
@@ -393,7 +456,10 @@
    "runda": "14",
    "gazde": "Vulturii Fărcășești",
    "oaspeti": "ACSO Filiași",
-   "scor": null
+   "scor": [
+    3,
+    1
+   ]
   },
   {
    "id": "s6r14e",
@@ -412,7 +478,10 @@
    "runda": "14",
    "gazde": "Jiul Petroșani",
    "oaspeti": "CS Drobeta Turnu Severin",
-   "scor": null
+   "scor": [
+    1,
+    1
+   ]
   },
   {
    "id": "s6r15a",
@@ -420,6 +489,198 @@
    "runda": "15",
    "gazde": "Academica Balș",
    "oaspeti": "Unirea Bascov",
+   "scor": [
+    5,
+    2
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Militaru",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Uwadiegwu",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Uwadiegwu",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Matei",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Moise",
+      "minut": "",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s6r15b",
+   "data": "2026-11-27T14:00:00+02:00",
+   "runda": "15",
+   "gazde": "CS Drobeta Turnu Severin",
+   "oaspeti": "CSM Târgu Jiu",
+   "scor": [
+    4,
+    2
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": [
+     {
+      "nume": "Bucur",
+      "minut": "30",
+      "tip": ""
+     },
+     {
+      "nume": "Lupuleț",
+      "minut": "79",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s6r15c",
+   "data": "2026-11-27T14:00:00+02:00",
+   "runda": "15",
+   "gazde": "ACSO Filiași",
+   "oaspeti": "Oltul Curtișoara",
+   "scor": [
+    4,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Baidoo",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Purcaru",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Baidoo",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Eshun",
+      "minut": "45",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Șofaru",
+      "minut": "",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s6r15d",
+   "data": "2026-11-27T14:00:00+02:00",
+   "runda": "15",
+   "gazde": "Petrolul Hârtiești",
+   "oaspeti": "Universitatea Craiova 2",
+   "scor": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "s6r15e",
+   "data": "2026-11-28T14:00:00+02:00",
+   "runda": "15",
+   "gazde": "Minerul Lupeni",
+   "oaspeti": "Jiul Petroșani",
+   "scor": [
+    1,
+    0
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Tiganj",
+      "minut": "14",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s6r15f",
+   "data": "2026-11-28T14:00:00+02:00",
+   "runda": "15",
+   "gazde": "FC Păușești Otăsău",
+   "oaspeti": "Vulturii Fărcășești",
+   "scor": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "s6r16a",
+   "data": "2026-12-04T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Unirea Bascov",
+   "oaspeti": "Petrolul Hârtiești",
+   "scor": null
+  },
+  {
+   "id": "s6r16b",
+   "data": "2026-12-04T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Oltul Curtișoara",
+   "oaspeti": "FC Păușești Otăsău",
+   "scor": null
+  },
+  {
+   "id": "s6r16c",
+   "data": "2026-12-05T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Vulturii Fărcășești",
+   "oaspeti": "CS Drobeta Turnu Severin",
+   "scor": null
+  },
+  {
+   "id": "s6r16d",
+   "data": "2026-12-05T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Universitatea Craiova 2",
+   "oaspeti": "ACSO Filiași",
+   "scor": null
+  },
+  {
+   "id": "s6r16e",
+   "data": "2026-12-05T14:00:00+02:00",
+   "runda": "16",
+   "gazde": "Jiul Petroșani",
+   "oaspeti": "Academica Balș",
+   "scor": null
+  },
+  {
+   "id": "s6r16f",
+   "data": "2026-12-05T17:00:00+02:00",
+   "runda": "16",
+   "gazde": "CSM Târgu Jiu",
+   "oaspeti": "Minerul Lupeni",
    "scor": null
   }
  ]
