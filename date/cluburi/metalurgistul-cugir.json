@@ -1,0 +1,206 @@
+{
+ "nume": "Metalurgistul Cugir",
+ "oras": "Cugir",
+ "fondat": 1939,
+ "stadion": {
+  "nume": "Arena Cugir",
+  "capacitate": 4000,
+  "maps": "https://maps.google.com/?q=Arena+Cugir"
+ },
+ "antrenor": {
+  "nume": "Vitinha"
+ },
+ "lot": [
+  {
+   "nume": "Rareș Pop",
+   "post": "portar",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ianis Herlea",
+   "post": "portar",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Avram",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "George Tăban",
+   "post": "fundas",
+   "varsta": 38,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ionuț Balaur",
+   "post": "fundas",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sebastian Itu",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "George Mâlnă",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Marius Sebaș",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "George Andriuc",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Wilson Igwe",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nume": "Marius Neagu",
+   "post": "fundas",
+   "varsta": 40,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Dorian Todoran",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eduard Renţa",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Igor Lyubashov",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "Ucraina"
+  },
+  {
+   "nume": "Mihai Butnariu",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ciprian Selagea",
+   "post": "mijlocas",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cristian Cocan",
+   "post": "mijlocas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "George Goronea",
+   "post": "mijlocas",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mihai Udrea",
+   "post": "mijlocas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Philip Pahone",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tudor Șaucă",
+   "post": "mijlocas",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Iosif",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alex Kiraly",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cătălin Bugnar",
+   "post": "mijlocas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Paul Păcurar",
+   "post": "mijlocas",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Minteuan",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Bugnariu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florin Bura",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Cristea",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Adam",
+   "post": "atacant",
+   "varsta": 17,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/7/73/Metalurgistul_Cugir_logo.png",
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/cf-metalurgistul-cugir-1939/kader/verein/41365/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/cf-metalurgistul-cugir-1939/mitarbeiter/verein/41365",
+  "https://www.transfermarkt.com/cf-metalurgistul-cugir-1939/startseite/verein/41365",
+  "https://www.cugirinfo.ro/vitinha-dupa-infrangerea-metalurgistului-cugir-la-alba-iulia-nu-ne-am-ridicat-deloc-la-nivelul-asteptarilor-44405.html",
+  "https://www.cugirinfo.ro/ros-albastrii-a-doua-infrangere-consecutiva-din-mandatul-lui-vitinha-metalurgistul-cugir-csc-ghiroda-si-giarmata-vii-0-3-0-3-44256.html",
+  "https://en.wikipedia.org/wiki/CS_Metalurgistul_Cugir",
+  "https://ro.wikipedia.org/wiki/CS_Metalurgistul_Cugir"
+ ]
+}

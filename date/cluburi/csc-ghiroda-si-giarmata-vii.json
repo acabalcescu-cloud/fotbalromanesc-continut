@@ -1,0 +1,194 @@
+{
+ "nume": "CSC Ghiroda și Giarmata Vii",
+ "oras": "Ghiroda",
+ "fondat": 2010,
+ "stadion": {
+  "nume": "Emilian Pavel",
+  "maps": "https://maps.google.com/?q=Stadionul+Emilian+Pavel+Ghiroda"
+ },
+ "antrenor": {
+  "nume": "Cristian Gălan"
+ },
+ "lot": [
+  {
+   "nume": "David Flonta",
+   "post": "portar",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 29,
+   "nume": "Caius Ciublea",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cristian Bocșan",
+   "post": "fundas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Sabău",
+   "post": "fundas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Roșu",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sergiu Stămorean",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ovidiu Imbroane",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Șteta",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Ilie",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cosmin Mancas",
+   "post": "fundas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Pop",
+   "post": "mijlocas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Lixandru",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Trandu",
+   "post": "mijlocas",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Stoi",
+   "post": "mijlocas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Ciurel",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Gulei",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Denis Bud",
+   "post": "mijlocas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 14,
+   "nume": "Alessandro Vaccari",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ștefan Miclăuș",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Darius Buia",
+   "post": "mijlocas",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Petrișor Jichici",
+   "post": "mijlocas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Ardel",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Munteanu",
+   "post": "atacant",
+   "varsta": 39,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Călin Ciobanu",
+   "post": "atacant",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Dragan Paulevici",
+   "post": "atacant",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Cionvică",
+   "post": "atacant",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexander Heim",
+   "post": "atacant",
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Purlea",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/6/64/CSC_Ghiroda_logo.png",
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/csc-ghiroda-si-giarmata-vii/kader/verein/68958/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/csc-ghiroda-si-giarmata-vii/mitarbeiter/verein/68958",
+  "https://www.transfermarkt.com/csc-ghiroda-si-giarmata-vii/startseite/verein/68958",
+  "https://www.cugirinfo.ro/ros-albastrii-a-doua-infrangere-consecutiva-din-mandatul-lui-vitinha-metalurgistul-cugir-csc-ghiroda-si-giarmata-vii-0-3-0-3-44256.html",
+  "https://sporttim.ro/fotbal/foto-ardel-ii-are-clienti-pe-cei-din-alba-si-spulbera-seria-de-9-succese-a-liderului-1-1-la-ghiroda-cu-csm-unirea-comunal-tot-egal-municipalului",
+  "https://en.wikipedia.org/wiki/CSC_Ghiroda",
+  "https://ro.wikipedia.org/wiki/CSC_Ghiroda"
+ ]
+}

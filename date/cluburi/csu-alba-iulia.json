@@ -1,0 +1,196 @@
+{
+ "nume": "CSU Alba Iulia",
+ "oras": "Alba Iulia",
+ "fondat": 2018,
+ "site": "https://csualbaiulia.ro/",
+ "antrenor": {
+  "nume": "Mihai Manea"
+ },
+ "lot": [
+  {
+   "nume": "Răzvan Pauletti",
+   "post": "portar",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cristian Dreghiciu",
+   "post": "portar",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Rareș Popa",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Antonio Dobrin",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Petrișor Gabor",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Dan Lupșa",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Pop",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Anghel Lăcătuș",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eusebiu Maghiari",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tudor Man",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Darius Trifu",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Denis Matiș",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Rareș Stanciu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Nistor",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sorin Vancea",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eduard Vlad",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Marco Lingurar",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Simon Pîrv",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Liviu Gheoghiu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mihai Păcurar",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Daniel Trișcă Sălăgean",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sergiu Velțan",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Riyad Adawi",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "Palestina"
+  },
+  {
+   "nume": "Dorin Rusu",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Tamaș",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cosmin Rădoi",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Roberto Pandor",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Patrick Cociș",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 9,
+   "nume": "Darius Stănilă",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/9/9c/CSU_Alba_Iulia_logo.png",
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/csu-alba-iulia/kader/verein/72298/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/csu-alba-iulia/mitarbeiter/verein/72298",
+  "https://www.transfermarkt.com/csu-alba-iulia/startseite/verein/72298",
+  "https://ziarulunirea.ro/csm-deva-cs-universitar-alba-iulia-4-2-2-0-in-liga-3-dubla-a-albaiulianului-andrei-rosu-impotriva-fostei-echipe-1021085/",
+  "https://www.politehnicatimisoara.com/stiri/poli-2-remiza-la-micesti-cu-cs-universitar-alba-iulia",
+  "https://en.wikipedia.org/wiki/CSU_Alba_Iulia_(football)"
+ ]
+}

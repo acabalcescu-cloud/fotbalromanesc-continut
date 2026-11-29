@@ -1,0 +1,167 @@
+{
+ "nume": "CSM Deva",
+ "oras": "Deva",
+ "stadion": {
+  "nume": "Cetate",
+  "maps": "https://maps.google.com/?q=Stadionul+Cetate+Deva"
+ },
+ "antrenor": {
+  "nume": "Ciprian Luca"
+ },
+ "lot": [
+  {
+   "nume": "Andrei Raț",
+   "post": "portar",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Darius Roman",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Ciucurescu",
+   "post": "fundas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabór Juhos",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Doboș",
+   "post": "fundas",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Circov",
+   "post": "fundas",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Vișan",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Dragoș Popa",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Roland Kelemen",
+   "post": "fundas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Denis Negrilă",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Liviu Herci",
+   "post": "mijlocas",
+   "varsta": 34,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Marinca",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Chițimia",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Juncan",
+   "post": "mijlocas",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Joel Goly",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "Coasta de Fildeș"
+  },
+  {
+   "nume": "Attila Győrfi",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Roșu",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Toma",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Lion Elekes",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Timotei Bacrău",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Aurel June",
+   "post": "atacant",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Clemeniuc",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Paul Lechintan",
+   "post": "atacant",
+   "varsta": 16,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Silviu Mureșan",
+   "post": "atacant",
+   "varsta": 35,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/5/5e/CSM_Deva_logo.png",
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/csm-deva/kader/verein/32419/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/csm-deva/mitarbeiter/verein/32419",
+  "https://www.transfermarkt.com/csm-deva/startseite/verein/32419",
+  "https://ziarulunirea.ro/csm-deva-cs-universitar-alba-iulia-4-2-2-0-in-liga-3-dubla-a-albaiulianului-andrei-rosu-impotriva-fostei-echipe-1021085/",
+  "https://www.zvj.ro/articole-74810-Pentru+duelul+cu+Universitar+Alba+Iulia++CSM+Deva+revine+pe+Stadionul+Cetate.html",
+  "https://en.wikipedia.org/wiki/CSM_Deva"
+ ]
+}

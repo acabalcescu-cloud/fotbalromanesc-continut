@@ -1,0 +1,217 @@
+{
+ "nume": "CSM Unirea Alba Iulia",
+ "oras": "Alba Iulia",
+ "stadion": {
+  "nume": "Cetate",
+  "capacitate": 18000,
+  "maps": "https://maps.google.com/?q=Stadionul+Cetate+Alba+Iulia"
+ },
+ "antrenor": {
+  "nume": "Cristian Pustai",
+  "nationalitate": "România",
+  "varsta": 59
+ },
+ "lot": [
+  {
+   "nume": "Răzvan Cutean",
+   "post": "portar",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Avram",
+   "post": "portar",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Antonio Fufezan",
+   "post": "portar",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Marian Manea",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Misarăș",
+   "post": "fundas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tudor Vomir",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Abdoulaye Niakaté",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "Coasta de Fildeș"
+  },
+  {
+   "nume": "Alexandru Ondreykovicz",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Giurgiu",
+   "post": "fundas",
+   "varsta": 34,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Datcu",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Amine Ghazoini",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "Maroc"
+  },
+  {
+   "nume": "Mario Salka",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Dănuț Covaci",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Jurj",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Marius Chindriș",
+   "post": "mijlocas",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Tonini",
+   "post": "mijlocas",
+   "varsta": 30,
+   "nationalitate": "Brazilia"
+  },
+  {
+   "nume": "Mircea Donca",
+   "post": "mijlocas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Prejmerean",
+   "post": "mijlocas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Paul Chiorean",
+   "post": "mijlocas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eduard Moga",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Vaida",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Victor Oluwadare",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nr": 26,
+   "nume": "William Cordeiro",
+   "post": "atacant",
+   "varsta": 33,
+   "nationalitate": "Brazilia"
+  },
+  {
+   "nume": "Cristian Silvăşan",
+   "post": "atacant",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Antonio Dumitru",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Anton",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Peter Amidu Acquah",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "Ghana"
+  },
+  {
+   "nume": "Claudiu Bălan",
+   "post": "atacant",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Kule Mbombo",
+   "post": "atacant",
+   "varsta": 30,
+   "nationalitate": "RD Congo"
+  },
+  {
+   "nume": "Darius Indrei",
+   "post": "atacant",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ștefan Glonț",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/ro/f/fa/CSM_Unirea_Alba_Iulia.png",
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/csm-unirea-alba-iulia/kader/verein/101586/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/csm-unirea-alba-iulia/mitarbeiter/verein/101586",
+  "https://www.transfermarkt.com/csm-unirea-alba-iulia/startseite/verein/101586",
+  "https://alba24.ro/derby-de-alba-in-liga-a-iii-a-csm-unirea-alba-iulia-cil-blaj-sambata-pe-cetate-liderul-vrea-revansa-1167157.html",
+  "https://www.albaiuliainfo.ro/cristian-pustai-dupa-victoria-unirii-alba-iulia-in-derby-ul-cu-metalurgistul-cugir-a-fost-un-meci-pe-care-l-am-dominat-de-la-inceput-pana-la-sfarsit-90108.html",
+  "https://www.cugirinfo.ro/vitinha-dupa-infrangerea-metalurgistului-cugir-la-alba-iulia-nu-ne-am-ridicat-deloc-la-nivelul-asteptarilor-44405.html",
+  "https://sporttim.ro/fotbal/foto-ardel-ii-are-clienti-pe-cei-din-alba-si-spulbera-seria-de-9-succese-a-liderului-1-1-la-ghiroda-cu-csm-unirea-comunal-tot-egal-municipalului",
+  "https://en.wikipedia.org/wiki/CSM_Unirea_Alba_Iulia",
+  "https://ro.wikipedia.org/wiki/CSM_Unirea_Alba_Iulia",
+  "https://en.wikipedia.org/wiki/Cristian_Pustai"
+ ]
+}
