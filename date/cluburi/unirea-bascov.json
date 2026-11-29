@@ -1,0 +1,230 @@
+{
+ "nume": "Unirea Bascov",
+ "oras": "Bascov",
+ "fondat": 2007,
+ "stadion": {
+  "nume": "Stadionul Comunal (Valea Ursului)",
+  "capacitate": 2000,
+  "maps": "https://maps.google.com/?q=Stadionul+Comunal+Valea+Ursului+Bascov"
+ },
+ "antrenor": {
+  "nume": "Marius Priseceanu",
+  "nationalitate": "România"
+ },
+ "lot": [
+  {
+   "nume": "Aurelian Păun",
+   "post": "portar",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Enachioiu",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Preda",
+   "post": "portar",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Willy Wagner",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eric Cismaru",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Dobre",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Antonio Petre",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Linte",
+   "post": "fundas",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Puică",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Amos Ichenria",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "Franța"
+  },
+  {
+   "nume": "Darius Stan",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Lambeanu",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Dumitrache",
+   "post": "fundas",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mihai Tanase",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ionuț Doinea",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Flavius Iosifescu",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Comănescu",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Javarro Ceder",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "Surinam"
+  },
+  {
+   "nume": "David Sîrbu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mihnea Ionică",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Dinoci",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Ionescu",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Octavian Staicu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Popescu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mădălin Govlej",
+   "post": "mijlocas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Dragoș Troană",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eduard Georgescu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Theodor Butoiu",
+   "post": "atacant",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ionuț Teodorescu",
+   "post": "atacant",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luca Ilie",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adelin Mircea",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Loren Băluță",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ciprian Pacuraru",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Prosper Romanus",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "Anglia"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/e/ef/ACS_Unirea_Bascov_logo.png",
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/unirea-bascov/kader/verein/73685/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/unirea-bascov/startseite/verein/73685",
+  "https://en.wikipedia.org/wiki/ACS_Unirea_Bascov",
+  "https://arges-sport.ro/unirea-bascov-si-aro-campulung-invinse-in-etapa-a-14-a/",
+  "https://arges-sport.ro/aro-remiza-cu-medias-unirea-bascov-pierde-la-curtisoara/",
+  "https://arges-sport.ro/al-patrulea-succes-al-sezonului-pentru-unirea-bascov/"
+ ]
+}

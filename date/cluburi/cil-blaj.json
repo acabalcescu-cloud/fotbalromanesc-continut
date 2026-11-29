@@ -1,0 +1,191 @@
+{
+ "nume": "CIL Blaj",
+ "oras": "Blaj",
+ "fondat": 1961,
+ "antrenor": {
+  "nume": "Daniel Tătar",
+  "nationalitate": "România",
+  "varsta": 39
+ },
+ "lot": [
+  {
+   "nume": "George Păduraru",
+   "post": "portar",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Checicheș",
+   "post": "portar",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Radu Damian",
+   "post": "portar",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Jica",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 14,
+   "nume": "Alex Băican",
+   "post": "fundas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sebastian Bran",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Radu",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Vereșmortean",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Daniel Tătar",
+   "post": "fundas",
+   "varsta": 39,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Ciumaș",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Vodă",
+   "post": "fundas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cătălin Pintea",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Valentin Boldea",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Cîșlariu-Câmpean",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Crivac",
+   "post": "mijlocas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ioan Macarie",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Buran",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Iacob Nistor",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Iulius Fleșer",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Gâțan",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mihai Drăgan",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cătălin Tineiu",
+   "post": "mijlocas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Pîntea",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Rareș Micu-Cristea",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Lungar",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cristian Roşca",
+   "post": "atacant",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ștefan Blănaru",
+   "post": "atacant",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Franco Gallini",
+   "post": "atacant",
+   "varsta": 26,
+   "nationalitate": "Argentina"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/f/fd/CS_CIL_Blaj.png",
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/cil-blaj/kader/verein/117693/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/cil-blaj/mitarbeiter/verein/117693",
+  "https://en.wikipedia.org/wiki/CS_CIL_Blaj",
+  "https://ziarulunirea.ro/foto-cil-blaj-nera-bogodinti-5-1-3-1-in-etapa-14-din-esalonul-tert-echipa-din-mica-roma-a-urcat-pe-podium-1019810/",
+  "https://ziarulunirea.ro/foto-viitorul-arad-cil-blaj-duel-incins-pentru-play-off-1021082/",
+  "https://alba24.ro/victorie-pentru-cil-blaj-cu-unirea-alba-iulia-la-primul-meci-pe-noul-stadion-din-tiur-1156701.html"
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "nume": "Vulturii Fărcășești",
+ "oras": "Fărcășești",
+ "fondat": 2017,
+ "site": "https://vulturiifarcasesti.com/",
+ "antrenor": {
+  "nume": "Daniel Bălașa",
+  "nationalitate": "România"
+ },
+ "lot": [
+  {
+   "nume": "Fabian Bălășoiu",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ionuț Buță",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Dănescu",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Oita",
+   "post": "fundas",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Voinescu",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tyrese Ikekpolor",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "Austria"
+  },
+  {
+   "nume": "James Asante",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "Ghana"
+  },
+  {
+   "nume": "David Ciopănoiu",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ahmad Abdullahi",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nume": "Nicolas Stăncălie",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Cărămidaru",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Valentino Caralicea",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florin Rotaru",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Oprișa",
+   "post": "mijlocas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Mainerici",
+   "post": "mijlocas",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Tănase",
+   "post": "mijlocas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Preoteasa",
+   "post": "mijlocas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Angel Ciutică",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Leonard Gheorghe",
+   "post": "mijlocas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vicenzo Foresti",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eduard Constantinescu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mădălin Șchiopu",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Thomas Ingin",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nume": "Florin Marica",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luis Scurtu",
+   "post": "mijlocas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Piţiche",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eusebiu Pîrvan",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Denis Marin",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Remus Trancă",
+   "post": "atacant",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Horațiu Peia",
+   "post": "atacant",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Vulpe",
+   "post": "atacant",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Ilie",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Popescu",
+   "post": "atacant",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Kusi Pandrous",
+   "post": "atacant",
+   "varsta": 25,
+   "nationalitate": "Ghana"
+  }
+ ],
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://vulturiifarcasesti.com/",
+  "https://vulturiifarcasesti.com/istorie/",
+  "https://vulturiifarcasesti.com/vulturii-farcasesti-castiga-cu-4-2-dupa-ce-au-fost-condusi-la-pauza-daniel-balasa-am-dominat-la-toate-capitolele/",
+  "https://www.transfermarkt.com/vulturii-farcasesti/kader/verein/120965/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/vulturii-farcasesti/mitarbeiter/verein/120965"
+ ]
+}

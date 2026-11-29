@@ -1,0 +1,152 @@
+{
+ "nume": "Petrolul Hârtiești",
+ "oras": "Hârtiești",
+ "fondat": 1986,
+ "lot": [
+  {
+   "nume": "Dragoș Horeboiu",
+   "post": "portar",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florin Bănuță",
+   "post": "portar",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Rareș Bădulescu",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 1,
+   "nume": "Iannis Drăghici-Mușat",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Teodor Peștișor",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ionuț Botă",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florin Anghel",
+   "post": "fundas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Antone",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ștefan Lungu",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Abdoulaye Fopalap",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "Camerun"
+  },
+  {
+   "nume": "Luis Bunel",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Constantin",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ștefănuț Buciu",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Pănoiu",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 7,
+   "nume": "Dragoș Tecuceanu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Antonio Stan",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Durdun",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Valdonne Abdou Hamidou",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "Franța"
+  },
+  {
+   "nr": 8,
+   "nume": "Codruț Turcin",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Malco Konlack",
+   "post": "atacant",
+   "varsta": 18,
+   "nationalitate": "Camerun"
+  },
+  {
+   "nume": "Denis Duțescu",
+   "post": "atacant",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Dalu",
+   "post": "atacant",
+   "varsta": 34,
+   "nationalitate": "România"
+  }
+ ],
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/petrolul-hartiesti/kader/verein/137646/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/petrolul-hartiesti/mitarbeiter/verein/137646",
+  "https://www.sport.ro/fotbal-intern/un-sat-cu-2-200-de-locuitori-are-echipa-in-liga-3-lotul-cuprinde-jucatori-cu-experienta-in-liga-1.html",
+  "https://liga2.prosport.ro/liga-4/petrolul-hartiesti-promovare-istorica-in-anul-in-care-implineste-40-de-ani-de-la-infiintare-19391678",
+  "https://arges-sport.ro/primele-goluri-pentru-petrolul-hartiesti-dar-fara-puncte-la-craiova/",
+  "https://arges-sport.ro/unirea-bascov-inca-o-remiza-hartiesti-ramane-fara-punct/",
+  "https://www.gazetanoua.ro/academica-bals-a-defilat-la-colonesti-7-0-cu-petrolul-hartiesti.html"
+ ]
+}

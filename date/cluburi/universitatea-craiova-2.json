@@ -1,0 +1,236 @@
+{
+ "nume": "Universitatea Craiova 2",
+ "oras": "Craiova",
+ "fondat": 2014,
+ "stadion": {
+  "nume": "Stadionul Jane Nițulescu (Parc), Caracal",
+  "capacitate": 11500,
+  "maps": "https://maps.google.com/?q=Stadionul+Parc+Caracal"
+ },
+ "antrenor": {
+  "nume": "Pedro Lomba",
+  "nationalitate": "Portugalia"
+ },
+ "lot": [
+  {
+   "nume": "Rafael Vlăsceanu",
+   "post": "portar",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 38,
+   "nume": "Matei Goga",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Stuparu",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 33,
+   "nume": "Alexandru Glodean",
+   "post": "portar",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Lazar Martinovic",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "Muntenegru"
+  },
+  {
+   "nume": "Raul Suciu",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Matthias Mal",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Loghin",
+   "post": "fundas",
+   "varsta": 16,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 6,
+   "nume": "Roberto Gîrgel",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Pichiu",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Rareș Ecobici",
+   "post": "fundas",
+   "varsta": 16,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Nițuică",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 21,
+   "nume": "Eduard Amariei",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 8,
+   "nume": "David Sala",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 14,
+   "nume": "Mario Roman",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Daniel Motîntău",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Marius Zorzoliu",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 21,
+   "nume": "Robert Chifa",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sebastian Șerban",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Patrik Rădulescu",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 17,
+   "nume": "Eduard Domnu",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 25,
+   "nume": "Alexandru Iamandache",
+   "post": "atacant",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luca Văduva",
+   "post": "atacant",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 17,
+   "nume": "Eric Călugărescu",
+   "post": "atacant",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 22,
+   "nume": "Ianis Gorgotă",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 28,
+   "nume": "João Andrade",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "Brazilia"
+  },
+  {
+   "nume": "Cosmin Stana",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Denys Muntean",
+   "post": "atacant",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 22,
+   "nume": "David Barbu",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Iovan",
+   "post": "atacant",
+   "varsta": 16,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 9,
+   "nume": "Teodor Luță",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 27,
+   "nume": "Mihai Ninaci",
+   "post": "atacant",
+   "varsta": 18,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/thumb/0/02/CS_Universitatea_Craiova_logo.svg/330px-CS_Universitatea_Craiova_logo.svg.png",
+ "actualizat": "2026-11-29",
+ "surse": [
+  "https://www.transfermarkt.com/cs-u-craiova-ii/kader/verein/43912/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/cs-u-craiova-ii/mitarbeiter/verein/43912",
+  "https://www.transfermarkt.com/cs-u-craiova-ii/startseite/verein/43912",
+  "https://en.wikipedia.org/wiki/CS_Universitatea_II_Craiova",
+  "https://en.wikipedia.org/wiki/Parc_Stadium_(Caracal)",
+  "https://www.sport.ro/stiri/stadionul-parc-din-caracal-isi-schimba-numele-in-jane-nitulescu-fost-jucator-decedat-la-inceputul-anului.html",
+  "https://arges-sport.ro/unirea-bascov-egal-in-deplasare-cu-satelitul-universitatii-craiova-petrolul-hartiesti-pierde-din-nou/",
+  "https://arges-sport.ro/primele-goluri-pentru-petrolul-hartiesti-dar-fara-puncte-la-craiova/",
+  "https://www.sport.ro/fotbal-intern/catalin-gaman-central-in-craiova-la-nici-12-ore-dupa-fc-arges-farul-echipa-a-doua-a-universitatii-fara-victorie-de-la-venirea-portughezului-pedro-lomba.html"
+ ]
+}
