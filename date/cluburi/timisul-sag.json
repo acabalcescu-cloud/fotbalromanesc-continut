@@ -1,0 +1,204 @@
+{
+ "nume": "Timișul Șag",
+ "oras": "Șag",
+ "stadion": {
+  "nume": "Comunal",
+  "capacitate": 1000,
+  "maps": "https://maps.google.com/?q=Stadionul+Comunal+Sag+Timis"
+ },
+ "antrenor": {
+  "nume": "Iulian Muntean"
+ },
+ "lot": [
+  {
+   "nume": "Octavian Mosoarcă",
+   "post": "portar",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florin Antonescu",
+   "post": "portar",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tudor Ciocan",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Zoltán Fóris",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Hora",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Harald Fridrich",
+   "post": "fundas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Nicolescu",
+   "post": "fundas",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tudor Moțiu",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Bain",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mircea Stupu",
+   "post": "fundas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Rosuș",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Băluțoiu",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cătălin Ureche",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Angelo Radu",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mădălin Sturzu",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tudor Lungu",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Olaru",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ovidiu Radu",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Petre Ivanovici",
+   "post": "mijlocas",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Chistrugă",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "Republica Moldova"
+  },
+  {
+   "nume": "Sebastian Velcotă",
+   "post": "mijlocas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Denis Boariu",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Petru Cataniciu",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 11,
+   "nume": "Casian Chiorean",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Yahaya Saleh",
+   "post": "atacant",
+   "varsta": 27,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nume": "Adrian Zaluschi",
+   "post": "atacant",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Făgărășanu",
+   "post": "atacant",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Bădăuță",
+   "post": "atacant",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sorin Avramescu",
+   "post": "atacant",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sergiu Marișescu",
+   "post": "atacant",
+   "varsta": 18,
+   "nationalitate": "România"
+  }
+ ],
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://www.transfermarkt.com/timisul-sag/kader/verein/111298/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/timisul-sag/mitarbeiter/verein/111298",
+  "https://www.transfermarkt.com/timisul-sag/startseite/verein/111298",
+  "https://gazetadinvest.ro/revelatia-toamnei-in-liga-a-3-a-cum-a-devenit-cs-timisul-sag-surpriza-frumoasa-a-seriei-a-7-a/",
+  "https://www.sportarad.ro/2026/11/25/pecica-leaga-al-doilea-meci-pe-teren-propriu-sabau-crede-ca-sagul-poate-fi-invinsa-concentrare-din-primul-pana-in-ultimul-minut/",
+  "https://ro.wikipedia.org/wiki/%C8%98tiin%C8%9Ba_Poli_Timi%C8%99oara_II"
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "nume": "Progresul Pecica",
+ "oras": "Pecica",
+ "culori": "galben-albastru",
+ "site": "https://progresulpecica.com",
+ "stadion": {
+  "nume": "Progresul",
+  "capacitate": 2000,
+  "maps": "https://maps.google.com/?q=Stadionul+Progresul+Pecica"
+ },
+ "antrenor": {
+  "nume": "Mihai Petcuț"
+ },
+ "lot": [
+  {
+   "nume": "Rafael Zamfir",
+   "post": "portar",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Lucas Roșu",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sergiu Sabău",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Ștef",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ewald Wild",
+   "post": "fundas",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Szep",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Claudiu Pamfile",
+   "post": "fundas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Olăroiu",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sergiu Aldan",
+   "post": "fundas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mihai Ene",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Calin Șiclovan",
+   "post": "mijlocas",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Hodoșan-Olar",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Daniel Călin",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cristian Grancea",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Rusu",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Crainic",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Mura",
+   "post": "atacant",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Dragoș",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Samir Borcea",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Raul Belea",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Dan Puie",
+   "post": "atacant",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Novac",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luca Indreica",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gheorghe Lasc",
+   "post": "atacant",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Baba",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/0/05/ACS_Progresul_Pecica_logo.png",
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://progresulpecica.com/stadion/",
+  "https://www.transfermarkt.com/acs-progresul-pecica/kader/verein/86160/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/acs-progresul-pecica/mitarbeiter/verein/86160",
+  "https://www.transfermarkt.com/acs-progresul-pecica/startseite/verein/86160",
+  "https://www.sportarad.ro/2026/11/25/pecica-leaga-al-doilea-meci-pe-teren-propriu-sabau-crede-ca-sagul-poate-fi-invinsa-concentrare-din-primul-pana-in-ultimul-minut/",
+  "https://www.sportarad.ro/2026/11/27/pecica-a-fost-intoarsa-de-sag-dintr-un-penalty-contestat-petcut-ca-la-lupeni-pe-vremuri-dar-si-noi-trebuie-sa-ne-vedem-lungul-nasului/",
+  "https://en.wikipedia.org/wiki/Progresul_Stadium_(Pecica)",
+  "https://ro.wikipedia.org/wiki/ACS_Progresul_Pecica"
+ ]
+}

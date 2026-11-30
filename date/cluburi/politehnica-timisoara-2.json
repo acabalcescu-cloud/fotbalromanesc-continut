@@ -1,0 +1,21 @@
+{
+ "nume": "Politehnica Timișoara 2",
+ "oras": "Timișoara",
+ "site": "https://www.politehnicatimisoara.com",
+ "stadion": {
+  "nume": "Baza Sportivă „Costică Rădulescu”",
+  "maps": "https://maps.google.com/?q=Baza+Sportiva+Costica+Radulescu+Timisoara"
+ },
+ "antrenor": {
+  "nume": "Iasmin Latovlevici"
+ },
+ "lot": [],
+ "stema": "https://upload.wikimedia.org/wikipedia/ro/thumb/0/0a/SS_Politehnica_Timisoara.svg/250px-SS_Politehnica_Timisoara.svg.png",
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://www.politehnicatimisoara.com/stiri/debut-cu-un-punct-pe-costica-radulescu-poli-2---pecica-1-1-lato-atitudinea-a-fost-incredibila",
+  "https://www.politehnicatimisoara.com/stiri/poli-2-in-zodia-remizelor-1-1-cu-unirea-santana",
+  "https://www.news.ro/sport/iasmin-latovlevici-noul-antrenor-al-politehnicii-timisoara-2-1922401706092026112322957524",
+  "https://ro.wikipedia.org/wiki/%C8%98tiin%C8%9Ba_Poli_Timi%C8%99oara_II"
+ ]
+}

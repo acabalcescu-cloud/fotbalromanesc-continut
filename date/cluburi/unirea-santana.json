@@ -1,0 +1,160 @@
+{
+ "nume": "Unirea Sântana",
+ "oras": "Sântana",
+ "antrenor": {
+  "nume": "Adrian Abrudean"
+ },
+ "lot": [
+  {
+   "nume": "Victor Gârlea",
+   "post": "portar",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florin Scrob",
+   "post": "portar",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ianis Parasca",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Trif",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adelin Pașca",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Denis Giosu",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Petruț",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Nistor",
+   "post": "fundas",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Darian Ancateu",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Burla",
+   "post": "fundas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Haloș",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Birane Cissé",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "Senegal"
+  },
+  {
+   "nume": "Angelo Iuga",
+   "post": "mijlocas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adelin Nica",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Darius Burcă",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cristian Cira",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Michel Vlad",
+   "post": "mijlocas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Darius Felea",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Romeo Rotar",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Budihală",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ciprian Rus",
+   "post": "atacant",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Melniciuc",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Emanuel Jinga",
+   "post": "atacant",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Joshua Chinonso",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "Nigeria"
+  }
+ ],
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://www.transfermarkt.com/cs-unirea-santana/kader/verein/28876/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/cs-unirea-santana/mitarbeiter/verein/28876",
+  "https://www.transfermarkt.com/cs-unirea-santana/startseite/verein/28876",
+  "https://www.sportarad.ro/2026/11/27/ceva-s-a-rupt-la-pauza-si-santana-ia-doar-un-punct-la-timisoara-abrudean-echitabil-dar-nu-sunt-multumit/"
+ ]
+}

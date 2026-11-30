@@ -1,0 +1,208 @@
+{
+ "nume": "Nera Bogodinț",
+ "antrenor": {
+  "nume": "Cristian Todea"
+ },
+ "lot": [
+  {
+   "nume": "Daniel Petruț",
+   "post": "portar",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Rareș Osain",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Apetrei",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "George Beloescu",
+   "post": "portar",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Milorad Banac",
+   "post": "fundas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Boca",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ronaldhinio Stoia",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Odejobi Babatunde",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nume": "Petrișor Marcu",
+   "post": "fundas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mihai Banac",
+   "post": "fundas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Tîrnă",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Petrică Stoichescu",
+   "post": "fundas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mario Chiratc",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Lucas Crețu",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ionuț Găman",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Dalea",
+   "post": "mijlocas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Gomboș",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Patrick Cristea",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Pleșca",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Bogdan Szijj",
+   "post": "mijlocas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "George Ponoran",
+   "post": "mijlocas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Roberto Posaștiuc",
+   "post": "mijlocas",
+   "varsta": 15,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Michael Omoh",
+   "post": "mijlocas",
+   "varsta": 35,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nume": "Mouhammed Ndoye",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "Senegal"
+  },
+  {
+   "nume": "Mattia Galliano",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Flavius Lucica",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Micheal Bovegno",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "Italia"
+  },
+  {
+   "nume": "Claudiu Turău",
+   "post": "atacant",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Abel Ursu",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Avramovici",
+   "post": "atacant",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mouhammed Touré",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "Senegal"
+  },
+  {
+   "nume": "Allen Dalipi",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  }
+ ],
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://www.transfermarkt.com/nera-bogodint/kader/verein/131901/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/nera-bogodint/mitarbeiter/verein/131901",
+  "https://www.transfermarkt.com/nera-bogodint/startseite/verein/131901",
+  "https://caon.ro/nera-bogodint-invinsa-din-nou-in-liga-3-carasenii-au-condus-la-pauza-dar-unirea-santana-a-intors-rezultatul/2448999/",
+  "https://caon.ro/nera-bogodint-infrangere-drastica-la-blaj/2449202/"
+ ]
+}
