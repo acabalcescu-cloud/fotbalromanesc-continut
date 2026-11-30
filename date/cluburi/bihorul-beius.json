@@ -1,0 +1,174 @@
+{
+ "nume": "Bihorul Beiuș",
+ "oras": "Beiuș",
+ "stadion": {
+  "nume": "Stadionul Francisc Matei",
+  "capacitate": 2000,
+  "inaugurat": 1921,
+  "maps": "https://maps.google.com/?q=Stadionul+Francisc+Matei+Beius"
+ },
+ "antrenor": {
+  "nume": "George Zima"
+ },
+ "lot": [
+  {
+   "nr": 1,
+   "nume": "Flaviu Bodea",
+   "post": "portar",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 77,
+   "nume": "Nicolae Oreste",
+   "post": "portar",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 16,
+   "nume": "Luca Popa",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 31,
+   "nume": "Alexandru Rus",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 66,
+   "nume": "Emanuel Martinovic",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 4,
+   "nume": "Ntchinda Cahill",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "Camerun"
+  },
+  {
+   "nr": 6,
+   "nume": "Andrei Mocuța",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 18,
+   "nume": "Luca Hadadea",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 7,
+   "nume": "Vlad Degău",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 22,
+   "nume": "Alexandru Jurcuț",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 8,
+   "nume": "George Cherman",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 11,
+   "nume": "Ionuț Hebriștean",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 26,
+   "nume": "Robert Turcan",
+   "post": "mijlocas",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 23,
+   "nume": "David Maghiar",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 29,
+   "nume": "Andrei Fărcanea",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 19,
+   "nume": "Yuh Moses",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "Camerun"
+  },
+  {
+   "nr": 70,
+   "nume": "Darius Vultur",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 10,
+   "nume": "Alexandru Mare",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 17,
+   "nume": "Denis Ghiran",
+   "post": "atacant",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 9,
+   "nume": "Claudiu Bercea",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 45,
+   "nume": "Gogo Omari",
+   "post": "atacant",
+   "varsta": 23,
+   "nationalitate": "Ghana"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/a/a9/CS_Bihorul_Beiu%C8%99_logo.png",
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://www.transfermarkt.com/cs-bihorul-beius/kader/verein/93422/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/cs-bihorul-beius/stadion/verein/93422",
+  "https://www.transfermarkt.com/cs-bihorul-beius/mitarbeiter/verein/93422",
+  "https://en.wikipedia.org/wiki/CS_Bihorul_Beiu%C8%99",
+  "https://en.wikipedia.org/wiki/Stadionul_Francisc_Matei",
+  "https://apuseni.info/cei-mai-puternici-sportivi-din-romania-vin-la-beius-campionatul-national-de-powerlifting-are-loc-in-acest-weekend/",
+  "https://www.bihon.ro/sport-local/victorie-pentru-bihorul-beius-si-infrangere-la-scor-pentru-transilvania-sport-academy-in-etapa-a-15-a-din-liga-3-5476974/",
+  "https://www.gazetanord-vest.ro/2026/11/liga-a-3-a-unirea-tasnad-invinsa-la-beius-urmeaza-un-meci-important-acasa-cu-scm-zalau/"
+ ]
+}

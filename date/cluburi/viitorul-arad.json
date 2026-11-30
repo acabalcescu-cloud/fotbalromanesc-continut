@@ -1,0 +1,188 @@
+{
+ "nume": "Viitorul Arad",
+ "oras": "Arad",
+ "antrenor": {
+  "nume": "Cristian Sculici"
+ },
+ "lot": [
+  {
+   "nume": "Robert Rusu",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 12,
+   "nume": "Mădălin Sturza",
+   "post": "portar",
+   "varsta": 16,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Stephan Coulibaly",
+   "post": "fundas",
+   "varsta": 27,
+   "nationalitate": "Coasta de Fildeș"
+  },
+  {
+   "nume": "Jean Baptiste Mendy",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "Senegal"
+  },
+  {
+   "nume": "Victor Gomboș",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ion Miculaiciuc",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Bulzan",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 97,
+   "nume": "David Butar",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Emanuel Pantea",
+   "post": "fundas",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luca Nădăban",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Filimon",
+   "post": "fundas",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Lobonț",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Benjamin Afedzi",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "Ghana"
+  },
+  {
+   "nume": "Addo Baffour",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "Ghana"
+  },
+  {
+   "nume": "Daniel Clej",
+   "post": "mijlocas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Hațegan",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tudor Ghergar",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luigi Pal",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Piț",
+   "post": "mijlocas",
+   "varsta": 43,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cătălin Hlistei",
+   "post": "mijlocas",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Abdul Iddrisu",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "Ghana"
+  },
+  {
+   "nr": 11,
+   "nume": "Eric Ronai",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Robert Ronai",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ianis Sas",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alessandro Catanzariti",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Ștef",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Olatunji MacMitchell",
+   "post": "atacant",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 9,
+   "nume": "Vasilije Opancina",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "Serbia"
+  }
+ ],
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://www.transfermarkt.com/viitorul-arad/kader/verein/111296/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/viitorul-arad/mitarbeiter/verein/111296",
+  "https://www.sportarad.ro/2026/11/29/viitorul-tine-aproape-de-blaj-dupa-executia-lui-hlistei-sculici-pana-la-urma-e-bine-ca-nu-am-pierdut-jocul/",
+  "https://ziarulunirea.ro/viitorul-arad-cil-blaj-2-2-1-0-remiza-dramatica-in-derby-ul-pentru-play-off-accidentare-grava-pentru-razvan-pintea-1021271/"
+ ]
+}

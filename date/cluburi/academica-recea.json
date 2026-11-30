@@ -1,0 +1,19 @@
+{
+ "nume": "Academica Recea",
+ "oras": "Recea",
+ "stadion": {
+  "nume": "Stadionul Central",
+  "maps": "https://maps.google.com/?q=Stadionul+Central+Recea+Maramures"
+ },
+ "antrenor": {
+  "nume": "Emil Kemenes"
+ },
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://www.transfermarkt.com/academica-recea/startseite/verein/117907",
+  "https://en.wikipedia.org/wiki/Stadionul_Central_(Recea)",
+  "https://2mnews.ro/intre-vecini-minaur-baia-mare-a-castigat-categoric-la-recea-derby-ul-etapei-si-se-mentine-pe-locul-1-in-clasamentul-serie/",
+  "https://www.graiul.ro/2026/11/02/fotbal-liga-3-minaur-si-recea-in-play-off-la-final-de-tur-csm-sighet-in-afara-lui/",
+  "https://vasiledale.ro/2026/11/29/cronica-etapei-a-15-a-liga-3-seria-8-minaur-castiga-la-dej-recea-intoarce-scorul-cu-viitorul-sighetul-invinge-la-baile-felix-zalaul-marcheaza-de-opt-ori/"
+ ]
+}

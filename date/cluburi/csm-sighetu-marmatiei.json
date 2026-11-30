@@ -1,0 +1,200 @@
+{
+ "nume": "CSM Sighetu Marmației",
+ "oras": "Sighetu Marmației",
+ "stadion": {
+  "nume": "Stadionul Municipal Solovan",
+  "capacitate": 5000,
+  "maps": "https://maps.google.com/?q=Stadionul+Municipal+Solovan+Sighetu+Marmatiei"
+ },
+ "antrenor": {
+  "nume": "Flavius Sabău"
+ },
+ "lot": [
+  {
+   "nume": "Cătălin Trifon",
+   "post": "portar",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Roland Suto",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Karime Makongo",
+   "post": "fundas",
+   "varsta": 27,
+   "nationalitate": "Camerun"
+  },
+  {
+   "nume": "Alexei Ciopa",
+   "post": "fundas",
+   "varsta": 28,
+   "nationalitate": "Republica Moldova"
+  },
+  {
+   "nume": "Bogdan Lazăr",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Paul Coza",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Radu Cacior",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gilbert Narh",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "Ghana"
+  },
+  {
+   "nume": "Alberto Brașoveanu",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gheorghe Tomșa",
+   "post": "fundas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luis Codrea",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Basit Yusuf",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nume": "Davide Popșa",
+   "post": "mijlocas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Marius Cobărzan",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eduard Lazăr",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ionuț Popescu",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Jesús Santiago",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "Franța"
+  },
+  {
+   "nume": "Răzvan Mărieș",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Nicolas Gherasim",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Mihalcea",
+   "post": "mijlocas",
+   "varsta": 28,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Jonathan Parker",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "Statele Unite"
+  },
+  {
+   "nr": 30,
+   "nume": "Simion Pop",
+   "post": "atacant",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Oludolapo Morakinyo",
+   "post": "atacant",
+   "varsta": 24,
+   "nationalitate": "Statele Unite"
+  },
+  {
+   "nume": "Iustin Coș",
+   "post": "atacant",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alex Oltean",
+   "post": "atacant",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Dragoș Mănescu",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Odoh Chika",
+   "post": "atacant",
+   "varsta": 24,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nr": 14,
+   "nume": "Leonardo Mitruscsak",
+   "post": "atacant",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eduardo Veciunca",
+   "post": "atacant",
+   "varsta": 17,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/8/83/CSM_BC_Sighetu_Marma%C8%9Biei_logo.png",
+ "actualizat": "2026-11-30",
+ "surse": [
+  "https://www.transfermarkt.com/csm-sighetu-marmatiei/kader/verein/45529/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/csm-sighetu-marmatiei/stadion/verein/45529",
+  "https://www.transfermarkt.com/csm-sighetu-marmatiei/mitarbeiter/verein/45529",
+  "https://en.wikipedia.org/wiki/CSM_Sighetu_Marma%C8%9Biei",
+  "https://2mnews.ro/au-rezistat-doar-o-repriza-csm-sighetu-marmatiei-a-pierdut-la-scor-de-forfait-la-santandrei-si-a-coborat-pe-locul-6-in-clasamentul-seriei/",
+  "https://dnews24.ro/beiusenii-salveaza-onoarea-bihorenilor-in-liga-3/"
+ ]
+}
