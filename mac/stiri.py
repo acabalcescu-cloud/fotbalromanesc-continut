@@ -17,6 +17,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comun import DEPOZIT, STARE, acum, blocheaza, curl, git_pull, incarca, jurnal, ruleaza_claude, salveaza
 
 CAUTARI = [
+    # Stranierii (jucători și antrenori români în străinătate)
+    'fotbalist român gol străinătate', 'stranieri români fotbal', 'Radu Drăgușin', 'Cristi Chivu Inter', 'Ianis Hagi',
+    'Dennis Man', 'Valentin Mihăilă', 'Andrei Rațiu', 'Ionuț Radu', 'Daniel Bîrligea', 'Răzvan Marin', 'Louis Munteanu',
+    'Răzvan Lucescu', 'Cosmin Contra', 'Cosmin Olăroiu', 'Florinel Coman', 'Horațiu Moldovan', 'Vladimir Screciu',
+    # Fotbal feminin
+    'Superliga feminină', 'fotbal feminin România', 'naționala feminină România',
     'Cupa României fotbal', 'Cupa României grupe',
     'SuperLiga', 'SuperLiga antrenor demis', 'SuperLiga transfer', 'naționala României', 'selecționerul României',
     'FCSB', 'CFR Cluj', 'Universitatea Craiova', 'Rapid București', 'Dinamo București',
