@@ -17,6 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comun import DEPOZIT, STARE, acum, blocheaza, curl, git_pull, incarca, jurnal, ruleaza_claude, salveaza
 
 CAUTARI = [
+    'Cupa României fotbal', 'Cupa României grupe',
     'SuperLiga', 'SuperLiga antrenor demis', 'SuperLiga transfer', 'naționala României', 'selecționerul României',
     'FCSB', 'CFR Cluj', 'Universitatea Craiova', 'Rapid București', 'Dinamo București',
     'Liga 2 fotbal antrenor', 'Liga 2 transfer', 'Liga 3 fotbal antrenor', 'naționala României convocare',

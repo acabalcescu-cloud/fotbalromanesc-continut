@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Liga 2: cronica fiecărui meci terminat. Rulează la 10 minute, fără AI.
+"""Liga 2 și Cupa României: cronica fiecărui meci terminat. Rulează la 10 minute, fără AI.
 
 Pornește Claude doar dacă există meciuri terminate de cel puțin 2 ore (și de cel mult 36),
 fără cronică în articole/. Un meci încercat fără succes se reîncearcă după 60 de minute.
@@ -18,15 +18,33 @@ from comun import (DEPOZIT, LIVESCORE, RO, STARE, acum, blocheaza, curl_json, gi
 INCERCARI = os.path.join(STARE, 'liga2-incercari.json')
 MAX_PE_RULARE = 6
 
+# Competițiile cu cronică la fiecare meci: (slug pe site, etichetă, căi LiveScore).
+COMPETITII = [
+    ('liga-2', 'Liga 2', ['romania/liga-ii']),
+    ('cupa-romaniei', 'Cupa României', ['romania/romania-cup-group-a', 'romania/romania-cup-group-b',
+                                        'romania/romania-cup-group-c', 'romania/romania-cup-group-d', 'romania/cup']),
+]
+
+
+def evenimente():
+    """(slug competiție, etichetă, cale LiveScore, eveniment) pentru toate competițiile urmărite."""
+    for comp, eticheta, cai in COMPETITII:
+        for cale in cai:
+            d = curl_json(LIVESCORE + f'/stage/soccer/{cale}/0?MD=1')
+            if not d or not d.get('Stages'):
+                continue
+            for e in d['Stages'][0].get('Events', []):
+                yield comp, eticheta, cale, e
+
 
 def meciuri_de_scris():
-    d = curl_json(LIVESCORE + '/stage/soccer/romania/liga-ii/0?MD=1')
-    if not d or not d.get('Stages'):
-        jurnal('liga2', 'LiveScore nu a răspuns.')
-        return []
     incercari = incarca(INCERCARI, {})
     noi = []
-    for e in d['Stages'][0].get('Events', []):
+    vazute = set()
+    for comp, eticheta, cale, e in evenimente():
+        if e.get('Eid') in vazute:
+            continue
+        vazute.add(e.get('Eid'))
         if e.get('Eps') not in ('FT', 'AET', 'AP'):
             continue
         try:
@@ -43,6 +61,7 @@ def meciuri_de_scris():
         if acum().timestamp() - incercari.get(ident, 0) < 3600:
             continue
         noi.append({'id': ident, 'eid': e['Eid'], 'start': start.isoformat(), 'runda': e.get('ErnInf', ''),
+                    'competitie': comp, 'eticheta': eticheta, 'cale_livescore': cale,
                     'gazde_livescore': gazde, 'oaspeti_livescore': oaspeti,
                     'scor': [int(e['Tr1']), int(e['Tr2'])], 'pauza': [e.get('Trh1'), e.get('Trh2')]})
     return noi[:MAX_PE_RULARE]
@@ -68,7 +87,8 @@ def main():
         incercari[m['id']] = acum().timestamp()
     salveaza(INCERCARI, {k: v for k, v in incercari.items() if acum().timestamp() - v < 7 * 86400})
     ruleaza_claude('liga2', 'prompt-liga2.md', 'Meciurile de azi (și din `.stare-mac/liga2-meciuri.json`):\n' +
-                   '\n'.join(f"- {m['id']}: {m['gazde_livescore']} {m['scor'][0]}-{m['scor'][1]} {m['oaspeti_livescore']}, "
+                   '\n'.join(f"- {m['id']}: {m['eticheta']} (competitie `{m['competitie']}`, clasament: "
+                             f"`{m['cale_livescore']}`), {m['gazde_livescore']} {m['scor'][0]}-{m['scor'][1]} {m['oaspeti_livescore']}, "
                              f"etapa {m['runda']}, start {m['start']}, Eid {m['eid']}" for m in meciuri))
 
 
