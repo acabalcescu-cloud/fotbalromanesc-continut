@@ -207,3 +207,18 @@ function fr_eticheta_competitie( $term ) {
 	}
 	return $term->name;
 }
+
+/**
+ * Pagina „Feminin” (Superliga feminină) arată și știrile naționalei feminine: un singur loc pentru fotbalul feminin.
+ */
+add_action( 'pre_get_posts', function ( $q ) {
+	if ( is_admin() || ! $q->is_main_query() || ! $q->is_tax( 'competitie', 'superliga-feminina' ) ) {
+		return;
+	}
+	$q->set( 'tax_query', array( array(
+		'taxonomy'         => 'competitie',
+		'field'            => 'slug',
+		'terms'            => array( 'superliga-feminina', 'nationala-feminin' ),
+		'include_children' => true,
+	) ) );
+} );
