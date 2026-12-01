@@ -124,6 +124,26 @@ function fr_ss_flux( $sezon, $ce ) {
  * Numele de pe site al unei echipe din SuperScore (fără diacritice, „II” pentru echipele secunde).
  * Caută întâi printre numele date (ex. cluburile seriei), apoi printre toate cluburile.
  */
+/**
+ * Echipele feminine au pagini proprii, separate de cluburile masculine: „Farul Constanța (feminin)”.
+ * SuperScore le scrie fără diacritice și cu „(F)”.
+ */
+const FR_SS_FEMININ = array(
+	'Farul Constanta'            => 'Farul Constanța',
+	'Gloria Bistrita Nasaud'     => 'Gloria Bistrița-Năsăud',
+	'Csikszereda Miercurea Ciuc' => 'Csíkszereda Miercurea Ciuc',
+	'Politehnica Timisoara'      => 'Politehnica Timișoara',
+	'Olimpia Cluj'               => 'Olimpia Cluj',
+	'Rapid Bucuresti'            => 'Rapid București',
+	'Universitatea Craiova'      => 'Universitatea Craiova',
+	'ACS Vasas'                  => 'ACS Vasas',
+);
+
+function fr_ss_nume_feminin( $brut ) {
+	$n = trim( preg_replace( '/\s*\((F|W)\)\s*$/i', '', (string) $brut ) );
+	return ( FR_SS_FEMININ[ $n ] ?? $n ) . ' (feminin)';
+}
+
 function fr_ss_nume( $brut, $preferate = array(), $global = true ) {
 	static $cache = array();
 	$ck = ( $global ? 'g' : 'l' ) . $brut;
@@ -195,7 +215,7 @@ function fr_date_superscore( $sursa, $preferate = array() ) {
 			}
 			// [meciuri, „gm:gp”, pct, v, e, i, formă]
 			$gol  = explode( ':', (string) ( $v[1] ?? '' ) );
-			$nume = fr_ss_nume( (string) ( $r['competitor_name'] ?? '' ), $preferate, $global );
+			$nume = $global ? fr_ss_nume( (string) ( $r['competitor_name'] ?? '' ), $preferate, $global ) : fr_ss_nume_feminin( $r['competitor_name'] ?? '' );
 			$clasament[] = array(
 				'loc'     => (int) ( $r['rank'] ?? 0 ),
 				'echipa'  => $nume,
@@ -222,8 +242,8 @@ function fr_date_superscore( $sursa, $preferate = array() ) {
 		if ( ! $ts || empty( $e['team1']['name'] ) || empty( $e['team2']['name'] ) ) {
 			continue;
 		}
-		$g = fr_ss_nume( $e['team1']['name'], $preferate, $global );
-		$o = fr_ss_nume( $e['team2']['name'], $preferate, $global );
+		$g = $global ? fr_ss_nume( $e['team1']['name'], $preferate, $global ) : fr_ss_nume_feminin( $e['team1']['name'] );
+		$o = $global ? fr_ss_nume( $e['team2']['name'], $preferate, $global ) : fr_ss_nume_feminin( $e['team2']['name'] );
 		foreach ( array( array( $g, 'team1' ), array( $o, 'team2' ) ) as $p ) {
 			if ( ! isset( $sigle[ $p[0] ] ) && ! empty( $e[ $p[1] ]['id'] ) ) {
 				$sigle[ $p[0] ] = FR_SS_STEME . $e[ $p[1] ]['id'] . '.webp';
@@ -268,7 +288,7 @@ function fr_date_superscore( $sursa, $preferate = array() ) {
 	}
 	usort( $meciuri, fn( $a, $b ) => strcmp( $a['data'], $b['data'] ) );
 	// Cupele nu schimbă competiția cluburilor (FCSB rămâne în SuperLiga, nu în „Grupa C”).
-	return array( 'clasament' => $clasament, 'meciuri' => $meciuri, 'sursa' => 'SuperScore', 'sigle' => $sigle, 'fara_cluburi' => ! $global || false !== strpos( $cale, 'cup' ) );
+	return array( 'clasament' => $clasament, 'meciuri' => $meciuri, 'sursa' => 'SuperScore', 'sigle' => $sigle, 'fara_cluburi' => false !== strpos( $cale, 'cup' ) );
 }
 
 /**
@@ -299,7 +319,7 @@ function fr_ss_cu_marcatori( $date, $json ) {
 
 /* ---------- Loturile echipelor (SuperScore) ---------- */
 
-const FR_SS_LOTURI = array( 'superliga/15c6unv0', 'liga-2/m8gsqjyi', 'liga-3/i5ry2e11' );
+const FR_SS_LOTURI = array( 'superliga/15c6unv0', 'liga-2/m8gsqjyi', 'liga-3/i5ry2e11', 'women-superliga/gi7btryj' );
 
 /**
  * Harta nume club de pe site → id echipă SuperScore, din clasamentele SuperLigii, Ligii 2 și Ligii 3. Refăcută zilnic.
@@ -318,7 +338,9 @@ function fr_ss_harta_echipe( $proaspat = false ) {
 				if ( empty( $r['competitor_id'] ) || empty( $r['competitor_name'] ) ) {
 					continue;
 				}
-				$c = fr_gaseste_club( FR_SS_ALIAS[ $r['competitor_name'] ] ?? preg_replace( '/\bII\b/', '2', $r['competitor_name'] ) );
+				$c = false !== strpos( $cale, 'women' )
+					? get_term_by( 'name', fr_ss_nume_feminin( $r['competitor_name'] ), 'club' )
+					: fr_gaseste_club( FR_SS_ALIAS[ $r['competitor_name'] ] ?? preg_replace( '/\bII\b/', '2', $r['competitor_name'] ) );
 				if ( $c ) {
 					$nou[ $c->name ] = $r['competitor_id'];
 				}
