@@ -211,14 +211,17 @@ function fr_eticheta_competitie( $term ) {
 /**
  * Pagina „Feminin” (Superliga feminină) arată și știrile naționalei feminine: un singur loc pentru fotbalul feminin.
  */
-add_action( 'pre_get_posts', function ( $q ) {
-	if ( is_admin() || ! $q->is_main_query() || ! $q->is_tax( 'competitie', 'superliga-feminina' ) ) {
+add_action( 'parse_tax_query', function ( $q ) {
+	if ( is_admin() || ! $q->is_main_query() || 'superliga-feminina' !== $q->get( 'competitie' ) ) {
 		return;
 	}
-	$q->set( 'tax_query', array( array(
+	// Înlocuim filtrul paginii (doar Superliga feminină) cu Superliga feminină + naționala feminină.
+	$q->tax_query->queries = array( array(
 		'taxonomy'         => 'competitie',
 		'field'            => 'slug',
 		'terms'            => array( 'superliga-feminina', 'nationala-feminin' ),
 		'include_children' => true,
-	) ) );
+		'operator'         => 'IN',
+	) );
+	$q->tax_query->relation = 'AND';
 } );
