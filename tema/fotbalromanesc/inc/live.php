@@ -116,7 +116,7 @@ function fr_live_stare_meci( $m ) {
 	} elseif ( 'programat' === $m['stare'] ) {
 		$sus = fr_data_meci( $m['data'], 'data' );
 	} else {
-		$sus = fr_data_meci( $m['data'] );
+		$sus = fr_data_meci( $m['data'] ) . ( ! empty( $m['pen'] ) ? ' · ' . (int) $m['pen'][0] . '-' . (int) $m['pen'][1] . ' la penalty-uri' : '' );
 	}
 	return array(
 		'stare' => $m['stare'],

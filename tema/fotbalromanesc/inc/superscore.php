@@ -220,12 +220,21 @@ function fr_date_superscore( $sursa, $preferate = array() ) {
 				$sigle[ $p[0] ] = FR_SS_STEME . $e[ $p[1] ]['id'] . '.webp';
 			}
 		}
-		$scor = null;
+		// Tipurile de scor SuperScore: 0 = total (cu penalty-uri), 1/2 = reprizele, 6 = final (90'),
+		// 7/8 = reprizele de prelungiri, 10 = loviturile de departajare.
+		$tip = array();
 		foreach ( (array) ( $e['scores'] ?? array() ) as $s ) {
-			if ( 0 === (int) ( $s['type'] ?? -1 ) ) {
-				$scor = array( (int) ( $s['team1'] ?? 0 ), (int) ( $s['team2'] ?? 0 ) );
+			$tip[ (int) ( $s['type'] ?? -1 ) ] = array( (int) ( $s['team1'] ?? 0 ), (int) ( $s['team2'] ?? 0 ) );
+		}
+		$scor = $tip[6] ?? ( isset( $tip[1], $tip[2] ) ? array( $tip[1][0] + $tip[2][0], $tip[1][1] + $tip[2][1] ) : ( $tip[0] ?? null ) );
+		if ( $scor && isset( $tip[6] ) ) {
+			foreach ( array( 7, 8 ) as $p ) {
+				if ( isset( $tip[ $p ] ) ) {
+					$scor = array( $scor[0] + $tip[ $p ][0], $scor[1] + $tip[ $p ][1] );
+				}
 			}
 		}
+		$pen = ( isset( $tip[10] ) && ( $tip[10][0] || $tip[10][1] ) ) ? $tip[10] : null;
 		$stare_ss = (int) ( $e['match_state'] ?? 0 );
 		if ( 2 === $stare_ss && $scor ) {
 			$stare = 'terminat';
@@ -245,6 +254,7 @@ function fr_date_superscore( $sursa, $preferate = array() ) {
 			'scor'    => $scor,
 			'stare'   => $stare,
 			'minut'   => 'live' === $stare && ! empty( $e['live_minute']['value'] ) ? $e['live_minute']['value'] . "'" : '',
+			'pen'     => 'terminat' === $stare ? $pen : null,
 		);
 	}
 	usort( $meciuri, fn( $a, $b ) => strcmp( $a['data'], $b['data'] ) );

@@ -144,7 +144,7 @@ function fr_card_meci( $m, $cu_competitie = false ) {
 				} elseif ( 'programat' === $m['stare'] ) {
 					echo esc_html( fr_data_meci( $m['data'], 'data' ) );
 				} else {
-					echo esc_html( fr_data_meci( $m['data'] ) );
+					echo esc_html( fr_data_meci( $m['data'] ) . ( ! empty( $m['pen'] ) ? ' · ' . (int) $m['pen'][0] . '-' . (int) $m['pen'][1] . ' la penalty-uri' : '' ) );
 				}
 				?>
 			</span>
