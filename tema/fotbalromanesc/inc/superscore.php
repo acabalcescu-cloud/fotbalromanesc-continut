@@ -39,6 +39,9 @@ function fr_ss_implicite() {
 		$l[ 'liga-3-seria-' . $i ] = 'liga-3/i5ry2e11#' . $i;
 	}
 	$l['cupa-romaniei']      = 'romania-cup/nm72ecss';
+	foreach ( array( 'a', 'b', 'c', 'd' ) as $g ) {
+		$l[ 'cupa-romaniei-grupa-' . $g ] = 'romania-cup/nm72ecss#' . strtoupper( $g );
+	}
 	$l['supercupa']          = 'super-cup/pjxt3pn6';
 	$l['superliga-feminina'] = 'women-superliga/gi7btryj';
 	return $l;
@@ -48,14 +51,20 @@ add_action( 'init', function () {
 	if ( get_option( 'fr_ss_legat' ) === FR_VERSIUNE ) {
 		return;
 	}
-	$nume = array( 'cupa-romaniei' => 'Cupa României', 'supercupa' => 'Supercupa României', 'superliga-feminina' => 'Superliga feminină' );
+	$nume   = array( 'cupa-romaniei' => 'Cupa României', 'supercupa' => 'Supercupa României', 'superliga-feminina' => 'Superliga feminină' );
+	$ordine = array( 'cupa-romaniei' => 5, 'supercupa' => 6, 'superliga-feminina' => 7 );
+	foreach ( array( 'a', 'b', 'c', 'd' ) as $i => $g ) {
+		$nume[ 'cupa-romaniei-grupa-' . $g ]   = 'Grupa ' . strtoupper( $g );
+		$ordine[ 'cupa-romaniei-grupa-' . $g ] = $i + 1;
+	}
 	foreach ( fr_ss_implicite() as $slug => $sursa ) {
 		$t = get_term_by( 'slug', $slug, 'competitie' );
 		if ( ! $t && isset( $nume[ $slug ] ) ) {
-			$r = wp_insert_term( $nume[ $slug ], 'competitie', array( 'slug' => $slug ) );
+			$parinte = 0 === strpos( $slug, 'cupa-romaniei-grupa-' ) ? get_term_by( 'slug', 'cupa-romaniei', 'competitie' ) : null;
+			$r = wp_insert_term( $nume[ $slug ], 'competitie', array( 'slug' => $slug, 'parent' => $parinte ? $parinte->term_id : 0 ) );
 			$t = is_wp_error( $r ) ? null : get_term( $r['term_id'], 'competitie' );
 			if ( $t ) {
-				update_term_meta( $t->term_id, 'fr_ordine', array( 'cupa-romaniei' => 5, 'supercupa' => 6, 'superliga-feminina' => 7 )[ $slug ] );
+				update_term_meta( $t->term_id, 'fr_ordine', $ordine[ $slug ] );
 			}
 		}
 		if ( $t instanceof WP_Term && ! get_term_meta( $t->term_id, 'fr_superscore', true ) ) {
@@ -142,7 +151,7 @@ function fr_ss_nume( $brut, $preferate = array(), $global = true ) {
 function fr_date_superscore( $sursa, $preferate = array() ) {
 	$parti = explode( '#', trim( (string) $sursa ) );
 	$cale  = trim( $parti[0], '/' );
-	$grupa = isset( $parti[1] ) ? (int) $parti[1] : 0;
+	$grupa = isset( $parti[1] ) ? trim( $parti[1] ) : ''; // „4” (Liga 3) sau „A” (grupele Cupei)
 	$sezon = $cale ? fr_ss_sezon( $cale ) : '';
 	// Fotbalul feminin are aceleași nume de cluburi: nu le legăm de paginile cluburilor masculine.
 	$global = false === strpos( $cale, 'women' );
@@ -163,7 +172,7 @@ function fr_date_superscore( $sursa, $preferate = array() ) {
 		$randuri = (array) ( $grupuri[0]['rows_total'] ?? array() ); // campionat cu un singur clasament
 	}
 	foreach ( $grupa ? $grupuri : array() as $g ) {
-		if ( $grupa && ! preg_match( '/Group\s+' . $grupa . '\b/i', (string) ( $g['name'] ?? '' ) ) ) {
+		if ( '' !== $grupa && ! preg_match( '/Group\s+' . preg_quote( $grupa, '/' ) . '\b/i', (string) ( $g['name'] ?? '' ) ) ) {
 			continue;
 		}
 		$tabel   = (string) ( $g['id'] ?? '' );
@@ -258,7 +267,8 @@ function fr_date_superscore( $sursa, $preferate = array() ) {
 		);
 	}
 	usort( $meciuri, fn( $a, $b ) => strcmp( $a['data'], $b['data'] ) );
-	return array( 'clasament' => $clasament, 'meciuri' => $meciuri, 'sursa' => 'SuperScore', 'sigle' => $sigle, 'fara_cluburi' => ! $global );
+	// Cupele nu schimbă competiția cluburilor (FCSB rămâne în SuperLiga, nu în „Grupa C”).
+	return array( 'clasament' => $clasament, 'meciuri' => $meciuri, 'sursa' => 'SuperScore', 'sigle' => $sigle, 'fara_cluburi' => ! $global || false !== strpos( $cale, 'cup' ) );
 }
 
 /**

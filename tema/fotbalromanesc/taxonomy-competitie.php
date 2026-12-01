@@ -39,6 +39,10 @@ $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 		</div>
 		<?php if ( $fr_copii && ! is_wp_error( $fr_copii ) && count( $fr_copii ) > 1 ) : ?>
 			<nav class="fr-pastile fr-pastile--link" aria-label="Serii">
+				<?php $fr_rad = $fr_par ?: $fr_t; ?>
+				<?php if ( get_term_meta( $fr_rad->term_id, 'fr_superscore', true ) ) : // competiția-părinte are și ea meciuri (Cupa): „Toate” ?>
+					<a class="fr-pastila" href="<?php echo esc_url( get_term_link( $fr_rad ) ); ?>"<?php echo $fr_rad->term_id === $fr_t->term_id ? ' aria-current="page"' : ''; ?>>Toate</a>
+				<?php endif; ?>
 				<?php foreach ( $fr_copii as $c ) : ?>
 					<a class="fr-pastila" href="<?php echo esc_url( get_term_link( $c ) ); ?>"<?php echo $c->term_id === $fr_t->term_id ? ' aria-current="page"' : ''; ?>><?php echo esc_html( $c->name ); ?></a>
 				<?php endforeach; ?>
