@@ -159,7 +159,22 @@ function fr_etapa_curenta( $term ) {
 	if ( null === $runda ) {
 		return null;
 	}
-	$etapa = array_values( array_filter( $m, fn( $x ) => (string) $x['runda'] === (string) $runda ) );
+	// Aceeași etapă, dar doar meciurile din jurul ei (la Cupă, „etapa 3” din grupe nu e turul 3 din august).
+	$ancora = null;
+	foreach ( $m as $x ) {
+		if ( (string) $x['runda'] === (string) $runda && ( 'live' === $x['stare'] || ( in_array( $x['stare'], array( 'programat', 'asteptare' ), true ) && strtotime( $x['data'] ) > $acum - 3 * HOUR_IN_SECONDS ) ) ) {
+			$ancora = strtotime( $x['data'] );
+			break;
+		}
+	}
+	if ( null === $ancora ) {
+		foreach ( $m as $x ) {
+			if ( (string) $x['runda'] === (string) $runda && 'terminat' === $x['stare'] ) {
+				$ancora = strtotime( $x['data'] ); // ultimul jucat din etapă
+			}
+		}
+	}
+	$etapa = array_values( array_filter( $m, fn( $x ) => (string) $x['runda'] === (string) $runda && ( null === $ancora || abs( strtotime( $x['data'] ) - $ancora ) < 10 * DAY_IN_SECONDS ) ) );
 	// Meciurile fără număr de etapă în sursă („Regular Season” la LiveScore) intră în etapa care se joacă în aceleași zile.
 	if ( $etapa ) {
 		$de_la  = strtotime( $etapa[0]['data'] ) - DAY_IN_SECONDS;

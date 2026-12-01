@@ -71,6 +71,11 @@ add_action( 'init', function () {
 			update_term_meta( $t->term_id, 'fr_superscore', $sursa );
 		}
 	}
+	// Cupa apare pe prima pagină (banda „Meciurile săptămânii” și „Etapa curentă”).
+	$cupa = get_term_by( 'slug', 'cupa-romaniei', 'competitie' );
+	if ( $cupa ) {
+		update_term_meta( $cupa->term_id, 'fr_pe_prima', 1 );
+	}
 	update_option( 'fr_ss_legat', FR_VERSIUNE, true );
 }, 30 );
 
