@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Liga 2 și Cupa României: cronica fiecărui meci terminat. Rulează la 5 minute, fără AI.
+"""SuperLiga, Liga 2 și Cupa României: cronica fiecărui meci terminat. Rulează la 5 minute, fără AI.
 
 Pornește Claude pentru meciurile terminate la care au trecut cel puțin 2 ore de la START (și cel mult 36),
 fără cronică în articole/. Un meci încercat fără succes se reîncearcă la fiecare 15 minute.
@@ -20,6 +20,7 @@ MAX_PE_RULARE = 6
 
 # Competițiile cu cronică la fiecare meci: (slug pe site, etichetă, căi LiveScore).
 COMPETITII = [
+    ('superliga', 'SuperLiga', ['romania/liga-1']),
     ('liga-2', 'Liga 2', ['romania/liga-ii']),
     ('cupa-romaniei', 'Cupa României', ['romania/romania-cup-group-a', 'romania/romania-cup-group-b',
                                         'romania/romania-cup-group-c', 'romania/romania-cup-group-d', 'romania/cup']),
