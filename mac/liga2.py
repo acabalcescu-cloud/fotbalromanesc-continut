@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Liga 2 și Cupa României: cronica fiecărui meci terminat. Rulează la 10 minute, fără AI.
+"""Liga 2 și Cupa României: cronica fiecărui meci terminat. Rulează la 5 minute, fără AI.
 
-Pornește Claude doar dacă există meciuri terminate de cel puțin 2 ore (și de cel mult 36),
-fără cronică în articole/. Un meci încercat fără succes se reîncearcă după 60 de minute.
+Pornește Claude pentru meciurile terminate la care au trecut cel puțin 2 ore de la START (și cel mult 36),
+fără cronică în articole/. Un meci încercat fără succes se reîncearcă la fiecare 15 minute.
 
 Rulare manuală:  python3 mac/liga2.py              (verificare + Claude dacă e cazul)
                  python3 mac/liga2.py --doar-lista  (meciurile care ar primi cronică)
@@ -58,7 +58,7 @@ def meciuri_de_scris():
         ident = f"{start:%Y-%m-%d}-{slug(gazde)}-{slug(oaspeti)}"
         if os.path.exists(os.path.join(DEPOZIT, 'articole', ident + '.json')):
             continue
-        if acum().timestamp() - incercari.get(ident, 0) < 3600:
+        if acum().timestamp() - incercari.get(ident, 0) < 15 * 60:
             continue
         noi.append({'id': ident, 'eid': e['Eid'], 'start': start.isoformat(), 'runda': e.get('ErnInf', ''),
                     'competitie': comp, 'eticheta': eticheta, 'cale_livescore': cale,

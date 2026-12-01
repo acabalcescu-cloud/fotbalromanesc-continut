@@ -1,6 +1,6 @@
 #!/bin/bash
 # Instalează pe Mac (launchd) rutinele fotbalromanesc.ro:
-#   - Liga 2: la 10 minute (mac/liga2.py), cronica fiecărui meci la 2 ore după final;
+#   - Liga 2 și Cupa României: la 5 minute (mac/liga2.py), cronica fiecărui meci la 2 ore după start, reîncercare la 15 minute;
 #   - Liga 3: sâmbătă 19:37, duminică 10:37 și 18:37, luni 10:37 (mac/liga3.py), rezumatul fiecărei serii;
 #   - Știri: zilnic la 09:47, 14:47 și 20:47 (mac/stiri.py), inclusiv știrea zilei fixată după acoperirea din presă;
 #   - Video: la 2 ore (mac/video.py), rezumatele video oficiale (fără AI);
@@ -74,7 +74,7 @@ PLIST
 ora() { echo "<dict><key>Weekday</key><integer>$1</integer><key>Hour</key><integer>$2</integer><key>Minute</key><integer>37</integer></dict>"; }
 
 scrie_plist "$PLIST_L2" ro.fotbalromanesc.liga2 liga2.py \
-  '<key>StartInterval</key><integer>600</integer>' launchd-liga2.log
+  '<key>StartInterval</key><integer>300</integer>' launchd-liga2.log
 scrie_plist "$PLIST_L3" ro.fotbalromanesc.liga3 liga3.py \
   "<key>StartCalendarInterval</key><array>$(ora 6 19)$(ora 0 10)$(ora 0 18)$(ora 1 10)</array>" launchd-liga3.log
 scrie_plist "$PLIST_ST" ro.fotbalromanesc.stiri stiri.py \
@@ -91,7 +91,7 @@ done
 
 echo
 echo "Gata."
-echo "Liga 2: verificare la 10 minute; cronica la 2 ore dupa final."
+echo "Liga 2 si Cupa: verificare la 5 minute; cronica la 2 ore dupa START, reincercare la 15 minute."
 echo "Liga 3: sambata 19:37, duminica 10:37 si 18:37, luni 10:37."
 echo "Stiri: zilnic la 09:47, 14:47 si 20:47 (fixeaza stirea zilei dupa acoperirea din presa)."
 echo "Cluburi: zilnic la 04:17 si 14:17, cate 5 profiluri (stadion, antrenor, lot)."
