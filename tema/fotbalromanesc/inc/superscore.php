@@ -453,15 +453,19 @@ function fr_ss_lot( $club ) {
  * altfel din SuperScore; restul (stadion, oraș, fondare) din profilul nostru.
  */
 add_filter( 'fr_profil_club', function ( $profil, $club ) {
-	$ss = fr_ss_lot( $club );
+	// SuperLiga: lotul oficial de pe superliga.ro (LPF); celelalte: SuperScore.
+	$ss = fr_lpf_lot( $club ) ?: fr_ss_lot( $club );
+	$sursa_lot = isset( FR_LPF_CLUBURI[ $club->name ] ) && fr_lpf_lot( $club ) ? 'superliga.ro' : 'SuperScore';
 	if ( ! $ss ) {
 		return $profil;
 	}
 	$profil = is_array( $profil ) ? $profil : array();
 	if ( ! empty( $ss['lot'] ) ) {
 		$profil['lot']      = $ss['lot'];
-		$profil['lot_sursa'] = 'SuperScore';
+		$profil['lot_sursa'] = $sursa_lot;
 	}
+	// Antrenorul: din profilul nostru (actualizat de rutina de știri la fiecare schimbare); sursele externe
+	// (superliga.ro, SuperScore) rămân uneori în urmă, deci doar completează lipsa.
 	if ( empty( $profil['antrenor']['nume'] ) && ! empty( $ss['antrenor']['nume'] ) ) {
 		$profil['antrenor'] = $ss['antrenor'];
 	}
@@ -495,3 +499,115 @@ function fr_ss_steme_hd( $max = 25 ) {
 }
 add_action( 'fr_ss_steme_hd_tura', 'fr_ss_steme_hd' );
 add_action( 'fr_sincronizare_cluburi', 'fr_ss_steme_hd', 30 );
+
+/* ---------- Loturile din SuperLiga: superliga.ro (LPF, oficial) ---------- */
+
+const FR_LPF_CLUBURI = array(
+	'Universitatea Craiova'      => 'universitatea-craiova',
+	'Universitatea Cluj'         => 'fc-universitatea-cluj',
+	'CFR Cluj'                   => 'cfr-cluj',
+	'Dinamo București'           => 'dinamo-bucuresti',
+	'Rapid'                      => 'fc-rapid-bucuresti',
+	'FC Argeș'                   => 'fc-arges',
+	'UTA Arad'                   => 'uta-arad',
+	'FCSB'                       => 'fcsb',
+	'Oțelul Galați'              => 'otelul-galati',
+	'FC Botoșani'                => 'fc-botosani',
+	'Csíkszereda Miercurea Ciuc' => 'fk-csikszereda',
+	'Petrolul Ploiești'          => 'petrolul-ploiesti',
+	'Farul Constanța'            => 'fc-farul-constanta',
+	'Corvinul Hunedoara'         => 'corvinul-hunedoara',
+	'Sepsi OSK'                  => 'sepsi-osk',
+	'FC Voluntari'               => 'voluntari',
+);
+
+/**
+ * Lotul și antrenorul unui club de SuperLiga din pagina lui de pe superliga.ro. 24 de ore în cache.
+ * Întoarce [ 'lot' => [...], 'antrenor' => [...] ] sau null.
+ */
+function fr_lpf_lot( $club ) {
+	$slug = FR_LPF_CLUBURI[ $club->name ] ?? '';
+	if ( ! $slug ) {
+		return null;
+	}
+	$cheie = 'fr_lpf_lot_' . $slug;
+	$rez   = get_transient( $cheie );
+	if ( is_array( $rez ) ) {
+		return $rez ?: null;
+	}
+	$h = fr_ss_cere( 'https://www.superliga.ro/cluburi/' . $slug );
+	if ( ! $h ) {
+		$vechi = get_option( 'fr_lpf_lot_ultim_' . $slug );
+		set_transient( $cheie, is_array( $vechi ) ? $vechi : array(), 2 * HOUR_IN_SECONDS );
+		return is_array( $vechi ) ? $vechi : null;
+	}
+	$nume = function ( $s ) {
+		$s = trim( html_entity_decode( wp_strip_all_tags( $s ), ENT_QUOTES, 'UTF-8' ) );
+		return trim( preg_replace( '/\s+/', ' ', str_contains( $s, ',' ) ? implode( ' ', array_reverse( array_map( 'trim', explode( ',', $s, 2 ) ) ) ) : $s ) );
+	};
+	$sectiuni = array( 'Portari' => 'portar', 'Fundași' => 'fundas', 'Mijlocași' => 'mijlocas', 'Atacanți' => 'atacant' );
+	$poz      = array();
+	foreach ( array_keys( $sectiuni ) as $titlu ) {
+		$p = strpos( $h, '>' . $titlu . '<' );
+		if ( false !== $p ) {
+			$poz[ $titlu ] = $p;
+		}
+	}
+	asort( $poz );
+	$chei = array_keys( $poz );
+	$lot  = array();
+	foreach ( $chei as $i => $titlu ) {
+		$bucata = substr( $h, $poz[ $titlu ], ( isset( $chei[ $i + 1 ] ) ? $poz[ $chei[ $i + 1 ] ] : strlen( $h ) ) - $poz[ $titlu ] );
+		preg_match_all( '~<tr[^>]*>\s*<td[^>]*>\s*(\d*)\s*</td>\s*<td[^>]*>\s*<a[^>]*href="/jucatori/[^"]*"[^>]*>.*?<span[^>]*>([^<]+)</span>\s*</a>\s*</td>\s*<td[^>]*>\s*(\d*)\s*</td>\s*<td[^>]*>.*?fi fi-([a-z-]+)~s', $bucata, $rand, PREG_SET_ORDER );
+		foreach ( $rand as $r ) {
+			$j = array( 'nume' => $nume( $r[2] ), 'post' => $sectiuni[ $titlu ] );
+			if ( '' !== $r[1] ) {
+				$j['nr'] = (int) $r[1];
+			}
+			if ( '' !== $r[3] ) {
+				$j['varsta'] = (int) $r[3];
+			}
+			$tara = fr_lpf_tara( $r[4] );
+			if ( $tara ) {
+				$j['nationalitate'] = $tara;
+			}
+			$lot[] = $j;
+		}
+	}
+	$rez = array();
+	if ( $lot ) {
+		$rez['lot'] = $lot;
+		if ( preg_match( '~>Antrenor<.*?href="/cluburi/[^"]+/staff/[^"]*"[^>]*>.*?<span[^>]*>([^<]+)</span>~s', $h, $a ) ) {
+			$rez['antrenor'] = array( 'nume' => $nume( $a[1] ) );
+		}
+	}
+	update_option( 'fr_lpf_lot_ultim_' . $slug, $rez, false );
+	set_transient( $cheie, $rez, DAY_IN_SECONDS );
+	return $rez ?: null;
+}
+
+/**
+ * Codurile de țară din steagurile superliga.ro (ISO 3166-1 alfa-2) → numele în română.
+ */
+function fr_lpf_tara( $cod ) {
+	$t = array(
+		'ro' => 'România', 'md' => 'Republica Moldova', 'pt' => 'Portugalia', 'br' => 'Brazilia', 'es' => 'Spania', 'fr' => 'Franța',
+		'it' => 'Italia', 'rs' => 'Serbia', 'hr' => 'Croația', 'bg' => 'Bulgaria', 'hu' => 'Ungaria', 'ng' => 'Nigeria', 'gh' => 'Ghana',
+		'sn' => 'Senegal', 'ci' => 'Coasta de Fildeș', 'ar' => 'Argentina', 'co' => 'Columbia', 'nl' => 'Olanda', 'be' => 'Belgia',
+		'de' => 'Germania', 'al' => 'Albania', 'mk' => 'Macedonia de Nord', 'ba' => 'Bosnia și Herțegovina', 'me' => 'Muntenegru',
+		'si' => 'Slovenia', 'sk' => 'Slovacia', 'cz' => 'Cehia', 'pl' => 'Polonia', 'ua' => 'Ucraina', 'gr' => 'Grecia', 'cy' => 'Cipru',
+		'tr' => 'Turcia', 'il' => 'Israel', 'gn' => 'Guineea', 'ml' => 'Mali', 'cg' => 'Congo', 'cd' => 'RD Congo', 'ga' => 'Gabon',
+		'tg' => 'Togo', 'bf' => 'Burkina Faso', 'ao' => 'Angola', 'cv' => 'Capul Verde', 'gw' => 'Guineea-Bissau', 'dz' => 'Algeria',
+		'ma' => 'Maroc', 'tn' => 'Tunisia', 'eg' => 'Egipt', 'uy' => 'Uruguay', 've' => 'Venezuela', 'py' => 'Paraguay', 'cl' => 'Chile',
+		'pe' => 'Peru', 'ec' => 'Ecuador', 'us' => 'SUA', 'jp' => 'Japonia', 'kr' => 'Coreea de Sud', 'at' => 'Austria', 'ch' => 'Elveția',
+		'gb-eng' => 'Anglia', 'gb-sct' => 'Scoția', 'gb-wls' => 'Țara Galilor', 'gb-nir' => 'Irlanda de Nord', 'ie' => 'Irlanda',
+		'xk' => 'Kosovo', 'ge' => 'Georgia', 'am' => 'Armenia', 'az' => 'Azerbaidjan', 'lt' => 'Lituania', 'lv' => 'Letonia',
+		'ee' => 'Estonia', 'fi' => 'Finlanda', 'se' => 'Suedia', 'no' => 'Norvegia', 'dk' => 'Danemarca', 'is' => 'Islanda',
+		'by' => 'Belarus', 'ru' => 'Rusia', 'kz' => 'Kazahstan', 'mx' => 'Mexic', 'ca' => 'Canada', 'au' => 'Australia', 'gm' => 'Gambia',
+		'sl' => 'Sierra Leone', 'lr' => 'Liberia', 'bj' => 'Benin', 'ne' => 'Niger', 'zm' => 'Zambia', 'zw' => 'Zimbabwe',
+		'za' => 'Africa de Sud', 'ke' => 'Kenya', 'cw' => 'Curaçao', 'sr' => 'Surinam', 'ht' => 'Haiti', 'jm' => 'Jamaica',
+		'cr' => 'Costa Rica', 'pa' => 'Panama', 'hn' => 'Honduras', 'mr' => 'Mauritania', 'km' => 'Comore', 'mg' => 'Madagascar',
+		'bi' => 'Burundi', 'rw' => 'Rwanda', 'ug' => 'Uganda', 'tz' => 'Tanzania', 'cm' => 'Camerun', 'lu' => 'Luxemburg', 'mt' => 'Malta',
+	);
+	return $t[ $cod ] ?? '';
+}
