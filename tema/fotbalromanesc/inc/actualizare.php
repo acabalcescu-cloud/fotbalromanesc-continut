@@ -36,8 +36,14 @@ function fr_info_tema_depozit( $proaspat = false ) {
 		return $info;
 	}
 	$citeste = function ( $f ) {
-		$r = wp_remote_get( fr_repo_tema_url( $f ) . '?t=' . time(), array( 'timeout' => 15 ) );
-		return ( ! is_wp_error( $r ) && 200 === (int) wp_remote_retrieve_response_code( $r ) ) ? trim( wp_remote_retrieve_body( $r ) ) : '';
+		// Întâi cu ?t= (ocolește cache-ul); dacă GitHub refuză (limită pe IP), fără (din cache, cel mult 5 minute vechi).
+		foreach ( array( '?t=' . time(), '' ) as $q ) {
+			$r = wp_remote_get( fr_repo_tema_url( $f ) . $q, array( 'timeout' => 15 ) );
+			if ( ! is_wp_error( $r ) && 200 === (int) wp_remote_retrieve_response_code( $r ) ) {
+				return trim( wp_remote_retrieve_body( $r ) );
+			}
+		}
+		return '';
 	};
 	$ver = $citeste( 'versiune.txt' );
 	$sha = strtolower( $citeste( 'sha256.txt' ) );
