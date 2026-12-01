@@ -17,6 +17,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comun import DEPOZIT, STARE, acum, blocheaza, curl, git_pull, incarca, jurnal, ruleaza_claude, salveaza
 
 CAUTARI = [
+    # SuperLiga primele (lista e tăiată la 120 de candidați)
+    'SuperLiga', 'SuperLiga antrenor', 'SuperLiga transfer', 'SuperLiga etapa', 'FCSB', 'CFR Cluj', 'Universitatea Craiova',
+    'Rapid București', 'Dinamo București', 'Farul Constanța', 'Universitatea Cluj', 'Petrolul Ploiești', 'Oțelul Galați',
     # Stranierii (jucători și antrenori români în străinătate)
     'fotbalist român gol străinătate', 'stranieri români fotbal', 'Radu Drăgușin', 'Cristi Chivu Inter', 'Ianis Hagi',
     'Dennis Man', 'Valentin Mihăilă', 'Andrei Rațiu', 'Ionuț Radu', 'Daniel Bîrligea', 'Răzvan Marin', 'Louis Munteanu',
@@ -24,8 +27,7 @@ CAUTARI = [
     # Fotbal feminin
     'Superliga feminină', 'fotbal feminin România', 'naționala feminină România',
     'Cupa României fotbal', 'Cupa României grupe',
-    'SuperLiga', 'SuperLiga antrenor demis', 'SuperLiga transfer', 'naționala României', 'selecționerul României',
-    'FCSB', 'CFR Cluj', 'Universitatea Craiova', 'Rapid București', 'Dinamo București',
+    'SuperLiga antrenor demis', 'naționala României', 'selecționerul României',
     'Liga 2 fotbal antrenor', 'Liga 2 transfer', 'Liga 3 fotbal antrenor', 'naționala României convocare',
     'naționala de tineret România', 'antrenor demis Liga 2', 'FRF Liga 2 sancțiune',
 ]
@@ -53,7 +55,7 @@ def candidati():
                 continue
             titluri.add(titlu)
             noi.append({'titlu': titlu, 'link': link, 'cautare': q, 'data': data.isoformat()})
-    return noi[:80]
+    return noi[:120]
 
 
 def main():
