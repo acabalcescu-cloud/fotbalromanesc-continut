@@ -9,10 +9,11 @@ Rulare manuală:  python3 mac/liga2.py              (verificare + Claude dacă e
 """
 import datetime as dt
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from comun import (DEPOZIT, LIVESCORE, RO, STARE, acum, blocheaza, curl_json, git_pull, incarca, jurnal,
+from comun import (DEPOZIT, LIVESCORE, RO, STARE, acum, blocheaza, curl, curl_json, git_pull, incarca, jurnal,
                    ruleaza_claude, salveaza, slug)
 
 INCERCARI = os.path.join(STARE, 'liga2-incercari.json')
@@ -25,6 +26,34 @@ COMPETITII = [
     ('cupa-romaniei', 'Cupa României', ['romania/romania-cup-group-a', 'romania/romania-cup-group-b',
                                         'romania/romania-cup-group-c', 'romania/romania-cup-group-d', 'romania/cup']),
 ]
+
+# Competițiile fără LiveScore, luate din fluxul SuperScore: (slug pe site, etichetă, pagina competiției pe superscore.live).
+SUPERSCORE = [
+    ('superliga-feminina', 'Superliga feminină', 'women-superliga/gi7btryj'),
+]
+SS_FLUX = 'https://scorealarm-stats.freetls.fastly.net/v2/soccer/'
+
+
+def meciuri_superscore():
+    """Meciurile terminate din competițiile SuperScore, în forma folosită mai jos."""
+    for comp, eticheta, cale in SUPERSCORE:
+        m = re.search(r'[?&]season=([A-Za-z0-9]{10,40})', curl('https://superscore.live/ro-RO/fotbal/competitii/' + cale))
+        if not m:
+            continue
+        d = curl_json(SS_FLUX + 'fixtures/season/rosuperscore/ro-RO?season-id=' + m.group(1))
+        for e in (d or {}).get('events', []):
+            if e.get('match_state') != 2:
+                continue
+            sc = {x['type']: x for x in e.get('scores', [])}
+            s = sc.get(6) or sc.get(0)
+            if not s:
+                continue
+            start = dt.datetime.fromtimestamp(e['match_date']['seconds'], dt.timezone.utc).astimezone(RO)
+            curat = lambda n: re.sub(r'\s*\((F|W)\)\s*$', '', n)
+            yield {'comp': comp, 'eticheta': eticheta, 'cale': 'superscore:' + cale, 'eid': e['id'], 'start': start,
+                   'gazde': curat(e['team1']['name']), 'oaspeti': curat(e['team2']['name']),
+                   'scor': [int(s['team1']), int(s['team2'])], 'runda': (e.get('week') or {}).get('value', ''),
+                   'prefix': 'feminin-'}
 
 
 def evenimente():
@@ -65,6 +94,18 @@ def meciuri_de_scris():
                     'competitie': comp, 'eticheta': eticheta, 'cale_livescore': cale,
                     'gazde_livescore': gazde, 'oaspeti_livescore': oaspeti,
                     'scor': [int(e['Tr1']), int(e['Tr2'])], 'pauza': [e.get('Trh1'), e.get('Trh2')]})
+    for x in meciuri_superscore():
+        ore = (acum() - x['start']).total_seconds() / 3600
+        if ore < 2 or ore > 36:
+            continue
+        ident = f"{x['start']:%Y-%m-%d}-{x['prefix']}{slug(x['gazde'])}-{slug(x['oaspeti'])}"
+        if os.path.exists(os.path.join(DEPOZIT, 'articole', ident + '.json')):
+            continue
+        if acum().timestamp() - incercari.get(ident, 0) < 15 * 60:
+            continue
+        noi.append({'id': ident, 'eid': x['eid'], 'start': x['start'].isoformat(), 'runda': x['runda'],
+                    'competitie': x['comp'], 'eticheta': x['eticheta'], 'cale_livescore': x['cale'],
+                    'gazde_livescore': x['gazde'], 'oaspeti_livescore': x['oaspeti'], 'scor': x['scor'], 'pauza': [None, None]})
     return noi[:MAX_PE_RULARE]
 
 
