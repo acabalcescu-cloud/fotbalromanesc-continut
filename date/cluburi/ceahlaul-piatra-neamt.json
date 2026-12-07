@@ -6,10 +6,6 @@
   "capacitate": 18000,
   "maps": "https://maps.google.com/?q=Stadionul+Ceahl%C4%83ul+Piatra+Neam%C8%9B"
  },
- "antrenor": {
-  "nume": "Daniel Stoica",
-  "nationalitate": "România"
- },
  "lot": [
   {
    "nr": 67,
@@ -185,13 +181,15 @@
   }
  ],
  "stema": "https://upload.wikimedia.org/wikipedia/en/d/df/CSM_Ceahlaul_badge.png",
- "actualizat": "2026-11-22",
+ "actualizat": "2026-12-07",
  "surse": [
   "https://www.transfermarkt.com/csm-ceahlaul-piatra-neamt/kader/verein/8687/plus/1",
   "https://www.transfermarkt.com/csm-ceahlaul-piatra-neamt/mitarbeiter/verein/8687",
   "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B",
   "https://intermediatv.ro/2026/08/28/daniel-stoica-va-antrena-ceahlaul/",
   "https://mesagerulneamt.ro/2026/11/csm-ceahlaul-piatra-neamt-a-rezistat-doar-18-minute-in-duelul-cu-prima-clasata-in-ierarhia-seriei/",
-  "https://mesagerulneamt.ro/2026/11/l3s1-csm-ceahlaul-piatra-neamt-si-a-consolidat-ultimul-loc-din-clasament-o-faza-controversata-a-fost-sau-nu-gol-in-minutul-52/"
+  "https://mesagerulneamt.ro/2026/11/l3s1-csm-ceahlaul-piatra-neamt-si-a-consolidat-ultimul-loc-din-clasament-o-faza-controversata-a-fost-sau-nu-gol-in-minutul-52/",
+  "https://liga2.prosport.ro/liga-3/antrenorul-daniel-stoica-si-a-anuntat-plecarea-de-la-ceahlaul-19410520",
+  "https://mesagerulneamt.ro/2026/12/nimic-bun-la-ceahlaul-piatra-neamt-antrenorul-si-a-anuntat-demisia-pleaca-presedintele-si-falimentul-e-tot-mai-aproape/"
  ]
 }
