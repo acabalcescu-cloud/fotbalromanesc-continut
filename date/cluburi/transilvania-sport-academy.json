@@ -1,0 +1,152 @@
+{
+ "nume": "Transilvania Sport Academy",
+ "stadion": {
+  "nume": "Baza Luceafărul Felix",
+  "maps": "https://maps.google.com/?q=Baza+Luceafarul+Felix+Baile+Felix"
+ },
+ "antrenor": {
+  "nume": "Ovidiu Lazăr",
+  "nationalitate": "România"
+ },
+ "lot": [
+  {
+   "nr": 1,
+   "nume": "Cosmin Verdeș",
+   "post": "portar",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 12,
+   "nume": "Raul Buta",
+   "post": "portar",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 4,
+   "nume": "Sergiu Bactăr",
+   "post": "fundas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Adrian Micaș",
+   "post": "fundas",
+   "varsta": 38,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 14,
+   "nume": "Laviniu Dărăban",
+   "post": "fundas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 2,
+   "nume": "Florin Pop",
+   "post": "fundas",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 7,
+   "nume": "Andrei Catană",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 18,
+   "nume": "Cyrus Habakuk",
+   "post": "mijlocas",
+   "varsta": 31,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nr": 8,
+   "nume": "Raul Ember",
+   "post": "mijlocas",
+   "varsta": 38,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 17,
+   "nume": "David Bone",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 19,
+   "nume": "Sebastian Iuga",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 6,
+   "nume": "Ricardo Bartha",
+   "post": "mijlocas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 11,
+   "nume": "Laurențiu Prundaru",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 10,
+   "nume": "Bogdan Hogaș",
+   "post": "mijlocas",
+   "varsta": 16,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 16,
+   "nume": "Denis Cociuba",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 98,
+   "nume": "Iannis Negruț",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Șumălan",
+   "post": "atacant",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Patrick Boroș",
+   "post": "atacant",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 28,
+   "nume": "Daniel Duma",
+   "post": "atacant",
+   "varsta": 21,
+   "nationalitate": "România"
+  }
+ ],
+ "actualizat": "2026-12-08",
+ "surse": [
+  "https://www.transfermarkt.com/acs-transylvania-sport-academy/kader/verein/139223/saison_id/2026/plus/1",
+  "https://www.bihon.ro/sport-local/cs-bihorul-beius-a-pierdut-dintr-un-penalty-facut-cadou-gazdelor-in-prelungiri-tsa-a-inregistrat-un-nou-esec-pe-teren-propriu-5483580/",
+  "https://www.bihon.ro/sport-local/lotus-baile-felix-a-regasit-drumul-spre-victorie-intr-un-meci-cu-sase-goluri-5462832/",
+  "https://en.wikipedia.org/wiki/Ovidiu_Laz%C4%83r",
+  "https://www.ebihoreanul.ro/stiri/zi-fara-puncte-pentru-echipele-bihorene-din-liga-3-beiusul-a-pierdut-in-prelungiri-tsa-a-cedat-la-scor-207136.html",
+  "https://vasiledale.ro/2026/12/06/cronica-etapei-a-16-a-liga-3-seria-8-sanatatea-castiga-derbiul-de-la-baia-mare-recea-urca-pe-locul-4-sighetul-invinge-beiusul-in-prelungiri/"
+ ]
+}

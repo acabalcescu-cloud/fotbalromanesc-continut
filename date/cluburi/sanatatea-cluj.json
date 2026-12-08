@@ -1,0 +1,247 @@
+{
+ "nume": "Sănătatea Cluj",
+ "oras": "Cluj-Napoca",
+ "site": "https://www.cssanatatea.ro/",
+ "stadion": {
+  "nume": "Stadionul Clujana",
+  "maps": "https://maps.google.com/?q=Stadionul+Clujana+Cluj-Napoca"
+ },
+ "antrenor": {
+  "nume": "Vasile Miriuță",
+  "nationalitate": "România"
+ },
+ "lot": [
+  {
+   "nr": 12,
+   "nume": "Claudiu Chindriș",
+   "post": "portar",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 34,
+   "nume": "Cristian Bălgrădean",
+   "post": "portar",
+   "varsta": 38,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sorin Ghenescu",
+   "post": "portar",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Ciaca",
+   "post": "portar",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 99,
+   "nume": "Darius Salak",
+   "post": "portar",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Christian Tand",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 3,
+   "nume": "Emanuel Negru",
+   "post": "fundas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 5,
+   "nume": "Damian Cimpoeșu",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Denis Milchiș",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luca Podea-Oltean",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 6,
+   "nume": "David Milchiș",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 13,
+   "nume": "Cătălin Creț",
+   "post": "fundas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 7,
+   "nume": "Andrei Dinescu",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 15,
+   "nume": "Gaddo Abubakar",
+   "post": "fundas",
+   "varsta": 22,
+   "nationalitate": "Ghana"
+  },
+  {
+   "nr": 97,
+   "nume": "Antonio Panin",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Laley Fofana",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "Franța"
+  },
+  {
+   "nume": "Călin Harfaș",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Sebastian Bentan",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alberto Clada",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 28,
+   "nume": "Junior Bessong",
+   "post": "mijlocas",
+   "varsta": 28,
+   "nationalitate": "Camerun"
+  },
+  {
+   "nr": 8,
+   "nume": "Raul Saroși",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 10,
+   "nume": "Darius Vescan",
+   "post": "mijlocas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ștefan Rusu",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 22,
+   "nume": "Hussaini Sanusi",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "Nigeria"
+  },
+  {
+   "nr": 96,
+   "nume": "Denis Paul",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 20,
+   "nume": "Joseph Aidoo",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "Ghana"
+  },
+  {
+   "nume": "Jayden Rus",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 11,
+   "nume": "Paul Crișan",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Banyoi",
+   "post": "atacant",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Andras",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Pop",
+   "post": "atacant",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Tudor Cociș",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 21,
+   "nume": "Dorin Goga",
+   "post": "atacant",
+   "varsta": 42,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alin Baciu",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/4/43/Sigla_CS_Sanatatea.png",
+ "actualizat": "2026-12-08",
+ "surse": [
+  "https://www.transfermarkt.com/sanatatea-cluj/kader/verein/34972/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/sanatatea-cluj/stadion/verein/34972",
+  "https://www.transfermarkt.com/sanatatea-cluj/mitarbeiter/verein/34972",
+  "https://en.wikipedia.org/wiki/CS_S%C4%83n%C4%83tatea_Servicii_Publice_Cluj",
+  "https://24news.ro/liga-3-infrangere-pentru-minaur-in-duelul-cu-sanatatea-cluj/",
+  "https://vasiledale.ro/2026/12/06/cronica-etapei-a-16-a-liga-3-seria-8-sanatatea-castiga-derbiul-de-la-baia-mare-recea-urca-pe-locul-4-sighetul-invinge-beiusul-in-prelungiri/"
+ ]
+}

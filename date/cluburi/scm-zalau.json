@@ -1,0 +1,212 @@
+{
+ "nume": "SCM Zalău",
+ "oras": "Zalău",
+ "site": "http://scmzalau.ro/",
+ "stadion": {
+  "nume": "Stadionul Municipal Zalău",
+  "capacitate": 3500,
+  "maps": "https://maps.google.com/?q=Stadionul+Municipal+Zalau"
+ },
+ "antrenor": {
+  "nume": "Ștefan Odoroabă",
+  "nationalitate": "România"
+ },
+ "lot": [
+  {
+   "nume": "Dinu Moldovan",
+   "post": "portar",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Pop",
+   "post": "portar",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Leonard Mureșan",
+   "post": "portar",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Patrick Codaț",
+   "post": "portar",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Ștefan Cană",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Daniel Pop",
+   "post": "fundas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Jean-Marc Kouadio",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "Coasta de Fildeș"
+  },
+  {
+   "nume": "Adrian Ioniță",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Sima",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Dohan",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Luca Frențiu",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florin Pop",
+   "post": "fundas",
+   "varsta": 26,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Mihai Stancu",
+   "post": "mijlocas",
+   "varsta": 30,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florian Varga",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Naghiu",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Nicușor Brîncoveanu",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Lambru",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Csoknádi",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Casian Petea",
+   "post": "mijlocas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cristian Iacob",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cătălin Anghelov",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Gabriel Radu",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Costea",
+   "post": "mijlocas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Răzvan Neag",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Jula",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Vlad Danale",
+   "post": "atacant",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Istrate",
+   "post": "atacant",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "James Amasihohu",
+   "post": "atacant",
+   "varsta": 26,
+   "nationalitate": "Belgia"
+  },
+  {
+   "nume": "Rémi Emeriau",
+   "post": "atacant",
+   "varsta": 28,
+   "nationalitate": "Franța"
+  },
+  {
+   "nume": "Tudor Iov",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Simon Ngoh",
+   "post": "atacant",
+   "varsta": 27,
+   "nationalitate": "Camerun"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/1/12/SCM_Zal%C4%83u_logo.png",
+ "actualizat": "2026-12-08",
+ "surse": [
+  "https://www.transfermarkt.com/scm-zalau/kader/verein/84455/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/scm-zalau/stadion/verein/84455",
+  "https://www.transfermarkt.com/scm-zalau/mitarbeiter/verein/84455",
+  "https://en.wikipedia.org/wiki/SCM_Zal%C4%83u",
+  "https://dincolodesport.eu/s-a-incheiat-meciul-unirea-tasnad-scm-zalau-a-fost-ultimul-de-pe-teren-propriu-pentru-satmareni/",
+  "https://liga2.prosport.ro/liga-3/scm-zalau-merge-pe-mana-lui-stefan-odoroaba-si-in-sezonul-2026-2027-de-liga-3-19389386"
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "nume": "Minaur Baia Mare",
+ "oras": "Baia Mare",
+ "site": "https://csminaur.ro/fotbal/",
+ "stadion": {
+  "nume": "Stadionul Viorel Mateianu",
+  "maps": "https://maps.google.com/?q=Stadionul+Viorel+Mateianu+Baia+Mare"
+ },
+ "antrenor": {
+  "nume": "Paul Pîrvulescu",
+  "nationalitate": "România",
+  "varsta": 38
+ },
+ "lot": [
+  {
+   "nr": 1,
+   "nume": "Andrei Tancău",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 73,
+   "nume": "Marco Suldac",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 99,
+   "nume": "Gabriel Grigorie",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 4,
+   "nume": "Vlad Fărcășan",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 90,
+   "nume": "Costin Ghiocel",
+   "post": "fundas",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 44,
+   "nume": "Eduardo Puerari",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "Brazilia"
+  },
+  {
+   "nr": 3,
+   "nume": "Mihai Șandru",
+   "post": "fundas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 22,
+   "nume": "Darius Mureșan",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 30,
+   "nume": "Sebastian Radu",
+   "post": "fundas",
+   "varsta": 21,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 79,
+   "nume": "Cristian Iosif",
+   "post": "fundas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 14,
+   "nume": "Dragoș Nedelcu",
+   "post": "mijlocas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 6,
+   "nume": "Raul Krausz",
+   "post": "mijlocas",
+   "varsta": 31,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 47,
+   "nume": "Robert Filip",
+   "post": "mijlocas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 10,
+   "nume": "Andy Bădici",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 17,
+   "nume": "Denis Buhai",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 7,
+   "nume": "Emanuel Dat",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 88,
+   "nume": "Alessio Calotă",
+   "post": "mijlocas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 8,
+   "nume": "Raul Șteau",
+   "post": "mijlocas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 11,
+   "nume": "Raphael Stănescu",
+   "post": "mijlocas",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 19,
+   "nume": "Raul Vitan",
+   "post": "mijlocas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 27,
+   "nume": "Dorin Toma",
+   "post": "mijlocas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 97,
+   "nume": "Viorel Chinde",
+   "post": "atacant",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 80,
+   "nume": "David Ilcu",
+   "post": "atacant",
+   "varsta": 16,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 9,
+   "nume": "Alexandru Buziuc",
+   "post": "atacant",
+   "varsta": 32,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 29,
+   "nume": "Paul Mercioiu",
+   "post": "atacant",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 93,
+   "nume": "David Ciubăncan",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/ro/0/0f/CS_Minaur_Baia_Mare_%28fotbal%29_Logo.png",
+ "actualizat": "2026-12-08",
+ "surse": [
+  "https://www.transfermarkt.com/minaur-baia-mare/kader/verein/11267/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/minaur-baia-mare/stadion/verein/11267",
+  "https://www.transfermarkt.com/minaur-baia-mare/mitarbeiter/verein/11267",
+  "https://en.wikipedia.org/wiki/CS_Minaur_Baia_Mare_(football)",
+  "https://en.wikipedia.org/wiki/Paul_P%C3%AErvulescu",
+  "https://2mnews.ro/o-infrangere-frustranta-minaur-pierde-la-baia-mare-derbyul-seriei-in-urma-unor-gafe-majore-prin-doua-goluri-primite-in-ultimele-2-minute-din-prelungiri/",
+  "https://vasiledale.ro/2026/12/06/cronica-etapei-a-16-a-liga-3-seria-8-sanatatea-castiga-derbiul-de-la-baia-mare-recea-urca-pe-locul-4-sighetul-invinge-beiusul-in-prelungiri/"
+ ]
+}

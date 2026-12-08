@@ -1,0 +1,218 @@
+{
+ "nume": "Lotus Băile Felix",
+ "oras": "Băile Felix",
+ "stadion": {
+  "nume": "Stadionul Comunal Sânmartin",
+  "capacitate": 1000,
+  "maps": "https://maps.google.com/?q=Stadionul+Comunal+Sanmartin+Bihor"
+ },
+ "antrenor": {
+  "nume": "Cosmin Bodea",
+  "nationalitate": "România"
+ },
+ "lot": [
+  {
+   "nr": 12,
+   "nume": "Eusebiu Urian",
+   "post": "portar",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Eduard Beke",
+   "post": "portar",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "David Popa",
+   "post": "portar",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 21,
+   "nume": "Loren Ioviță",
+   "post": "fundas",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 23,
+   "nume": "Daniel Stan",
+   "post": "fundas",
+   "varsta": 27,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Pintea",
+   "post": "fundas",
+   "varsta": 37,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 4,
+   "nume": "Tamás Paublusztig",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Nagy",
+   "post": "fundas",
+   "varsta": 25,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 25,
+   "nume": "Cătălin Chencian",
+   "post": "fundas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 5,
+   "nume": "Marian Arsene",
+   "post": "fundas",
+   "varsta": 35,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Alexandru Cherecheș",
+   "post": "fundas",
+   "varsta": 29,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 17,
+   "nume": "Patrick Avram",
+   "post": "fundas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 2,
+   "nume": "Andrei Macra",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 92,
+   "nume": "Radu Sălăjan",
+   "post": "fundas",
+   "varsta": 19,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 8,
+   "nume": "Darius Gheban",
+   "post": "mijlocas",
+   "varsta": 23,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 3,
+   "nume": "Yaya Diaby",
+   "post": "mijlocas",
+   "varsta": 29,
+   "nationalitate": "Franța"
+  },
+  {
+   "nr": 6,
+   "nume": "Denis Sala",
+   "post": "mijlocas",
+   "varsta": 20,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Florin Bancs",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 14,
+   "nume": "Vadim Calugher",
+   "post": "mijlocas",
+   "varsta": 31,
+   "nationalitate": "Republica Moldova"
+  },
+  {
+   "nume": "Andrei Hosu",
+   "post": "mijlocas",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 7,
+   "nume": "Tiberiu Serediuc",
+   "post": "mijlocas",
+   "varsta": 34,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 11,
+   "nume": "Ianis Bere",
+   "post": "mijlocas",
+   "varsta": 18,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 15,
+   "nume": "Patrick Rogojan",
+   "post": "mijlocas",
+   "varsta": 17,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Cosmin Meșter",
+   "post": "atacant",
+   "varsta": 24,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 26,
+   "nume": "Travis Kpegouni",
+   "post": "atacant",
+   "varsta": 20,
+   "nationalitate": "Germania"
+  },
+  {
+   "nume": "Marius Hosu",
+   "post": "atacant",
+   "varsta": 33,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 10,
+   "nume": "Sergiu Pop",
+   "post": "atacant",
+   "varsta": 36,
+   "nationalitate": "România"
+  },
+  {
+   "nr": 9,
+   "nume": "Raul Tămaș",
+   "post": "atacant",
+   "varsta": 22,
+   "nationalitate": "România"
+  },
+  {
+   "nume": "Andrei Cherman",
+   "post": "atacant",
+   "varsta": 19,
+   "nationalitate": "România"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/8/8b/CS_Lotus_B%C4%83ile_Felix_logo.png",
+ "actualizat": "2026-12-08",
+ "surse": [
+  "https://www.transfermarkt.com/csc-sanmartin/kader/verein/44810/saison_id/2026/plus/1",
+  "https://www.transfermarkt.com/csc-sanmartin/stadion/verein/44810",
+  "https://www.transfermarkt.com/csc-sanmartin/mitarbeiter/verein/44810",
+  "https://en.wikipedia.org/wiki/CS_Lotus_B%C4%83ile_Felix",
+  "https://2mnews.ro/au-oprit-sirul-infrangerilor-sighetenii-au-invins-lotus-baile-felix-in-deplasarea-de-la-sanmartin-si-au-urcat-un-loc-in-clasamentul-seriei/",
+  "https://vasiledale.ro/2026/11/29/cronica-etapei-a-15-a-liga-3-seria-8-minaur-castiga-la-dej-recea-intoarce-scorul-cu-viitorul-sighetul-invinge-la-baile-felix-zalaul-marcheaza-de-opt-ori/"
+ ]
+}
