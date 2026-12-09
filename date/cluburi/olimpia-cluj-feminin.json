@@ -1,0 +1,19 @@
+{
+ "nume": "Olimpia Cluj (feminin)",
+ "oras": "Cluj-Napoca",
+ "fondat": 2010,
+ "site": "https://u-olimpiacluj.ro",
+ "antrenor": {
+  "nume": "Daniel Sima",
+  "nationalitate": "România"
+ },
+ "lot": [],
+ "surse": [
+  "https://ro.wikipedia.org/wiki/CFF_Olimpia_Cluj",
+  "https://en.wikipedia.org/wiki/FCU_Olimpia_Cluj",
+  "https://www.frf.ro/recomandate/prima-avancronica-din-sezonul-2026-2027-superliga-feminina-revine-pe-teren-in-acest-weekend/",
+  "https://www.frf.ro/recomandate/cu-un-pas-mai-aproape-de-finalul-sezonului-regular-cronica-etapei-13-din-superliga-feminina/",
+  "https://soccerdonna.de/en/daniel-sima/aufeinenblick/trainer_5771.html"
+ ],
+ "actualizat": "2026-12-09"
+}

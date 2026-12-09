@@ -1,0 +1,28 @@
+{
+ "nume": "Farul Constanța (feminin)",
+ "oras": "Constanța",
+ "fondat": 2022,
+ "site": "https://www.farulconstanta.com",
+ "stadion": {
+  "nume": "Stadionul Central al Academiei Gheorghe Hagi (Ovidiu)",
+  "maps": "https://maps.google.com/?q=Academia+Gheorghe+Hagi+Ovidiu"
+ },
+ "antrenor": {
+  "nume": "Raluca Sârghe-Simes",
+  "nationalitate": "România",
+  "varsta": 39
+ },
+ "lot": [],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/thumb/d/dd/FC_Farul_Constanta.svg/250px-FC_Farul_Constanta.svg.png",
+ "surse": [
+  "https://www.farulconstanta.com/echipa/farul-feminin/staff-tehnic",
+  "https://en.wikipedia.org/wiki/FCV_Farul_Constan%C8%9Ba_(women)",
+  "https://voyo.protv.ro/blog/111038-farul-constanta-minunea-invincibila-a-lui-hagi-echipa-de-fete-s-a-infiintat-in-2022-a-promovat-in-2023-si-a-devenit-campioana-in-2024",
+  "https://www.soccerdonna.de/en/farul-constana/stadion/verein_13157.html",
+  "https://www.ziuaconstanta.ro/stiri/sport/campioanele-de-la-farul-constanta-incep-noul-sezon-impotriva-nou-promovatei-rapid-la-ovidiu-950407.html",
+  "https://www.frf.ro/recomandate/avancronica-etapei-12-din-superliga-feminina/",
+  "https://www.sport.ro/liga-1/ea-este-raluca-sarghe-simes-antrenoarea-cu-care-gica-hagi-vrea-sa-scrie-istorie-la-farul-constanta.html",
+  "https://mx.soccerway.com/jugador/sarghe-raluca/8IWbapQ7"
+ ],
+ "actualizat": "2026-12-09"
+}

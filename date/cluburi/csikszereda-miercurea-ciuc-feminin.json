@@ -1,0 +1,132 @@
+{
+ "nume": "Csíkszereda Miercurea Ciuc (feminin)",
+ "oras": "Miercurea Ciuc",
+ "site": "https://www.fkcsikszereda.ro",
+ "stadion": {
+  "nume": "Burus Csaba Sportpark",
+  "maps": "https://maps.google.com/?q=Burus+Csaba+Sportpark+Miercurea+Ciuc"
+ },
+ "antrenor": {
+  "nume": "Péter Kollár",
+  "nationalitate": "Ungaria"
+ },
+ "lot": [
+  {
+   "nume": "Boglárka Balog",
+   "post": "portar"
+  },
+  {
+   "nume": "Sára Zselyke Heim",
+   "post": "portar"
+  },
+  {
+   "nr": 90,
+   "nume": "Bettina Böröcz",
+   "post": "portar"
+  },
+  {
+   "nume": "Eszter Szőke",
+   "post": "fundas"
+  },
+  {
+   "nume": "Pinja Eklund",
+   "post": "fundas"
+  },
+  {
+   "nume": "Leila Szolomájer",
+   "post": "fundas"
+  },
+  {
+   "nr": 26,
+   "nume": "Tereza Bednárová",
+   "post": "fundas"
+  },
+  {
+   "nr": 33,
+   "nume": "Noémi Vincze",
+   "post": "fundas"
+  },
+  {
+   "nr": 17,
+   "nume": "Csilla Balázs",
+   "post": "fundas"
+  },
+  {
+   "nr": 9,
+   "nume": "Anita Antal",
+   "post": "mijlocas"
+  },
+  {
+   "nume": "Anna Nyéki",
+   "post": "mijlocas"
+  },
+  {
+   "nume": "Ingrid Alexandra Pap-Ieney",
+   "post": "mijlocas"
+  },
+  {
+   "nr": 5,
+   "nume": "Antria Efstratiou",
+   "post": "mijlocas"
+  },
+  {
+   "nume": "Anna Ezer",
+   "post": "mijlocas"
+  },
+  {
+   "nr": 19,
+   "nume": "Boglárka Fülöp",
+   "post": "mijlocas"
+  },
+  {
+   "nume": "Aranka Orbán",
+   "post": "mijlocas"
+  },
+  {
+   "nume": "Andrea Herczeg",
+   "post": "mijlocas"
+  },
+  {
+   "nume": "Kitti Lőrincz",
+   "post": "mijlocas"
+  },
+  {
+   "nume": "Dorina Tănase",
+   "post": "mijlocas"
+  },
+  {
+   "nr": 15,
+   "nume": "Annabelle Natsi Nombot",
+   "post": "mijlocas"
+  },
+  {
+   "nr": 77,
+   "nume": "Jehona Shala",
+   "post": "atacant"
+  },
+  {
+   "nume": "Flóra Katona",
+   "post": "atacant"
+  },
+  {
+   "nr": 11,
+   "nume": "Panna Zán-Fábián",
+   "post": "atacant"
+  },
+  {
+   "nume": "Johanna Zvenyák",
+   "post": "atacant"
+  }
+ ],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/e/e9/FK_Miercurea_Ciuc_logo.png",
+ "surse": [
+  "https://www.fkcsikszereda.ro/csapatok/fk-csikszereda-noi-csapat",
+  "https://www.fkcsikszereda.ro/szakmai-stab/kollar-peter",
+  "https://www.fkcsikszereda.ro/noi-szuperliga-hetgolos-gyozelemmel-zartuk-az-evet_20261202132346",
+  "https://www.fkcsikszereda.ro/noi-szuperliga-elvitte-a-pontokat-csikszeredabol-a-farul_20261122141641",
+  "https://www.fkcsikszereda.ro/noi-szuperliga-herczeg-bombagoljaval-az-elre-alltunk_20261021124557",
+  "https://www.uefa.com/womenseuropacup/clubs/2613786--fk-csikszereda/squad/",
+  "https://www.frf.ro/recomandate/cu-un-pas-mai-aproape-de-finalul-sezonului-regular-cronica-etapei-13-din-superliga-feminina/"
+ ],
+ "actualizat": "2026-12-09"
+}

@@ -1,0 +1,22 @@
+{
+ "nume": "ACS Vasas (feminin)",
+ "oras": "Odorheiu Secuiesc",
+ "fondat": 2012,
+ "stadion": {
+  "nume": "Stadionul Municipal",
+  "maps": "https://maps.google.com/?q=Stadionul+Municipal+Odorheiu+Secuiesc"
+ },
+ "antrenor": {
+  "nume": "Kálmán Borsos"
+ },
+ "lot": [],
+ "stema": "https://upload.wikimedia.org/wikipedia/en/d/d7/Vasas_Femina_FC_logo.png",
+ "surse": [
+  "https://en.wikipedia.org/wiki/Vasas_Femina_FC",
+  "https://www.the-sports.org/football-soccer-acs-vasas-femina-odorhei-women-results-identity-equ77357.html",
+  "https://www.frf.ro/recomandate/stim-echipele-calificate-in-play-off-cronica-etapei-12-din-superliga-feminina/",
+  "https://www.frf.ro/recomandate/cu-un-pas-mai-aproape-de-finalul-sezonului-regular-cronica-etapei-13-din-superliga-feminina/",
+  "https://sport.szekelyhon.ro/labdarugas/lepeshatranyba-kerultek-a-csiki-lanyok-az-udvarhelyiek-megszereztek-elso-pontjukat"
+ ],
+ "actualizat": "2026-12-09"
+}
