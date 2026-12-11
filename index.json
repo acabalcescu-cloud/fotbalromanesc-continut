@@ -1,5 +1,10 @@
 {
  "articole": [
+  "articole/2026-12-11-stranieri-edi-iordanescu-watford-transferuri-qpr.json",
+  "articole/2026-12-11-stire-uta-arad-neaga-risc-depunctare-cfr-fifa.json",
+  "articole/2026-12-11-stire-farul-sabau-refuza-revenirea-alibec.json",
+  "articole/2026-12-11-stire-fcsb-sepsi-boutoutaou-accidentat-dragus-apt.json",
+  "articole/2026-12-11-stire-dan-nistor-pleaca-universitatea-cluj-derby-cfr.json",
   "articole/2026-12-11-stire-fcsb-denis-dragus-accidentat-sepsi.json",
   "articole/2026-12-11-stire-universitatea-craiova-locul-8-calcule-copenhaga.json",
   "articole/2026-12-11-stire-fc-botosani-chiribici-iftime-mihai-roman-pleaca.json",
@@ -553,6 +558,7 @@
  "actualizate": [
   "articole/2026-11-20-stire-fc-botosani-marius-croitoru-demis.json",
   "articole/2026-10-03-liga3-seria5-runda7.json",
-  "articole/2026-10-24-liga3-seria1-runda10.json"
+  "articole/2026-10-24-liga3-seria1-runda10.json",
+  "articole/2026-12-11-stire-fcsb-denis-dragus-accidentat-sepsi.json"
  ]
 }
