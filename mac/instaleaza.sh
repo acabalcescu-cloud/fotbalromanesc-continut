@@ -84,9 +84,24 @@ scrie_plist "$PLIST_VI" ro.fotbalromanesc.video video.py \
 scrie_plist "$PLIST_CL" ro.fotbalromanesc.cluburi cluburi.py \
   '<key>StartCalendarInterval</key><array><dict><key>Hour</key><integer>4</integer><key>Minute</key><integer>17</integer></dict><dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>17</integer></dict></array>' launchd-cluburi.log
 
+# porneste_agent <plist>: reactivează agentul (poate fi dezactivat cu launchctl disable), îl reîncarcă și reîncearcă;
+# eroarea „Bootstrap failed: 5” nu mai oprește instalarea celorlalte rutine.
+porneste_agent() {
+  local p="$1" eticheta; eticheta="$(basename "$1" .plist)"
+  plutil -lint -s "$p" || { echo "  $eticheta: plist invalid"; return 0; }
+  launchctl bootout "gui/$(id -u)" "$p" 2>/dev/null || launchctl bootout "gui/$(id -u)/$eticheta" 2>/dev/null || true
+  launchctl enable "gui/$(id -u)/$eticheta" 2>/dev/null || true
+  for i in 1 2 3 4 5; do
+    launchctl bootstrap "gui/$(id -u)" "$p" 2>/dev/null && { echo "  pornit: $eticheta"; return 0; }
+    launchctl print "gui/$(id -u)/$eticheta" >/dev/null 2>&1 && { echo "  pornit (deja incarcat): $eticheta"; return 0; }
+    sleep 2
+  done
+  echo "  NU am putut porni $eticheta: $(launchctl bootstrap "gui/$(id -u)" "$p" 2>&1 | head -1)"
+  return 0
+}
+
 for p in "$PLIST_L2" "$PLIST_L3" "$PLIST_ST" "$PLIST_CL" "$PLIST_VI"; do
-  launchctl bootout "gui/$(id -u)" "$p" 2>/dev/null || true
-  launchctl bootstrap "gui/$(id -u)" "$p"
+  porneste_agent "$p"
 done
 
 echo
