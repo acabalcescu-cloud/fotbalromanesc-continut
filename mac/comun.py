@@ -5,9 +5,13 @@ import json
 import os
 import re
 import subprocess
+import sys
 import time
 import unicodedata
 from zoneinfo import ZoneInfo
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import motor  # noqa: E402  motorul comun al redacției (Claude / model local / auto)
 
 DEPOZIT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STARE = os.path.join(DEPOZIT, '.stare-mac')
@@ -91,14 +95,10 @@ def ruleaza_claude(rutina, fisier_prompt, context, max_turns=80, timeout=3600):
     with open(os.path.join(DEPOZIT, 'mac', fisier_prompt), encoding='utf-8') as f:
         prompt = f.read() + '\n\n' + context
     start = time.time()
-    try:
-        r = subprocess.run(['claude', '-p', prompt, '--allowedTools', *UNELTE_CLAUDE, '--max-turns', str(max_turns),
-                            '--output-format', 'text'], cwd=DEPOZIT, capture_output=True, text=True, timeout=timeout)
-        raport = (r.stdout or r.stderr or '').strip()
-    except subprocess.TimeoutExpired:
-        raport = f'Timp depășit ({timeout}s)'
+    raport, motor_folosit = motor.ruleaza(['claude', '-p', prompt, '--allowedTools', *UNELTE_CLAUDE, '--max-turns',
+                                           str(max_turns), '--output-format', 'text'], f'fr.{rutina}', DEPOZIT, timeout=timeout)
     prima = raport.splitlines()[0] if raport else 'Fără raport'
-    jurnal(rutina, f'Claude a terminat în {int(time.time() - start)}s: {prima}')
+    jurnal(rutina, f'Agentul ({motor_folosit}) a terminat în {int(time.time() - start)}s: {prima}')
     with open(os.path.join(STARE, f'ultimul-raport-{rutina}.txt'), 'w', encoding='utf-8') as f:
         f.write(raport)
     if ERORI_CLAUDE.search(prima):

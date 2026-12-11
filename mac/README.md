@@ -1,5 +1,8 @@
 # Rutinele fotbalromanesc.ro pe Mac Studio
 
+**11.12.2026: motorul AI e comun celor trei redacții** (`mac/motor.py`, același fișier ca în povestilestiintei-continut). Implicit, rutinele scriu cu modelul local (Ollama), nu cu abonamentul Claude, iar tot ce scriu rămâne ciornă în WordPress. Reglajul: `~/.config/redactie/motor.json`. Instalare și stare pentru toate site-urile: `bash mac/redactie.sh` și `bash mac/redactie.sh --stare`, din depozitul povestilestiintei-continut.
+
+
 Cinci verificări automate, fără inteligență artificială. Claude Code pornește doar când găsesc ceva de scris, scrie articolele în depozit și face commit pe `main`. Site-ul le preia singur în cel mult 15 minute.
 
 | Rutina | Când | Ce face |
