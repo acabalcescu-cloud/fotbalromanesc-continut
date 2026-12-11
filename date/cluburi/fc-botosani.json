@@ -10,9 +10,8 @@
   "maps": "https://maps.google.com/?q=Stadionul+Municipal+Boto%C8%99ani"
  },
  "antrenor": {
-  "nume": "Marius Croitoru",
-  "nationalitate": "România",
-  "varsta": 46
+  "nume": "Felip Ortiz",
+  "nationalitate": "Spania"
  },
  "lot": [
   {
@@ -213,7 +212,7 @@
   }
  ],
  "stema": "https://upload.wikimedia.org/wikipedia/ro/thumb/e/e7/FC_Botosani_2022_logo.svg/250px-FC_Botosani_2022_logo.svg.png",
- "actualizat": "2026-11-19",
+ "actualizat": "2026-12-11",
  "surse": [
   "https://www.transfermarkt.com/fc-botosani/kader/verein/8818/saison_id/2026/plus/1",
   "https://www.transfermarkt.com/fc-botosani/mitarbeiter/verein/8818",
@@ -222,6 +221,7 @@
   "https://ro.wikipedia.org/wiki/FC_Botoșani",
   "https://ro.wikipedia.org/wiki/Stadionul_Municipal_Botoșani",
   "https://agerpres.ro/sport/2026/11/19/fotbal-marius-croitoru-fc-botosani---ne-dorim-sa-castigam-fiecare-meci-si-pe-cel-cu-fc-voluntari--1615050",
-  "https://pariurix.com/ponturi/fotbal/liga-1/fc-botosani-voluntari-fc-316996.html"
+  "https://pariurix.com/ponturi/fotbal/liga-1/fc-botosani-voluntari-fc-316996.html",
+  "https://www.digisport.ro/fotbal/liga-1/ce-e-asta-sat-fara-caini-valeriu-iftime-a-vazut-imaginile-puse-de-fc-botosani-pe-internet-si-s-a-blocat-4654969"
  ]
 }
