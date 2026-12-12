@@ -1,146 +1,146 @@
 {
- "actualizat": "2026-11-28 19:55",
+ "actualizat": "2026-12-12 19:50",
  "surse": [
   "https://superscore.live/ro-RO/fotbal/competitii/liga-3/i5ry2e11",
-  "https://liga2.prosport.ro/liga-3/etapa-15-din-liga-3-25-de-meciuri-sunt-programate-astazi-dintre-lideri-doar-cs-drobeta-si-minaur-baia-mare-intra-la-joc-vineri-19408836",
-  "https://dbonline.ro/urban-titu-spulberata-de-arsenal-tunari-pe-teren-propriu-intr-un-meci-de-cosmar/",
-  "https://telegrama.ro/article/cadou-pe-tabela-de-marcaj-lambru-a-adus-un-punct-blejoiului",
-  "https://telegrama.ro/article/liga-a-iii-a-etapa-a-xv-a-cso-baicoi-joaca-in-nocturna",
-  "https://opiniabuzau.ro/petrolul-taxata-de-la-11-metri-buzoienii-arata-cu-degetul-spre-arbitraj-dupa-esecul-de-la-tunari/",
-  "https://liga2.prosport.ro/liga-3/inca-un-meci-din-liga-3-decis-la-masa-verde-19408687"
+  "https://liga2.prosport.ro/liga-3/meciuri-si-rezultate-etapa-17-liga-3-sezon-2026-2027-19410769",
+  "https://liga2.prosport.ro/liga-3/etapa-16-din-liga-3-penultima-etapa-programata-in-2026-debuteaza-astazi-cu-18-jocuri-19409897",
+  "https://telegrama.ro/article/liga-a-iii-a-etapa-a-xvii-a-final-in-forta-pentru-cs-blejoi",
+  "https://dbonline.ro/flacara-moreni-gata-pentru-ultimul-meci-din-acest-an-avertismentul-antrenorului-cristinel-termure-nu-va-fi-un-meci-usor-calificarea-in-play-off-se-poate-decide-la-tunari/",
+  "https://opiniabuzau.ro/damir-a-plecat-vine-blejoiul-final-de-an-cu-puncte-pe-masa-si-pentru-olimpia/",
+  "https://liga2.prosport.ro/liga-3/liga-3-petrolul-berca-si-antrenorul-ionut-damir-au-incheiat-colaborarea-19410575"
  ],
  "clasament": [
   {
    "loc": 1,
    "echipa": "Flacăra Moreni",
-   "meciuri": 15,
-   "v": 13,
+   "meciuri": 17,
+   "v": 14,
    "e": 2,
-   "i": 0,
-   "gm": 55,
-   "gp": 12,
-   "pct": 41
+   "i": 1,
+   "gm": 57,
+   "gp": 13,
+   "pct": 44
   },
   {
    "loc": 2,
    "echipa": "CS Tunari",
-   "meciuri": 15,
-   "v": 12,
+   "meciuri": 17,
+   "v": 13,
    "e": 2,
-   "i": 1,
-   "gm": 49,
-   "gp": 15,
-   "pct": 38
+   "i": 2,
+   "gm": 51,
+   "gp": 17,
+   "pct": 41
   },
   {
    "loc": 3,
-   "echipa": "Petrolul Berca",
-   "meciuri": 15,
-   "v": 8,
-   "e": 2,
-   "i": 5,
-   "gm": 39,
-   "gp": 35,
-   "pct": 26
+   "echipa": "CS Blejoi",
+   "meciuri": 17,
+   "v": 9,
+   "e": 4,
+   "i": 4,
+   "gm": 31,
+   "gp": 22,
+   "pct": 31
   },
   {
    "loc": 4,
-   "echipa": "CS Blejoi",
-   "meciuri": 15,
-   "v": 7,
-   "e": 4,
-   "i": 4,
-   "gm": 26,
-   "gp": 22,
-   "pct": 25
+   "echipa": "Petrolul Berca",
+   "meciuri": 17,
+   "v": 9,
+   "e": 2,
+   "i": 6,
+   "gm": 41,
+   "gp": 39,
+   "pct": 29
   },
   {
    "loc": 5,
    "echipa": "Voința Crevedia",
-   "meciuri": 15,
-   "v": 7,
-   "e": 1,
+   "meciuri": 17,
+   "v": 8,
+   "e": 2,
    "i": 7,
-   "gm": 33,
-   "gp": 32,
-   "pct": 22
+   "gm": 39,
+   "gp": 33,
+   "pct": 26
   },
   {
    "loc": 6,
-   "echipa": "Progresul Drăgănești",
-   "meciuri": 15,
-   "v": 6,
-   "e": 4,
-   "i": 5,
-   "gm": 28,
-   "gp": 29,
-   "pct": 22
+   "echipa": "Urban Titu",
+   "meciuri": 17,
+   "v": 7,
+   "e": 3,
+   "i": 7,
+   "gm": 25,
+   "gp": 34,
+   "pct": 24
   },
   {
    "loc": 7,
-   "echipa": "Urban Titu",
-   "meciuri": 15,
-   "v": 5,
-   "e": 3,
+   "echipa": "Progresul Drăgănești",
+   "meciuri": 17,
+   "v": 6,
+   "e": 4,
    "i": 7,
-   "gm": 20,
-   "gp": 32,
-   "pct": 18
+   "gm": 30,
+   "gp": 33,
+   "pct": 22
   },
   {
    "loc": 8,
    "echipa": "FC Pucioasa",
-   "meciuri": 15,
-   "v": 3,
+   "meciuri": 17,
+   "v": 4,
    "e": 5,
-   "i": 7,
-   "gm": 18,
-   "gp": 25,
-   "pct": 14
+   "i": 8,
+   "gm": 25,
+   "gp": 28,
+   "pct": 17
   },
   {
    "loc": 9,
    "echipa": "CSM Râmnicu Sărat",
-   "meciuri": 15,
+   "meciuri": 17,
    "v": 3,
    "e": 5,
-   "i": 7,
-   "gm": 21,
-   "gp": 41,
+   "i": 9,
+   "gm": 22,
+   "gp": 53,
    "pct": 14
   },
   {
    "loc": 10,
    "echipa": "CSO Plopeni",
-   "meciuri": 15,
+   "meciuri": 17,
    "v": 3,
-   "e": 3,
-   "i": 9,
-   "gm": 14,
-   "gp": 32,
-   "pct": 12
+   "e": 4,
+   "i": 10,
+   "gm": 15,
+   "gp": 35,
+   "pct": 13
   },
   {
    "loc": 11,
-   "echipa": "Viitorul Corbeanca",
-   "meciuri": 15,
-   "v": 1,
-   "e": 7,
-   "i": 7,
-   "gm": 10,
-   "gp": 19,
-   "pct": 10
+   "echipa": "CS Păulești",
+   "meciuri": 17,
+   "v": 3,
+   "e": 4,
+   "i": 10,
+   "gm": 17,
+   "gp": 33,
+   "pct": 13
   },
   {
    "loc": 12,
-   "echipa": "CS Păulești",
-   "meciuri": 15,
+   "echipa": "Viitorul Corbeanca",
+   "meciuri": 17,
    "v": 1,
-   "e": 4,
-   "i": 10,
+   "e": 7,
+   "i": 9,
    "gm": 12,
-   "gp": 31,
-   "pct": 7
+   "gp": 25,
+   "pct": 10
   }
  ],
  "meciuri": [
@@ -566,7 +566,10 @@
    "runda": "16",
    "gazde": "Flacăra Moreni",
    "oaspeti": "FC Pucioasa",
-   "scor": null
+   "scor": [
+    2,
+    0
+   ]
   },
   {
    "id": "s3r16b",
@@ -574,7 +577,10 @@
    "runda": "16",
    "gazde": "Viitorul Corbeanca",
    "oaspeti": "Urban Titu",
-   "scor": null
+   "scor": [
+    1,
+    3
+   ]
   },
   {
    "id": "s3r16c",
@@ -582,7 +588,10 @@
    "runda": "16",
    "gazde": "CS Blejoi",
    "oaspeti": "CSO Plopeni",
-   "scor": null
+   "scor": [
+    2,
+    0
+   ]
   },
   {
    "id": "s3r16d",
@@ -590,7 +599,10 @@
    "runda": "16",
    "gazde": "Progresul Drăgănești",
    "oaspeti": "Petrolul Berca",
-   "scor": null
+   "scor": [
+    1,
+    2
+   ]
   },
   {
    "id": "s3r16e",
@@ -598,7 +610,10 @@
    "runda": "16",
    "gazde": "Voința Crevedia",
    "oaspeti": "CSM Râmnicu Sărat",
-   "scor": null
+   "scor": [
+    5,
+    0
+   ]
   },
   {
    "id": "s3r16f",
@@ -606,6 +621,262 @@
    "runda": "16",
    "gazde": "CS Tunari",
    "oaspeti": "CS Păulești",
+   "scor": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s3r17a",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Urban Titu",
+   "oaspeti": "Progresul Drăgănești",
+   "scor": [
+    2,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Alexandru Stoica",
+      "minut": "6",
+      "tip": ""
+     },
+     {
+      "nume": "Alexandru Stoica",
+      "minut": "35",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Dumitru Munteanu",
+      "minut": "26",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s3r17b",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CSM Râmnicu Sărat",
+   "oaspeti": "FC Pucioasa",
+   "scor": [
+    1,
+    7
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Alex Niță",
+      "minut": "60",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Florin Niță",
+      "minut": "20",
+      "tip": ""
+     },
+     {
+      "nume": "Octavian Mocanu",
+      "minut": "38",
+      "tip": ""
+     },
+     {
+      "nume": "Sorin Cristea",
+      "minut": "49",
+      "tip": ""
+     },
+     {
+      "nume": "Victor Pîrva",
+      "minut": "73",
+      "tip": ""
+     },
+     {
+      "nume": "Andrei Cristea",
+      "minut": "81",
+      "tip": ""
+     },
+     {
+      "nume": "Iustin Cristea",
+      "minut": "86",
+      "tip": ""
+     },
+     {
+      "nume": "Mihai Pătulea",
+      "minut": "88",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s3r17c",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Petrolul Berca",
+   "oaspeti": "CS Blejoi",
+   "scor": [
+    0,
+    3
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": [
+     {
+      "nume": "Cosmin Lambru",
+      "minut": "7",
+      "tip": ""
+     },
+     {
+      "nume": "Mihai Constantinescu",
+      "minut": "10",
+      "tip": ""
+     },
+     {
+      "nume": "Dennis Dicu",
+      "minut": "55",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s3r17d",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CS Păulești",
+   "oaspeti": "Viitorul Corbeanca",
+   "scor": [
+    3,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Andrei Nuțu",
+      "minut": "23",
+      "tip": ""
+     },
+     {
+      "nume": "Cătălin Comnoiu",
+      "minut": "64",
+      "tip": ""
+     },
+     {
+      "nume": "Cătălin Comnoiu",
+      "minut": "79",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Robert Dumitru",
+      "minut": "12",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s3r17e",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CS Tunari",
+   "oaspeti": "Flacăra Moreni",
+   "scor": [
+    1,
+    0
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Adrian Bălan",
+      "minut": "39",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s3r17f",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CSO Plopeni",
+   "oaspeti": "Voința Crevedia",
+   "scor": [
+    1,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Mario Adam",
+      "minut": "6",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Andrei Zătreanu",
+      "minut": "41",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s3r18a",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Flacăra Moreni",
+   "oaspeti": "CSM Râmnicu Sărat",
+   "scor": null
+  },
+  {
+   "id": "s3r18b",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CS Blejoi",
+   "oaspeti": "Urban Titu",
+   "scor": null
+  },
+  {
+   "id": "s3r18c",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Progresul Drăgănești",
+   "oaspeti": "CS Păulești",
+   "scor": null
+  },
+  {
+   "id": "s3r18d",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Voința Crevedia",
+   "oaspeti": "Petrolul Berca",
+   "scor": null
+  },
+  {
+   "id": "s3r18e",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Viitorul Corbeanca",
+   "oaspeti": "CS Tunari",
+   "scor": null
+  },
+  {
+   "id": "s3r18f",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "FC Pucioasa",
+   "oaspeti": "CSO Plopeni",
    "scor": null
   }
  ]
