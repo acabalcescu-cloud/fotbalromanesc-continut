@@ -1,7 +1,11 @@
 {
- "actualizat": "2026-11-28 20:05",
+ "actualizat": "2026-12-12 19:59",
  "surse": [
   "https://superscore.live/ro-RO/fotbal/competitii/liga-3/i5ry2e11",
+  "https://liga2.prosport.ro/liga-3/meciuri-si-rezultate-etapa-17-liga-3-sezon-2026-2027-19410769",
+  "https://liga2.prosport.ro/liga-3/etapa-16-din-liga-3-penultima-etapa-programata-in-2026-debuteaza-astazi-cu-18-jocuri-19409897",
+  "https://jurnalgiurgiuvean.ro/victorie-mare-la-bucuresti-dunarea-giurgiu-s-a-impus-pe-terenul-celor-de-la-progresul-spartac-si-a-egalat-liderul-seriei-la-puncte/",
+  "https://jurnalgiurgiuvean.ro/fotbal-lupta-la-varful-clasamentului-dunarea-giurgiu-primeste-sambata-vizita-celor-de-la-omega-bucuresti/",
   "https://liga2.prosport.ro/liga-3/etapa-15-din-liga-3-25-de-meciuri-sunt-programate-astazi-dintre-lideri-doar-cs-drobeta-si-minaur-baia-mare-intra-la-joc-vineri-19408836",
   "https://liga2.prosport.ro/liga-3/etapa-14-din-liga-3-primul-meci-al-zilei-se-disputa-acum-altele-19-incep-la-ora-1400-doar-doua-echipe-sunt-neinvinse-in-acest-sezon-19407947",
   "https://www.flashscore.com/football/romania/liga-3-seria-5/",
@@ -17,135 +21,135 @@
  "clasament": [
   {
    "loc": 1,
-   "echipa": "Dunărea Giurgiu",
-   "meciuri": 15,
-   "pct": 30,
-   "v": 8,
-   "e": 6,
-   "i": 1,
-   "gm": 34,
-   "gp": 21
+   "echipa": "CSM Alexandria",
+   "meciuri": 17,
+   "pct": 34,
+   "v": 10,
+   "e": 4,
+   "i": 3,
+   "gm": 27,
+   "gp": 17
   },
   {
    "loc": 2,
-   "echipa": "Inter Ilfov",
-   "meciuri": 15,
-   "pct": 30,
+   "echipa": "Dunărea Giurgiu",
+   "meciuri": 17,
+   "pct": 33,
    "v": 9,
-   "e": 3,
-   "i": 3,
+   "e": 6,
+   "i": 2,
    "gm": 35,
-   "gp": 21
+   "gp": 22
   },
   {
    "loc": 3,
-   "echipa": "ACS Omega Sport",
-   "meciuri": 15,
-   "pct": 28,
-   "v": 8,
-   "e": 4,
-   "i": 3,
-   "gm": 21,
-   "gp": 15
+   "echipa": "Inter Ilfov",
+   "meciuri": 17,
+   "pct": 33,
+   "v": 10,
+   "e": 3,
+   "i": 4,
+   "gm": 39,
+   "gp": 24
   },
   {
    "loc": 4,
-   "echipa": "CSM Alexandria",
-   "meciuri": 15,
-   "pct": 28,
-   "v": 8,
+   "echipa": "ACS Omega Sport",
+   "meciuri": 17,
+   "pct": 31,
+   "v": 9,
    "e": 4,
-   "i": 3,
+   "i": 4,
    "gm": 22,
-   "gp": 14
+   "gp": 17
   },
   {
    "loc": 5,
    "echipa": "FCSB 2",
-   "meciuri": 15,
-   "pct": 23,
-   "v": 7,
+   "meciuri": 17,
+   "pct": 26,
+   "v": 8,
    "e": 2,
-   "i": 6,
-   "gm": 34,
-   "gp": 32
+   "i": 7,
+   "gm": 40,
+   "gp": 35
   },
   {
    "loc": 6,
    "echipa": "Progresul Mogoșoaia",
-   "meciuri": 15,
-   "pct": 22,
-   "v": 6,
+   "meciuri": 17,
+   "pct": 25,
+   "v": 7,
    "e": 4,
-   "i": 5,
-   "gm": 22,
-   "gp": 24
+   "i": 6,
+   "gm": 24,
+   "gp": 26
   },
   {
    "loc": 7,
    "echipa": "Dinamo 2",
-   "meciuri": 15,
-   "pct": 18,
-   "v": 6,
+   "meciuri": 17,
+   "pct": 24,
+   "v": 8,
    "e": 0,
    "i": 9,
-   "gm": 18,
-   "gp": 26
+   "gm": 21,
+   "gp": 27
   },
   {
    "loc": 8,
    "echipa": "Oxigen București",
-   "meciuri": 15,
-   "pct": 17,
-   "v": 5,
+   "meciuri": 17,
+   "pct": 23,
+   "v": 7,
    "e": 2,
    "i": 8,
-   "gm": 22,
-   "gp": 28
+   "gm": 26,
+   "gp": 29
   },
   {
    "loc": 9,
    "echipa": "Cetatea Turnu Măgurele",
-   "meciuri": 15,
-   "pct": 16,
-   "v": 3,
+   "meciuri": 17,
+   "pct": 19,
+   "v": 4,
    "e": 7,
-   "i": 5,
-   "gm": 28,
-   "gp": 23
+   "i": 6,
+   "gm": 30,
+   "gp": 24
   },
   {
    "loc": 10,
    "echipa": "FC Voluntari 2",
-   "meciuri": 15,
+   "meciuri": 17,
    "pct": 15,
    "v": 4,
    "e": 3,
-   "i": 8,
-   "gm": 17,
-   "gp": 25
+   "i": 10,
+   "gm": 19,
+   "gp": 31
   },
   {
    "loc": 11,
    "echipa": "ACS Axi Arena",
-   "meciuri": 15,
+   "meciuri": 17,
    "pct": 15,
    "v": 5,
    "e": 0,
-   "i": 10,
-   "gm": 11,
-   "gp": 26
+   "i": 12,
+   "gm": 12,
+   "gp": 29
   },
   {
    "loc": 12,
    "echipa": "Progresul Spartac",
-   "meciuri": 15,
+   "meciuri": 17,
    "pct": 10,
    "v": 3,
    "e": 1,
-   "i": 11,
+   "i": 13,
    "gm": 14,
-   "gp": 23
+   "gp": 28
   }
  ],
  "meciuri": [
@@ -363,7 +367,10 @@
    "runda": "16",
    "gazde": "CSM Alexandria",
    "oaspeti": "FCSB 2",
-   "scor": null
+   "scor": [
+    3,
+    2
+   ]
   },
   {
    "id": "s5r16b",
@@ -371,7 +378,10 @@
    "runda": "16",
    "gazde": "Cetatea Turnu Măgurele",
    "oaspeti": "Dinamo 2",
-   "scor": null
+   "scor": [
+    0,
+    1
+   ]
   },
   {
    "id": "s5r16c",
@@ -379,7 +389,10 @@
    "runda": "16",
    "gazde": "Inter Ilfov",
    "oaspeti": "FC Voluntari 2",
-   "scor": null
+   "scor": [
+    3,
+    1
+   ]
   },
   {
    "id": "s5r16d",
@@ -387,7 +400,20 @@
    "runda": "16",
    "gazde": "Progresul Spartac",
    "oaspeti": "Dunărea Giurgiu",
-   "scor": null
+   "scor": [
+    0,
+    1
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": [
+     {
+      "nume": "Robert Dinu",
+      "minut": "83",
+      "tip": ""
+     }
+    ]
+   }
   },
   {
    "id": "s5r16e",
@@ -395,7 +421,10 @@
    "runda": "16",
    "gazde": "Oxigen București",
    "oaspeti": "ACS Axi Arena",
-   "scor": null
+   "scor": [
+    1,
+    0
+   ]
   },
   {
    "id": "s5r16f",
@@ -403,6 +432,123 @@
    "runda": "16",
    "gazde": "Progresul Mogoșoaia",
    "oaspeti": "ACS Omega Sport",
+   "scor": [
+    2,
+    0
+   ]
+  },
+  {
+   "id": "s5r17a",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Dinamo 2",
+   "oaspeti": "Inter Ilfov",
+   "scor": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "s5r17b",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "ACS Axi Arena",
+   "oaspeti": "CSM Alexandria",
+   "scor": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s5r17c",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "FC Voluntari 2",
+   "oaspeti": "Oxigen București",
+   "scor": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "s5r17d",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "FCSB 2",
+   "oaspeti": "Progresul Spartac",
+   "scor": [
+    4,
+    0
+   ]
+  },
+  {
+   "id": "s5r17e",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Cetatea Turnu Măgurele",
+   "oaspeti": "Progresul Mogoșoaia",
+   "scor": [
+    2,
+    0
+   ]
+  },
+  {
+   "id": "s5r17f",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Dunărea Giurgiu",
+   "oaspeti": "ACS Omega Sport",
+   "scor": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "s5r18a",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CSM Alexandria",
+   "oaspeti": "FC Voluntari 2",
+   "scor": null
+  },
+  {
+   "id": "s5r18b",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Inter Ilfov",
+   "oaspeti": "Cetatea Turnu Măgurele",
+   "scor": null
+  },
+  {
+   "id": "s5r18c",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Oxigen București",
+   "oaspeti": "Dinamo 2",
+   "scor": null
+  },
+  {
+   "id": "s5r18d",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Progresul Spartac",
+   "oaspeti": "ACS Axi Arena",
+   "scor": null
+  },
+  {
+   "id": "s5r18e",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Progresul Mogoșoaia",
+   "oaspeti": "Dunărea Giurgiu",
+   "scor": null
+  },
+  {
+   "id": "s5r18f",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "ACS Omega Sport",
+   "oaspeti": "FCSB 2",
    "scor": null
   }
  ]
