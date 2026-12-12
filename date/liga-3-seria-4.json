@@ -1,144 +1,144 @@
 {
- "actualizat": "2026-11-28 19:56",
+ "actualizat": "2026-12-12 19:54",
  "surse": [
   "https://superscore.live/ro-RO/fotbal/competitii/liga-3/i5ry2e11",
-  "https://liga2.prosport.ro/liga-3/etapa-15-din-liga-3-25-de-meciuri-sunt-programate-astazi-dintre-lideri-doar-cs-drobeta-si-minaur-baia-mare-intra-la-joc-vineri-19408836",
-  "https://obiectiv.net/recolta-gheorghe-doja-s-a-impus-cu-3-2-la-galati-cu-golul-victoriei-in-prelungiri-94106.html/",
-  "https://ctsport.ro/2026/11/27/axiopolis-cernavoda-joaca-sambata-in-fieful-liderului-seriei-a-4-a-a-ligii-a-3-a/",
-  "https://www.viata-libera.ro/sport/265925-galatenii-tintesc-noi-victorii-in-liga-a-treia-de-fotbal"
+  "https://liga2.prosport.ro/liga-3/meciuri-si-rezultate-etapa-17-liga-3-sezon-2026-2027-19410769",
+  "https://viata-libera.ro/sport/266167-fotbal-–-liga-a-iii-a-infrangere-surprinzatoare-a-unirii-branistea",
+  "https://viata-libera.ro/sport/266231-duel-galatean-in-ultima-etapa-din-2026",
+  "https://www.ziuaconstanta.ro/stiri/sport/liga-3-penultima-in-clasament-gloria-baneasa-incheie-anul-cu-un-meci-in-fieful-liderului-agricola-borcea-963385.html"
  ],
  "clasament": [
   {
    "loc": 1,
    "echipa": "Agricola Borcea",
-   "meciuri": 15,
-   "pct": 38,
-   "v": 12,
+   "meciuri": 16,
+   "pct": 41,
+   "v": 13,
    "e": 2,
    "i": 1,
-   "gm": 45,
+   "gm": 51,
    "gp": 13
   },
   {
    "loc": 2,
    "echipa": "Progresul Fundulea",
-   "meciuri": 15,
-   "pct": 31,
-   "v": 10,
+   "meciuri": 17,
+   "pct": 37,
+   "v": 12,
    "e": 1,
    "i": 4,
-   "gm": 37,
-   "gp": 17
+   "gm": 43,
+   "gp": 18
   },
   {
    "loc": 3,
    "echipa": "Înainte Modelu",
-   "meciuri": 15,
-   "pct": 28,
-   "v": 9,
+   "meciuri": 17,
+   "pct": 34,
+   "v": 11,
    "e": 1,
    "i": 5,
-   "gm": 35,
-   "gp": 22
+   "gm": 46,
+   "gp": 26
   },
   {
    "loc": 4,
-   "echipa": "CS Agigea",
-   "meciuri": 15,
-   "pct": 27,
-   "v": 8,
-   "e": 3,
-   "i": 4,
-   "gm": 26,
-   "gp": 21
+   "echipa": "Sporting Liești",
+   "meciuri": 17,
+   "pct": 33,
+   "v": 11,
+   "e": 0,
+   "i": 6,
+   "gm": 58,
+   "gp": 26
   },
   {
    "loc": 5,
-   "echipa": "Sporting Liești",
-   "meciuri": 15,
-   "pct": 27,
+   "echipa": "CS Agigea",
+   "meciuri": 17,
+   "pct": 30,
    "v": 9,
-   "e": 0,
-   "i": 6,
-   "gm": 50,
+   "e": 3,
+   "i": 5,
+   "gm": 31,
    "gp": 26
   },
   {
    "loc": 6,
    "echipa": "Unirea Braniștea",
-   "meciuri": 15,
-   "pct": 26,
-   "v": 8,
+   "meciuri": 17,
+   "pct": 29,
+   "v": 9,
    "e": 2,
-   "i": 5,
-   "gm": 30,
-   "gp": 21
+   "i": 6,
+   "gm": 36,
+   "gp": 25
   },
   {
    "loc": 7,
-   "echipa": "Recolta Gheorghe Doja",
-   "meciuri": 15,
-   "pct": 22,
+   "echipa": "Dunărea Călărași",
+   "meciuri": 17,
+   "pct": 25,
    "v": 7,
-   "e": 1,
-   "i": 7,
-   "gm": 29,
-   "gp": 43
+   "e": 4,
+   "i": 6,
+   "gm": 18,
+   "gp": 21
   },
   {
    "loc": 8,
-   "echipa": "Dunărea Călărași",
-   "meciuri": 15,
+   "echipa": "Recolta Gheorghe Doja",
+   "meciuri": 17,
    "pct": 22,
-   "v": 6,
-   "e": 4,
-   "i": 5,
-   "gm": 15,
-   "gp": 18
+   "v": 7,
+   "e": 1,
+   "i": 9,
+   "gm": 29,
+   "gp": 52
   },
   {
    "loc": 9,
    "echipa": "Axiopolis Cernavodă",
-   "meciuri": 15,
+   "meciuri": 17,
    "pct": 17,
    "v": 5,
    "e": 2,
-   "i": 8,
-   "gm": 30,
-   "gp": 37
+   "i": 10,
+   "gm": 32,
+   "gp": 45
   },
   {
    "loc": 10,
-   "echipa": "Gloria Băneasa",
-   "meciuri": 15,
-   "pct": 8,
-   "v": 2,
+   "echipa": "Oțelul Galați 2",
+   "meciuri": 17,
+   "pct": 11,
+   "v": 3,
    "e": 2,
-   "i": 11,
+   "i": 12,
    "gm": 18,
-   "gp": 38
+   "gp": 46
   },
   {
    "loc": 11,
-   "echipa": "Oțelul Galați 2",
-   "meciuri": 15,
+   "echipa": "Gloria Băneasa",
+   "meciuri": 16,
    "pct": 8,
    "v": 2,
    "e": 2,
-   "i": 11,
-   "gm": 15,
-   "gp": 38
+   "i": 12,
+   "gm": 20,
+   "gp": 41
   },
   {
    "loc": 12,
    "echipa": "Portul Constanța",
-   "meciuri": 15,
+   "meciuri": 17,
    "pct": 5,
    "v": 1,
    "e": 2,
-   "i": 12,
-   "gm": 15,
-   "gp": 51
+   "i": 14,
+   "gm": 18,
+   "gp": 61
   }
  ],
  "meciuri": [
@@ -430,7 +430,10 @@
    "runda": "16",
    "gazde": "Unirea Braniștea",
    "oaspeti": "CS Agigea",
-   "scor": null
+   "scor": [
+    1,
+    3
+   ]
   },
   {
    "id": "s4r16c",
@@ -446,7 +449,10 @@
    "runda": "16",
    "gazde": "Gloria Băneasa",
    "oaspeti": "Oțelul Galați 2",
-   "scor": null
+   "scor": [
+    2,
+    3
+   ]
   },
   {
    "id": "s4r16e",
@@ -462,6 +468,120 @@
    "runda": "16",
    "gazde": "Sporting Liești",
    "oaspeti": "Dunărea Călărași",
+   "scor": [
+    2,
+    0
+   ]
+  },
+  {
+   "id": "s4r17a",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Înainte Modelu",
+   "oaspeti": "CS Agigea",
+   "scor": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": "s4r17b",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Dunărea Călărași",
+   "oaspeti": "Portul Constanța",
+   "scor": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": "s4r17c",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Oțelul Galați 2",
+   "oaspeti": "Sporting Liești",
+   "scor": [
+    0,
+    6
+   ]
+  },
+  {
+   "id": "s4r17d",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Progresul Fundulea",
+   "oaspeti": "Recolta Gheorghe Doja",
+   "scor": [
+    3,
+    0
+   ]
+  },
+  {
+   "id": "s4r17e",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Axiopolis Cernavodă",
+   "oaspeti": "Unirea Braniștea",
+   "scor": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "s4r17f",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Agricola Borcea",
+   "oaspeti": "Gloria Băneasa",
+   "scor": null
+  },
+  {
+   "id": "s4r18a",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Portul Constanța",
+   "oaspeti": "Oțelul Galați 2",
+   "scor": null
+  },
+  {
+   "id": "s4r18b",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Unirea Braniștea",
+   "oaspeti": "Înainte Modelu",
+   "scor": null
+  },
+  {
+   "id": "s4r18c",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Sporting Liești",
+   "oaspeti": "Agricola Borcea",
+   "scor": null
+  },
+  {
+   "id": "s4r18d",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Gloria Băneasa",
+   "oaspeti": "Progresul Fundulea",
+   "scor": null
+  },
+  {
+   "id": "s4r18e",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CS Agigea",
+   "oaspeti": "Dunărea Călărași",
+   "scor": null
+  },
+  {
+   "id": "s4r18f",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Recolta Gheorghe Doja",
+   "oaspeti": "Axiopolis Cernavodă",
    "scor": null
   }
  ]
