@@ -1,96 +1,89 @@
 {
- "actualizat": "2026-11-28 20:15",
+ "actualizat": "2026-12-12 19:45",
  "surse": [
-  "https://www.monitorulexpres.ro/2026/11/28/liga-3-etapa-15-lascu-si-rusu-au-facut-legea-la-covasna-corona-victorie-cu-9-1/",
-  "https://bzb.ro/stire/corona-a-reusit-scorul-etapei-in-liga-3-9-1-la-covasna-a226194",
-  "https://www.monitorulexpres.ro/2026/11/28/liga-3-etapa-15-csm-sacele-si-a-luat-revansa-in-fata-celor-de-la-olimpic-zarnesti/",
-  "https://bzb.ro/stire/liga-3-kids-tampa-succes-fara-emotii-cu-sepsi-ii-a226192",
-  "https://www.monitorulexpres.ro/2026/11/27/liga-3-etapa-15-kids-tampa-brasov-castiga-duelul-cu-sepsi-osk-ii/",
-  "https://www.radiobrasovfm.ro/sport/victorie-pentru-kids-tampa-brasov-id221099.html",
-  "https://mytex.ro/sport/liga-3-seria-2-corona-brasov-a-defilat-la-covasna-si-ramane-lider-scor-fluviu-sacele-a-dispus-de-olimpic-zarnesti-iar-kids-tampa-a-facut-spectacol-cu-sepsi-2/",
-  "https://www.monitorulexpres.ro/2026/11/27/liga-3-etapa-15-inter-stars-sibiu-a-castigat-derby-ul-cu-cso-baicoi-si-a-egalat-liderul-corona/",
-  "https://telegrama.ro/article/derbi-la-limita-inter-stars-sibiu-cso-baicoi-1-0",
-  "https://mesageruldesibiu.ro/inter-sibiu-bate-baicoiul-si-ramane-in-cursa-pentru-primul-loc/",
-  "https://www.oradesibiu.ro/2026/11/27/sase-victorii-la-rand-pentru-inter-sibiul-urca-pe-locul-2-in-liga-3-video-foto/",
-  "https://www.oradesibiu.ro/2026/11/27/mediasul-s-a-impotmolit-cu-aro-doar-remiza-la-campulung/",
-  "https://www.oradesibiu.ro/2026/11/27/cristi-maxim-dupa-remiza-mediasului-cu-muscelul-aro-campulung-nu-mai-avem-voie-sa-facem-pasi-gresiti-video/",
-  "https://evenimentulmuscelean.ro/2026/11/28/aro-muscelul-smulge-un-punct-in-fata-mediasului-razvan-dinu-a-restabilit-egalitatea-in-repriza-secunda/",
-  "https://novatv.ro/2026/11/acs-medias-a-remizat-in-deplasare-cu-muscelul-aro-campulung-scor-1-1/",
-  "https://arges-sport.ro/aro-remiza-cu-medias-unirea-bascov-pierde-la-curtisoara/",
-  "https://campinatv.ro/News/Article/af719b5e-5300-4ca5-7174-f85eb4b40895_liga-a-3-a-tricolorul-breaza-teleajen-valeni-2-1",
+  "https://telegrama.ro/article/liga-a-iii-a-etapa-a-xvii-a-final-in-forta-pentru-cs-blejoi",
+  "https://www.monitorulexpres.ro/2026/12/12/etapa-17-din-liga-3-derby-inghetat-corona-si-sacele-au-incheiat-la-egalitate/",
+  "https://mytex.ro/sport/nimic-la-nimic-pe-zapada-in-sacele-corona/",
+  "https://www.monitorulexpres.ro/2026/12/11/liga-3-etapa-17-dubla-lui-budescu-nu-a-fost-de-ajuns-kids-tamp-brasov-egal-spectaculos-cu-cso-teleajenul-valenii-de-munte/",
+  "https://www.radiobrasovfm.ro/sport/stiri-locale/fotbal-kids-tampa-egal-spectaculos-intr-un-meci-cu-8-goluri-id221381.html",
+  "https://www.monitorulexpres.ro/2026/12/12/de-la-0-4-la-un-pas-de-miracol-olimpic-zarnesti-infrangere-dramatica-la-sibiu/",
+  "https://www.radiobrasovfm.ro/sport/stiri-locale/olimpic-zarnesti-infrangere-la-sibiu-scor-3-4-dupa-ce-a-revenit-de-la-0-4-in-repriza-secunda-id221388.html",
+  "https://www.oradesibiu.ro/2026/12/12/victorie-la-scor-pentru-acs-medias-la-breaza-echipa-de-pe-tarnava-ii-sufla-in-ceafa-sibiului-in-clasament/",
+  "https://novatv.ro/2026/12/acs-medias-a-incheiat-anul-cu-victorie-categorica/",
+  "https://www.monitorulexpres.ro/2026/12/11/liga-3-etapa-17-csm-sacele-duelul-orgoliilor-cu-liderul-corona-brasov-sacelenii-cauta-revansa/",
   "https://superscore.live/ro-RO/fotbal/competitii/liga-3/i5ry2e11"
  ],
  "clasament": [
   {
    "loc": 1,
    "echipa": "Corona Brașov",
-   "meciuri": 15,
-   "pct": 36
+   "meciuri": 17,
+   "pct": 40
   },
   {
    "loc": 2,
    "echipa": "Inter Stars Sibiu",
-   "meciuri": 15,
-   "pct": 33
+   "meciuri": 17,
+   "pct": 37
   },
   {
    "loc": 3,
-   "echipa": "CSO Băicoi",
-   "meciuri": 15,
-   "pct": 31
+   "echipa": "ACS Mediaș",
+   "meciuri": 17,
+   "pct": 36
   },
   {
    "loc": 4,
-   "echipa": "ACS Mediaș",
-   "meciuri": 15,
-   "pct": 30
+   "echipa": "CSO Băicoi",
+   "meciuri": 17,
+   "pct": 32
   },
   {
    "loc": 5,
    "echipa": "Olimpic Zărnești",
-   "meciuri": 15,
-   "pct": 26
+   "meciuri": 17,
+   "pct": 29
   },
   {
    "loc": 6,
    "echipa": "ARO Câmpulung",
-   "meciuri": 15,
-   "pct": 21
+   "meciuri": 17,
+   "pct": 25
   },
   {
    "loc": 7,
-   "echipa": "CSM Săcele",
-   "meciuri": 15,
-   "pct": 21
+   "echipa": "Sepsi OSK Sfântu Gheorghe 2",
+   "meciuri": 17,
+   "pct": 23
   },
   {
    "loc": 8,
-   "echipa": "Sepsi OSK Sfântu Gheorghe 2",
-   "meciuri": 15,
-   "pct": 19
+   "echipa": "CSM Săcele",
+   "meciuri": 17,
+   "pct": 23
   },
   {
    "loc": 9,
    "echipa": "CSO Teleajenul Vălenii de Munte",
-   "meciuri": 15,
-   "pct": 17
+   "meciuri": 17,
+   "pct": 19
   },
   {
    "loc": 10,
    "echipa": "Kids Tâmpa Brașov",
-   "meciuri": 15,
-   "pct": 12
+   "meciuri": 17,
+   "pct": 13
   },
   {
    "loc": 11,
    "echipa": "Tricolorul Breaza",
-   "meciuri": 15,
+   "meciuri": 17,
    "pct": 10
   },
   {
    "loc": 12,
    "echipa": "Carpați Covasna",
-   "meciuri": 15,
+   "meciuri": 17,
    "pct": 2
   }
  ],
@@ -690,6 +683,250 @@
    "runda": "16",
    "gazde": "CSO Teleajenul Vălenii de Munte",
    "oaspeti": "CSM Săcele",
+   "scor": null
+  },
+  {
+   "id": "s2r17a",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Kids Tâmpa Brașov",
+   "oaspeti": "CSO Teleajenul Vălenii de Munte",
+   "scor": [
+    4,
+    4
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Cătălin Stoica",
+      "minut": "16",
+      "tip": ""
+     },
+     {
+      "nume": "Constantin Budescu",
+      "minut": "30",
+      "tip": ""
+     },
+     {
+      "nume": "Răzvan Zota",
+      "minut": "70",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Alberto Călin",
+      "minut": "6",
+      "tip": ""
+     },
+     {
+      "nume": "Calofir",
+      "minut": "12",
+      "tip": ""
+     },
+     {
+      "nume": "Calofir",
+      "minut": "72",
+      "tip": ""
+     },
+     {
+      "nume": "Andrei Guiu",
+      "minut": "85",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s2r17b",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Sepsi OSK Sfântu Gheorghe 2",
+   "oaspeti": "CSO Băicoi",
+   "scor": [
+    5,
+    0
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s2r17c",
+   "data": "2026-12-11T18:00:00+02:00",
+   "runda": "17",
+   "gazde": "Inter Stars Sibiu",
+   "oaspeti": "Olimpic Zărnești",
+   "scor": [
+    4,
+    3
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Emanuel Bârză",
+      "minut": "24",
+      "tip": ""
+     },
+     {
+      "nume": "Tudor Neamțiu",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Bogdan Rotar",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Bogdan Rotar",
+      "minut": "62",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Bogdan Marinescu",
+      "minut": "66",
+      "tip": ""
+     },
+     {
+      "nume": "Bogdan Marinescu",
+      "minut": "75",
+      "tip": ""
+     },
+     {
+      "nume": "Iustin Grigore",
+      "minut": "84",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s2r17d",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Carpați Covasna",
+   "oaspeti": "ARO Câmpulung",
+   "scor": [
+    1,
+    8
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s2r17e",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CSM Săcele",
+   "oaspeti": "Corona Brașov",
+   "scor": [
+    0,
+    0
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s2r17f",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Tricolorul Breaza",
+   "oaspeti": "ACS Mediaș",
+   "scor": [
+    1,
+    5
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Marius Duricu",
+      "minut": "",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Azdren Llullaku",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Avram",
+      "minut": "47",
+      "tip": ""
+     },
+     {
+      "nume": "Raul Hăjmășan",
+      "minut": "75",
+      "tip": ""
+     },
+     {
+      "nume": "Andrei Streinu",
+      "minut": "81",
+      "tip": ""
+     },
+     {
+      "nume": "Ianis Frîncu",
+      "minut": "87",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s2r18a",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "ARO Câmpulung",
+   "oaspeti": "Tricolorul Breaza",
+   "scor": null
+  },
+  {
+   "id": "s2r18b",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "ACS Mediaș",
+   "oaspeti": "CSM Săcele",
+   "scor": null
+  },
+  {
+   "id": "s2r18c",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Corona Brașov",
+   "oaspeti": "Kids Tâmpa Brașov",
+   "scor": null
+  },
+  {
+   "id": "s2r18d",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CSO Băicoi",
+   "oaspeti": "Carpați Covasna",
+   "scor": null
+  },
+  {
+   "id": "s2r18e",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Olimpic Zărnești",
+   "oaspeti": "Sepsi OSK Sfântu Gheorghe 2",
+   "scor": null
+  },
+  {
+   "id": "s2r18f",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CSO Teleajenul Vălenii de Munte",
+   "oaspeti": "Inter Stars Sibiu",
    "scor": null
   }
  ]
