@@ -1,97 +1,162 @@
 {
- "actualizat": "2026-11-28 20:12",
+ "actualizat": "2026-12-12 20:10",
  "surse": [
   "https://superscore.live/ro-RO/fotbal/competitii/liga-3/i5ry2e11",
-  "https://www.sportarad.ro/2026/11/28/liga-a-iii-a-seria-7-a-etapa-a-15-a-unirea-alba-iulia-redevine-lider-solitar-ghiroda-salveaza-un-punct-cu-lanterna/",
-  "https://www.sportarad.ro/2026/11/27/live-text-liga-iii-a-seria-a-7-a-etapa-a-15-a-ora-13-si-14-pecica-sag-poli-ii-santana/",
-  "https://www.sportarad.ro/2026/11/27/pecica-a-fost-intoarsa-de-sag-dintr-un-penalty-contestat-petcut-ca-la-lupeni-pe-vremuri-dar-si-noi-trebuie-sa-ne-vedem-lungul-nasului/",
-  "https://www.sportarad.ro/2026/11/27/ceva-s-a-rupt-la-pauza-si-santana-ia-doar-un-punct-la-timisoara-abrudean-echitabil-dar-nu-sunt-multumit/",
-  "https://www.sportarad.ro/2026/11/28/live-text-liga-a-iii-a-seria-a-7-a-etapa-a-15-a-ora-14-viitorul-arad-cermei-cil-blaj/",
-  "https://sporttim.ro/fotbal/timisul-sag-rastoarna-scorul-de-la-2-0-in-aradul-vecin-si-smulge-victoria-in-prelungiri-din-penalty-indelung-contestat-de-progresul-2-3-2-2",
-  "https://sporttim.ro/fotbal/stiinta-poli-ii-in-zodia-remizelor-prim-punct-contra-uneia-din-primele-7-clasate-1-1-la-timisoara-cu-unirea-santana-egalata-rapid-dupa-pauza",
-  "https://sporttim.ro/fotbal/mancas-si-radu-ciurel-scot-galben-albastrii-din-incurcatura-la-dunare-dar-comunal-nu-trece-de-nou-promovata-sateasca",
-  "https://ziarulunirea.ro/csm-deva-cs-universitar-alba-iulia-4-2-2-0-in-liga-3-dubla-a-albaiulianului-andrei-rosu-impotriva-fostei-echipe-1021085/",
-  "https://ziarulunirea.ro/video-csm-unirea-alba-iulia-metalurgistul-cugir-2-0-1-0-in-derby-de-alba-liderul-victorie-la-despartirea-de-suporteri-1021084/",
-  "https://ziarulunirea.ro/viitorul-arad-cil-blaj-2-2-1-0-remiza-dramatica-in-derby-ul-pentru-play-off-accidentare-grava-pentru-razvan-pintea-1021271/",
-  "https://www.albaiuliainfo.ro/studentii-infrangere-in-orasul-de-sub-cetate-csm-deva-cs-universitar-alba-iulia-4-2-2-0-90091.html",
-  "https://www.albaiuliainfo.ro/liderul-s-a-impus-pe-cetate-in-ultima-reprezentatie-din-acest-an-in-fata-propriilor-suporteri-csm-unirea-alba-iulia-metalurgistul-cugir-2-0-1-0-90104.html",
-  "https://alba24.ro/csm-unirea-alba-iulia-victorie-in-derby-ul-judetean-cu-metalurgistul-cugir-alb-negrii-s-au-impus-cu-2-0-pe-stadionul-cetate-1170200.html",
-  "https://servuspress.ro/victorie-pentru-csm-deva-in-liga-3_352725.html",
-  "https://www.politehnicatimisoara.com/stiri/poli-2-in-zodia-remizelor-1-1-cu-unirea-santana",
-  "https://liga2.prosport.ro/liga-3/accidentare-horror-pentru-razvan-pintea-19409081"
+  "https://liga2.prosport.ro/liga-3/meciuri-si-rezultate-etapa-17-liga-3-sezon-2026-2027-19410769",
+  "https://liga2.prosport.ro/liga-3/etapa-16-din-liga-3-penultima-etapa-programata-in-2026-debuteaza-astazi-cu-18-jocuri-19409897",
+  "https://ziarulunirea.ro/palestinianul-reyad-adawi-csu-alba-iulia-jucatorul-etapei-a-16-a-in-liga-3-seria-7-dupa-tripla-cu-progresul-pecica-1023447/",
+  "https://alba24.ro/csm-unirea-alba-iulia-victorie-la-scor-in-ultima-etapa-a-anului-vlad-prejmerean-la-anul-avem-un-singur-obiectiv-promovarea-1172439.html",
+  "https://www.politehnicatimisoara.com/stiri/poli-2-csc-ghiroda-0-2-in-ultimul-meci-din-an-al-tinerilor-alb-violeti",
+  "https://alba24.ro/cil-blaj-incheie-anul-cu-un-esec-la-limita-0-1-in-fata-formatiei-csm-deva-ce-spun-antrenorul-si-capitanul-echipei-1172447.html",
+  "https://ziarulunirea.ro/csm-deva-cil-blaj-1-0-1-0-in-derby-ul-pentru-play-off-echipa-din-mica-roma-a-coborat-pe-pozitia-a-patra-1023273/",
+  "https://www.sportarad.ro/2026/12/11/live-text-liga-iii-a-seria-a-7-a-etapa-a-17-a-ora-14-pecica-santana-viitorul-cugir/",
+  "https://www.sportarad.ro/2026/12/11/liga-a-iii-a-seria-7-a-etapa-a-17-a-nou-promovata-deva-ierneaza-pe-podium-viitorul-are-punctaj-de-play-off/",
+  "https://sporttim.ro/fotbal/fabian-rosu-egaleaza-de-doua-ori-in-ultimele-20-de-minute-in-alba-2-2-0-0-timisul-sag-la-antepenultima-clasata",
+  "https://sporttim.ro/fotbal/comunal-ghiroda-incheie-anul-2026-cu-o-victorie-in-timisoara",
+  "https://www.opiniatimisoarei.ro/ghiroda-castiga-derby-ul-judetean-sagul-scoate-doar-un-egal-la-alba-iulia-situatia-din-clasament-pentru-reprezentantele-timisului-in-liga-3/11/12/2026",
+  "https://www.cugirinfo.ro/ros-albastrii-incheie-anul-cu-o-noua-infrangere-viitorul-arad-metalurgistul-cugir-3-1-2-0-44535.html",
+  "https://ziarulunirea.ro/foto-cs-universitar-alba-iulia-timisul-sag-2-2-0-0-universitarii-remiza-pretioasa-cu-ocupanta-locului-secund-1023276/",
+  "https://www.albaiuliainfo.ro/studentii-remiza-pretioasa-cu-ocupanta-locului-secund-csu-alba-iulia-timisul-sag-2-2-0-0-90464.html",
+  "https://www.sportarad.ro/2026/12/11/viitorul-o-bate-pe-cugir-si-are-punctaj-de-play-off-sculici-pe-un-astfel-de-teren-importante-sunt-punctele/",
+  "https://www.albaiuliainfo.ro/alb-negrii-victorie-categorica-in-ultimul-meci-al-anului-nera-bogodint-csm-unirea-alba-iulia-0-5-0-4-90462.html",
+  "https://www.sportarad.ro/2026/12/11/santana-a-ratat-sansa-sa-ierneze-in-play-off-jucand-11-contra-10-la-pecica-am-ratat-de-parca-am-fi-condus-cu-4-1/",
+  "https://www.sportarad.ro/2026/12/11/pecica-i-a-smuls-remiza-santanei-in-inferioritate-numerica-petcut-trebuia-3-puncte-ca-nu-am-jucat-cu-real-madrid/",
+  "https://www.blajinfo.ro/elevii-lui-daniel-tatar-infrangere-la-limita-sub-cetate-csm-deva-cil-blaj-1-0-1-0-33894.html",
+  "https://www.blajinfo.ro/capitanul-cil-blaj-stefan-blanaru-dupa-esecul-de-la-deva-suntem-la-mana-noastra-in-lupta-pentru-play-off-33899.html",
+  "https://www.cugirinfo.ro/vitinha-dupa-infrangerea-cu-viitorul-arad-pacat-ca-am-avut-meciuri-reusite-dar-punctele-au-ramas-la-adversari-44552.html"
  ],
  "clasament": [
   {
    "loc": 1,
    "echipa": "CSM Unirea Alba Iulia",
-   "meciuri": 15,
-   "pct": 36
+   "meciuri": 17,
+   "v": 13,
+   "e": 3,
+   "i": 1,
+   "pct": 42,
+   "gm": 46,
+   "gp": 8
   },
   {
    "loc": 2,
    "echipa": "Timișul Șag",
-   "meciuri": 15,
-   "pct": 33
+   "meciuri": 17,
+   "v": 10,
+   "e": 4,
+   "i": 3,
+   "pct": 34,
+   "gm": 27,
+   "gp": 14
   },
   {
    "loc": 3,
    "echipa": "CSM Deva",
-   "meciuri": 15,
-   "pct": 28
+   "meciuri": 17,
+   "v": 9,
+   "e": 4,
+   "i": 4,
+   "pct": 31,
+   "gm": 36,
+   "gp": 26
   },
   {
    "loc": 4,
    "echipa": "CIL Blaj",
-   "meciuri": 15,
-   "pct": 26
+   "meciuri": 17,
+   "v": 8,
+   "e": 5,
+   "i": 4,
+   "pct": 29,
+   "gm": 34,
+   "gp": 25
   },
   {
    "loc": 5,
    "echipa": "Viitorul Arad",
-   "meciuri": 15,
-   "pct": 25
+   "meciuri": 17,
+   "v": 8,
+   "e": 5,
+   "i": 4,
+   "pct": 29,
+   "gm": 30,
+   "gp": 25
   },
   {
    "loc": 6,
    "echipa": "CSC Ghiroda și Giarmata Vii",
-   "meciuri": 15,
-   "pct": 24
+   "meciuri": 17,
+   "v": 7,
+   "e": 7,
+   "i": 3,
+   "pct": 28,
+   "gm": 30,
+   "gp": 20
   },
   {
-   "loc": 6,
+   "loc": 7,
    "echipa": "Unirea Sântana",
-   "meciuri": 15,
-   "pct": 24
+   "meciuri": 17,
+   "v": 8,
+   "e": 4,
+   "i": 5,
+   "pct": 28,
+   "gm": 23,
+   "gp": 15
   },
   {
    "loc": 8,
    "echipa": "Progresul Pecica",
-   "meciuri": 15,
-   "pct": 14
+   "meciuri": 17,
+   "v": 5,
+   "e": 3,
+   "i": 9,
+   "pct": 18,
+   "gm": 30,
+   "gp": 40
   },
   {
    "loc": 9,
    "echipa": "Metalurgistul Cugir",
-   "meciuri": 15,
-   "pct": 13
+   "meciuri": 17,
+   "v": 4,
+   "e": 4,
+   "i": 9,
+   "pct": 16,
+   "gm": 19,
+   "gp": 29
   },
   {
    "loc": 10,
    "echipa": "CSU Alba Iulia",
-   "meciuri": 15,
-   "pct": 11
+   "meciuri": 17,
+   "v": 2,
+   "e": 6,
+   "i": 9,
+   "pct": 12,
+   "gm": 22,
+   "gp": 36
   },
   {
    "loc": 11,
    "echipa": "Politehnica Timișoara 2",
-   "meciuri": 15,
-   "pct": 10
+   "meciuri": 17,
+   "v": 2,
+   "e": 4,
+   "i": 11,
+   "pct": 10,
+   "gm": 18,
+   "gp": 38
   },
   {
    "loc": 12,
    "echipa": "Nera Bogodinț",
-   "meciuri": 15,
-   "pct": 3
+   "meciuri": 17,
+   "v": 0,
+   "e": 3,
+   "i": 14,
+   "pct": 3,
+   "gm": 10,
+   "gp": 49
   }
  ],
  "meciuri": [
@@ -660,7 +725,14 @@
    "runda": "16",
    "gazde": "CSC Ghiroda și Giarmata Vii",
    "oaspeti": "Viitorul Arad",
-   "scor": null
+   "scor": [
+    2,
+    2
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": []
+   }
   },
   {
    "id": "s7r16b",
@@ -668,7 +740,30 @@
    "runda": "16",
    "gazde": "CSU Alba Iulia",
    "oaspeti": "Progresul Pecica",
-   "scor": null
+   "scor": [
+    4,
+    5
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Adawi",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Adawi",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Adawi",
+      "minut": "",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
   },
   {
    "id": "s7r16c",
@@ -676,7 +771,14 @@
    "runda": "16",
    "gazde": "Timișul Șag",
    "oaspeti": "CSM Unirea Alba Iulia",
-   "scor": null
+   "scor": [
+    1,
+    2
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": []
+   }
   },
   {
    "id": "s7r16d",
@@ -684,7 +786,41 @@
    "runda": "16",
    "gazde": "Metalurgistul Cugir",
    "oaspeti": "Nera Bogodinț",
-   "scor": null
+   "scor": [
+    4,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Șaucă",
+      "minut": "14",
+      "tip": ""
+     },
+     {
+      "nume": "Cocan",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Udrea",
+      "minut": "59",
+      "tip": ""
+     },
+     {
+      "nume": "Goronea",
+      "minut": "77",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Mil. Banac",
+      "minut": "69",
+      "tip": ""
+     }
+    ]
+   }
   },
   {
    "id": "s7r16e",
@@ -692,7 +828,14 @@
    "runda": "16",
    "gazde": "CIL Blaj",
    "oaspeti": "Politehnica Timișoara 2",
-   "scor": null
+   "scor": [
+    3,
+    1
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": []
+   }
   },
   {
    "id": "s7r16f",
@@ -700,6 +843,244 @@
    "runda": "16",
    "gazde": "Unirea Sântana",
    "oaspeti": "CSM Deva",
+   "scor": [
+    2,
+    1
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s7r17a",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Politehnica Timișoara 2",
+   "oaspeti": "CSC Ghiroda și Giarmata Vii",
+   "scor": [
+    0,
+    2
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": [
+     {
+      "nume": "Stoi",
+      "minut": "70",
+      "tip": ""
+     },
+     {
+      "nume": "Șteta",
+      "minut": "75",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s7r17b",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CSU Alba Iulia",
+   "oaspeti": "Timișul Șag",
+   "scor": [
+    2,
+    2
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "B. Pop",
+      "minut": "53",
+      "tip": ""
+     },
+     {
+      "nume": "Stănilă",
+      "minut": "79",
+      "tip": "penalty"
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "F. Roșu",
+      "minut": "71",
+      "tip": ""
+     },
+     {
+      "nume": "F. Roșu",
+      "minut": "84",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s7r17c",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Viitorul Arad",
+   "oaspeti": "Metalurgistul Cugir",
+   "scor": [
+    3,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Abdul",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Hlistei",
+      "minut": "34",
+      "tip": ""
+     },
+     {
+      "nume": "Larosa",
+      "minut": "50",
+      "tip": "penalty"
+     }
+    ],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s7r17d",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Nera Bogodinț",
+   "oaspeti": "CSM Unirea Alba Iulia",
+   "scor": [
+    0,
+    5
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": [
+     {
+      "nume": "Chiorean",
+      "minut": "4",
+      "tip": ""
+     },
+     {
+      "nume": "Bălan",
+      "minut": "18",
+      "tip": ""
+     },
+     {
+      "nume": "Mil. Banac",
+      "minut": "29",
+      "tip": "autogol"
+     },
+     {
+      "nume": "Vaida",
+      "minut": "42",
+      "tip": ""
+     },
+     {
+      "nume": "Silvășan",
+      "minut": "88",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s7r17e",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Progresul Pecica",
+   "oaspeti": "Unirea Sântana",
+   "scor": [
+    1,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Mura",
+      "minut": "",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Ancateu",
+      "minut": "",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s7r17f",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CSM Deva",
+   "oaspeti": "CIL Blaj",
+   "scor": [
+    1,
+    0
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Bacrău",
+      "minut": "7",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s7r18a",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CSC Ghiroda și Giarmata Vii",
+   "oaspeti": "CSM Deva",
+   "scor": null
+  },
+  {
+   "id": "s7r18b",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Metalurgistul Cugir",
+   "oaspeti": "Politehnica Timișoara 2",
+   "scor": null
+  },
+  {
+   "id": "s7r18c",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Timișul Șag",
+   "oaspeti": "Nera Bogodinț",
+   "scor": null
+  },
+  {
+   "id": "s7r18d",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CIL Blaj",
+   "oaspeti": "Progresul Pecica",
+   "scor": null
+  },
+  {
+   "id": "s7r18e",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CSM Unirea Alba Iulia",
+   "oaspeti": "Viitorul Arad",
+   "scor": null
+  },
+  {
+   "id": "s7r18f",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Unirea Sântana",
+   "oaspeti": "CSU Alba Iulia",
    "scor": null
   }
  ]
