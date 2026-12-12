@@ -1,97 +1,104 @@
 {
- "actualizat": "2026-11-28 19:42",
+ "actualizat": "2026-12-12 19:45",
  "surse": [
   "https://superscore.live/ro-RO/fotbal/competitii/liga-3/i5ry2e11",
-  "https://liga2.prosport.ro/liga-3/etapa-15-din-liga-3-25-de-meciuri-sunt-programate-astazi-dintre-lideri-doar-cs-drobeta-si-minaur-baia-mare-intra-la-joc-vineri-19408836",
-  "https://www.ziaruldeiasi.ro/stiri/victorie-cu-emotii-a-pepenilor-verzi-pe-un-teren-satesc-in-fata-unei-echipe-formate-din-pusti--1914524.html",
-  "https://www.ziarulevenimentul.ro/stiri/sport/usv-csm-ia-i-i-a-respectat-norma-din-deplasare-trei-goluri-i-trei-puncte--217603803.html",
-  "https://mesagerulneamt.ro/2026/11/meciurile-devin-un-cosmar-si-acasa-si-in-deplasare-pentru-ceahlaul-piatra-neamt-cinci-goluri-incasate-la-odorhei/",
-  "https://www.desteptarea.ro/fotbal-liga-3-aerostar-da-lovitura-in-prelungiri-la-putna-2-1-cu-bradul/",
-  "https://vremeanoua.ro/csm-vaslui-a-transpirat-pentru-cele-trei-puncte-victorie-la-limita-cu-pascani/",
-  "https://unupetrotus.ro/punct-mare-obtinut-de-viitorul-onesti-la-adjud-alb-verzii-incheie-anul-cu-un-0-0-care-confirma-iesirea-din-criza/"
+  "https://liga2.prosport.ro/liga-3/etapa-16-din-liga-3-penultima-etapa-programata-in-2026-debuteaza-astazi-cu-18-jocuri-19409897",
+  "https://liga2.prosport.ro/liga-3/meciuri-si-rezultate-etapa-17-liga-3-sezon-2026-2027-19410769",
+  "https://vremeanoua.ro/csm-vaslui-incheie-anul-in-fotoliul-de-lider/",
+  "https://unupetrotus.ro/viitorul-onesti-infrangere-la-csm-vaslui-scor-0-2-in-ultimul-meci-din-2026-in-liga-3/",
+  "https://www.ziaruldeiasi.ro/stiri/pepenii-verzi-au-umplut-iasul-de-rusine-si-la-gheorgheni-esec-jenant-pe-terenul-penultimei-clasate--1918581.html",
+  "https://www.ziarulevenimentul.ro/stiri/sport/cs-usv-csm-ia-i-incheie-anul-pe-locul-2--217604185.html",
+  "https://www.jurnaldevrancea.ro/csm-adjud-1946-a-incheiat-anul-cu-o-victorie-pe-teren-propriu-adjudenii-au-invins-fc-bacau-2-cu-1-0/",
+  "https://newspascani.com/liga-3-seria-i-afc-odorheiu-secuiesc-csm-pascani-2-1-0-1/",
+  "https://sport.szekelyhon.ro/labdarugas/nagy-gyozelemmel-bucsuztatta-az-evet-a-szekelyudvarhelyi-fc",
+  "https://sport.szekelyhon.ro/labdarugas/dobogos-helyen-telel-a-kezdivasarhelyi-se-nyolcat-kapott-a-kovasznai-karpatok",
+  "https://sport.szekelyhon.ro/labdarugas/megverte-a-masodik-helyezettet-a-gyergyoszentmiklosi-vsk",
+  "https://mesagerulneamt.ro/2026/12/csm-ceahlaul-nu-a-fost-programata-la-meciul-cu-aerostar-bacau-echipa-nu-face-deplasarea-pentru-ca-nu-a-fost-achitat-baremul-pentru-arbitri/",
+  "https://www.desteptarea.ro/fotbal-liga-3-ultima-etapa-a-anului-se-joaca-fara-aerostar-ceahlaul-nemtenii-nefiind-programati/",
+  "https://golazo.ro/ceahlaul-piatra-neamt-barem-de-arbitraj-liga-3-aerostar-bacau-194591"
  ],
  "clasament": [
   {
    "loc": 1,
    "echipa": "CSM Vaslui",
-   "meciuri": 15,
-   "pct": 36
+   "meciuri": 17,
+   "pct": 39
   },
   {
    "loc": 2,
    "echipa": "USV CSM Iași",
-   "meciuri": 15,
-   "pct": 31
+   "meciuri": 17,
+   "pct": 34
   },
   {
    "loc": 3,
    "echipa": "KSE Târgu Secuiesc",
-   "meciuri": 15,
-   "pct": 27
+   "meciuri": 17,
+   "pct": 31
   },
   {
    "loc": 4,
    "echipa": "AFC Odorheiu Secuiesc",
-   "meciuri": 15,
-   "pct": 26
+   "meciuri": 17,
+   "pct": 29
   },
   {
    "loc": 5,
    "echipa": "Aerostar Bacău",
-   "meciuri": 15,
-   "gm": 24,
-   "gp": 18,
-   "pct": 24
+   "meciuri": 16,
+   "gm": 29,
+   "gp": 19,
+   "pct": 27
   },
   {
    "loc": 6,
    "echipa": "Bradul Putna",
-   "meciuri": 15,
-   "gm": 33,
-   "gp": 23,
-   "pct": 24
+   "meciuri": 17,
+   "gm": 34,
+   "gp": 24,
+   "pct": 26
   },
   {
    "loc": 7,
    "echipa": "CSM Adjud",
-   "meciuri": 15,
-   "pct": 22
+   "meciuri": 17,
+   "pct": 25
   },
   {
    "loc": 8,
-   "echipa": "FC Bacău 2",
-   "meciuri": 15,
-   "pct": 15
+   "echipa": "Viitorul Onești",
+   "meciuri": 17,
+   "gm": 23,
+   "gp": 25,
+   "pct": 17
   },
   {
    "loc": 9,
-   "echipa": "Viitorul Onești",
-   "meciuri": 15,
-   "gm": 20,
-   "gp": 23,
-   "pct": 14
+   "echipa": "FC Bacău 2",
+   "meciuri": 17,
+   "pct": 16
   },
   {
    "loc": 10,
-   "echipa": "CSM Pașcani",
-   "meciuri": 15,
-   "gm": 18,
-   "gp": 30,
-   "pct": 13
+   "echipa": "CS Gheorgheni",
+   "meciuri": 17,
+   "pct": 15
   },
   {
    "loc": 11,
-   "echipa": "CS Gheorgheni",
-   "meciuri": 15,
-   "pct": 12
+   "echipa": "CSM Pașcani",
+   "meciuri": 17,
+   "gm": 19,
+   "gp": 32,
+   "pct": 14
   },
   {
    "loc": 12,
    "echipa": "Ceahlăul Piatra Neamț",
-   "meciuri": 15,
-   "gm": 8,
-   "gp": 37,
-   "pct": 4
+   "meciuri": 16,
+   "gm": 9,
+   "gp": 38,
+   "pct": 5
   }
  ],
  "meciuri": [
@@ -448,7 +455,10 @@
    "runda": "16",
    "gazde": "CSM Pașcani",
    "oaspeti": "Bradul Putna",
-   "scor": null
+   "scor": [
+    0,
+    0
+   ]
   },
   {
    "id": "s1r16b",
@@ -456,7 +466,10 @@
    "runda": "16",
    "gazde": "Aerostar Bacău",
    "oaspeti": "AFC Odorheiu Secuiesc",
-   "scor": null
+   "scor": [
+    5,
+    1
+   ]
   },
   {
    "id": "s1r16c",
@@ -464,7 +477,10 @@
    "runda": "16",
    "gazde": "KSE Târgu Secuiesc",
    "oaspeti": "CSM Vaslui",
-   "scor": null
+   "scor": [
+    4,
+    0
+   ]
   },
   {
    "id": "s1r16d",
@@ -472,7 +488,10 @@
    "runda": "16",
    "gazde": "Viitorul Onești",
    "oaspeti": "CS Gheorgheni",
-   "scor": null
+   "scor": [
+    3,
+    0
+   ]
   },
   {
    "id": "s1r16e",
@@ -480,7 +499,10 @@
    "runda": "16",
    "gazde": "USV CSM Iași",
    "oaspeti": "CSM Adjud",
-   "scor": null
+   "scor": [
+    3,
+    1
+   ]
   },
   {
    "id": "s1r16f",
@@ -488,6 +510,197 @@
    "runda": "16",
    "gazde": "Ceahlăul Piatra Neamț",
    "oaspeti": "FC Bacău 2",
+   "scor": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "s1r17a",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CSM Vaslui",
+   "oaspeti": "Viitorul Onești",
+   "scor": [
+    2,
+    0
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Mateo Lazăr",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Batchabi",
+      "minut": "",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s1r17b",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CSM Adjud",
+   "oaspeti": "FC Bacău 2",
+   "scor": [
+    1,
+    0
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Lupu",
+      "minut": "",
+      "tip": ""
+     }
+    ],
+    "oaspeti": []
+   }
+  },
+  {
+   "id": "s1r17c",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "AFC Odorheiu Secuiesc",
+   "oaspeti": "CSM Pașcani",
+   "scor": [
+    2,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Savin",
+      "minut": "",
+      "tip": ""
+     },
+     {
+      "nume": "Csiszer",
+      "minut": "72",
+      "tip": ""
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Nechifor",
+      "minut": "37",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s1r17d",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "CS Gheorgheni",
+   "oaspeti": "USV CSM Iași",
+   "scor": [
+    2,
+    1
+   ],
+   "marcatori": {
+    "gazde": [
+     {
+      "nume": "Simó",
+      "minut": "5",
+      "tip": ""
+     },
+     {
+      "nume": "Unghianu",
+      "minut": "40",
+      "tip": "autogol"
+     }
+    ],
+    "oaspeti": [
+     {
+      "nume": "Marin",
+      "minut": "48",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s1r17e",
+   "data": "2026-12-11T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Aerostar Bacău",
+   "oaspeti": "Ceahlăul Piatra Neamț",
+   "scor": null
+  },
+  {
+   "id": "s1r17f",
+   "data": "2026-12-12T14:00:00+02:00",
+   "runda": "17",
+   "gazde": "Bradul Putna",
+   "oaspeti": "KSE Târgu Secuiesc",
+   "scor": [
+    1,
+    1
+   ],
+   "marcatori": {
+    "gazde": [],
+    "oaspeti": [
+     {
+      "nume": "Barta",
+      "minut": "36",
+      "tip": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "s1r18a",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "FC Bacău 2",
+   "oaspeti": "CS Gheorgheni",
+   "scor": null
+  },
+  {
+   "id": "s1r18b",
+   "data": "2027-02-26T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "CSM Pașcani",
+   "oaspeti": "Aerostar Bacău",
+   "scor": null
+  },
+  {
+   "id": "s1r18c",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "KSE Târgu Secuiesc",
+   "oaspeti": "AFC Odorheiu Secuiesc",
+   "scor": null
+  },
+  {
+   "id": "s1r18d",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Viitorul Onești",
+   "oaspeti": "Bradul Putna",
+   "scor": null
+  },
+  {
+   "id": "s1r18e",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "USV CSM Iași",
+   "oaspeti": "CSM Vaslui",
+   "scor": null
+  },
+  {
+   "id": "s1r18f",
+   "data": "2027-02-27T14:00:00+02:00",
+   "runda": "18",
+   "gazde": "Ceahlăul Piatra Neamț",
+   "oaspeti": "CSM Adjud",
    "scor": null
   }
  ]
