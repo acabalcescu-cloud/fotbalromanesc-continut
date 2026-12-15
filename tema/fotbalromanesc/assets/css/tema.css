@@ -566,3 +566,8 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-layout--club .fr-layout__lateral .fr-rand-meci__link { grid-column: 1 / -1; }
 .fr-layout--club .fr-layout__lateral .fr-rand-meci__link:empty { display: none; }
 .fr-layout--club .fr-layout__lateral .fr-rand-meci__o { text-align: right; }
+.fr-layout--club .fr-layout__lateral .fr-cifra { padding: 14px 6px; }
+.fr-layout--club .fr-layout__lateral .fr-cifra b { font-size: 30px; white-space: nowrap; }
+.fr-layout--club .fr-layout__lateral .fr-cifra span { font-size: 12px; }
+.fr-layout--club .fr-layout__lateral .fr-clasament .fr-forma-col { display: none; }
+.fr-layout--club .fr-layout__lateral .fr-clasament .fr-echipa-col { max-width: 170px; }
