@@ -549,3 +549,20 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-banda-cluburi img { width: 40px; height: 40px; object-fit: contain; }
 @media (min-width: 900px) { .fr-banda-cluburi__rand { justify-content: space-between; } }
 @media print { .fr-banda-cluburi { display: none !important; } }
+
+/* Pagina clubului: articolele în centru, informațiile în sidebar */
+.fr-layout--club { padding-top: 0; padding-bottom: 0; }
+.fr-layout--club .fr-layout__principal { flex: 999 1 520px; }
+.fr-layout--club .fr-layout__lateral { flex: 1 1 340px; max-width: 400px; gap: 20px; }
+.fr-layout--club .fr-layout__lateral .fr-doua { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.fr-layout--club .fr-layout__lateral .fr-cifre { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fr-layout--club .fr-layout__lateral .fr-meci-mare__rand { font-size: 15px; gap: 10px; }
+.fr-layout--club .fr-layout__lateral .fr-meci-mare__scor { font-size: 26px; }
+.fr-layout--club .fr-layout__lateral .fr-rand-meci { font-size: 13px; }
+.fr-layout--club .fr-layout__lateral .fr-redactia { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 899px) { .fr-layout--club .fr-layout__lateral { max-width: none; flex-basis: 100%; } }
+.fr-layout--club .fr-layout__lateral .fr-rand-meci { grid-template-columns: minmax(0, 1fr) 52px minmax(0, 1fr); gap: 4px 8px; padding: 10px 0; }
+.fr-layout--club .fr-layout__lateral .fr-rand-meci__data { grid-column: 1 / -1; display: flex; gap: 8px; font-size: 12px; color: var(--fr-text-2, #5b6472); }
+.fr-layout--club .fr-layout__lateral .fr-rand-meci__link { grid-column: 1 / -1; }
+.fr-layout--club .fr-layout__lateral .fr-rand-meci__link:empty { display: none; }
+.fr-layout--club .fr-layout__lateral .fr-rand-meci__o { text-align: right; }

@@ -169,6 +169,30 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 
 <?php else : ?>
 
+<div class="fr-layout fr-layout--club">
+	<div class="fr-layout__principal">
+	<?php
+	$fr_ultime = get_posts( array( 'numberposts' => 10, 'tax_query' => array( array( 'taxonomy' => 'club', 'terms' => $fr_club->term_id ) ) ) );
+	if ( $fr_ultime ) :
+		?>
+		<section aria-labelledby="fr-nou-t">
+			<div class="fr-cap-sectiune"><h2 class="fr-eticheta-mare" id="fr-nou-t">Ce s-a scris despre echipă</h2><a class="fr-link-sectiune" href="<?php echo esc_url( fr_url_fila( 'stiri' ) ); ?>">Toate știrile</a></div>
+			<div class="fr-grila">
+				<?php foreach ( $fr_ultime as $p ) : ?>
+					<?php echo fr_card_articol( $p, 'card' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+				<?php endforeach; ?>
+			</div>
+		</section>
+	<?php endif; ?>
+
+
+	<section class="fr-club-text">
+		<h2><?php echo esc_html( 'Meciurile ' . $fr_club->name . ( $fr_compt ? ' în ' . fr_eticheta_competitie( $fr_compt ) : '' ) ); ?></h2>
+		<p><?php echo esc_html( fr_text_club( $fr_club, $fr_compt, $fr_bilant, $fr_profil ) ); ?></p>
+		<?php if ( $fr_club->description ) : ?><?php echo wp_kses_post( wpautop( $fr_club->description ) ); ?><?php endif; ?>
+	</section>
+	</div>
+	<aside class="fr-layout__lateral" aria-label="Informații despre echipă">
 	<?php if ( $fr_bilant ) : ?>
 		<section aria-labelledby="fr-forma-t">
 			<h2 class="fr-eticheta-mare" id="fr-forma-t">Forma echipei</h2>
@@ -275,20 +299,6 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 	<?php endif; ?>
 
 	<?php
-	$fr_ultime = get_posts( array( 'numberposts' => 6, 'tax_query' => array( array( 'taxonomy' => 'club', 'terms' => $fr_club->term_id ) ) ) );
-	if ( $fr_ultime ) :
-		?>
-		<section aria-labelledby="fr-nou-t">
-			<div class="fr-cap-sectiune"><h2 class="fr-eticheta-mare" id="fr-nou-t">Noutăți despre echipă</h2><a class="fr-link-sectiune" href="<?php echo esc_url( fr_url_fila( 'stiri' ) ); ?>">Mai multe</a></div>
-			<div class="fr-grila fr-grila--3">
-				<?php foreach ( $fr_ultime as $p ) : ?>
-					<?php echo fr_card_articol( $p, 'card' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
-				<?php endforeach; ?>
-			</div>
-		</section>
-	<?php endif; ?>
-
-	<?php
 	$fr_golg = ( $fr_comp && $fr_terminate && get_term_meta( $fr_comp, 'fr_livescore', true ) ) ? fr_golgheteri_echipa( $fr_comp, $fr_nume ) : array();
 	if ( $fr_golg ) :
 		$fr_max = max( $fr_golg );
@@ -323,11 +333,8 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 
 	<?php echo fr_sponsor( $fr_club ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 
-	<section class="fr-club-text">
-		<h2><?php echo esc_html( 'Meciurile ' . $fr_club->name . ( $fr_compt ? ' în ' . fr_eticheta_competitie( $fr_compt ) : '' ) ); ?></h2>
-		<p><?php echo esc_html( fr_text_club( $fr_club, $fr_compt, $fr_bilant, $fr_profil ) ); ?></p>
-		<?php if ( $fr_club->description ) : ?><?php echo wp_kses_post( wpautop( $fr_club->description ) ); ?><?php endif; ?>
-	</section>
+	</aside>
+</div>
 <?php endif; ?>
 </main>
 
