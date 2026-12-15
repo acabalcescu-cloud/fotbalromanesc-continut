@@ -1,0 +1,1062 @@
+{
+ "sezon": "2026–2027",
+ "redactori": [
+  {
+   "id": "FR01",
+   "login": "sebastian-predescu",
+   "nume": "Sebastian Predescu",
+   "rol": "Reporter",
+   "rubrica": "Buletin din Bănie",
+   "club": "Universitatea Craiova",
+   "club_slug": "universitatea-craiova",
+   "coleg": "FR02",
+   "secundare": {
+    "Cupa României": "FR10",
+    "România – Seniori": "FR16",
+    "Conference League": "FR04",
+    "Interviuri și reportaje": "FR12"
+   }
+  },
+  {
+   "id": "FR02",
+   "login": "tudor-margarit",
+   "nume": "Tudor Mărgărit",
+   "rol": "Editorialist",
+   "rubrica": "A doua privire",
+   "club": "Universitatea Craiova",
+   "club_slug": "universitatea-craiova",
+   "coleg": "FR01",
+   "secundare": {
+    "SuperLiga – sinteza etapei": "FR07",
+    "România U21": "FR15",
+    "Campionatul European": "FR09",
+    "Analiză tactică": "FR06"
+   }
+  },
+  {
+   "id": "FR03",
+   "login": "rares-moldovan",
+   "nume": "Rareș Moldovan",
+   "rol": "Reporter",
+   "rubrica": "Orașul și echipa",
+   "club": "Universitatea Cluj",
+   "club_slug": "universitatea-cluj",
+   "coleg": "FR04",
+   "secundare": {
+    "SuperLiga Feminină": "FR26",
+    "Academii și centre de formare": "FR24",
+    "Women's Champions League": "FR30",
+    "Fotbal și societate": "FR18"
+   }
+  },
+  {
+   "id": "FR04",
+   "login": "horia-neamtu",
+   "nume": "Horia Neamțu",
+   "rol": "Editorialist",
+   "rubrica": "Memoria tribunei",
+   "club": "Universitatea Cluj",
+   "club_slug": "universitatea-cluj",
+   "coleg": "FR03",
+   "secundare": {
+    "Cupa României Feminin": "FR25",
+    "România U20": "FR11",
+    "Conference League": "FR01"
+   }
+  },
+  {
+   "id": "FR05",
+   "login": "calin-muresan",
+   "nume": "Călin Mureșan",
+   "rol": "Reporter",
+   "rubrica": "Dosarul mutării",
+   "club": "CFR Cluj",
+   "club_slug": "cfr-cluj",
+   "coleg": "FR06",
+   "secundare": {
+    "Scouting și tinere talente": "FR26",
+    "Stranieri": "FR10",
+    "Europa League": "FR08",
+    "Economie și finanțe": "FR32"
+   }
+  },
+  {
+   "id": "FR06",
+   "login": "octavian-bodea",
+   "nume": "Octavian Bodea",
+   "rol": "Editorialist",
+   "rubrica": "Tabla de joc",
+   "club": "CFR Cluj",
+   "club_slug": "cfr-cluj",
+   "coleg": "FR05",
+   "secundare": {
+    "Liga de Tineret": "FR25",
+    "Antrenori români în străinătate": "FR09",
+    "Champions League": "FR15",
+    "Coeficienți UEFA și clasamente FIFA": "FR29",
+    "Analiză tactică": "FR02"
+   }
+  },
+  {
+   "id": "FR07",
+   "login": "robert-iliescu",
+   "nume": "Robert Iliescu",
+   "rol": "Reporter",
+   "rubrica": "La dosar",
+   "club": "Dinamo București",
+   "club_slug": "dinamo-bucuresti",
+   "coleg": "FR08",
+   "secundare": {
+    "SuperLiga – sinteza etapei": "FR02",
+    "Nations League": "FR10",
+    "Investigații jurnalistice": "FR08",
+    "Presa sportivă și televiziuni": "FR08"
+   }
+  },
+  {
+   "id": "FR08",
+   "login": "stefan-dumitrascu",
+   "nume": "Ștefan Dumitrașcu",
+   "rol": "Editorialist",
+   "rubrica": "Proba declarației",
+   "club": "Dinamo București",
+   "club_slug": "dinamo-bucuresti",
+   "coleg": "FR07",
+   "secundare": {
+    "Europa League": "FR05",
+    "Investigații jurnalistice": "FR07",
+    "Presa sportivă și televiziuni": "FR07"
+   }
+  },
+  {
+   "id": "FR09",
+   "login": "gabriel-nitescu",
+   "nume": "Gabriel Nițescu",
+   "rol": "Reporter",
+   "rubrica": "Vocile Giuleștiului",
+   "club": "Rapid",
+   "club_slug": "rapid",
+   "coleg": "FR10",
+   "secundare": {
+    "Supercupa României": "FR16",
+    "Antrenori români în străinătate": "FR06",
+    "Campionatul European": "FR02",
+    "Transferuri și mercato": "FR15",
+    "Suporteri și galerii": "FR20"
+   }
+  },
+  {
+   "id": "FR10",
+   "login": "matei-constantinescu",
+   "nume": "Matei Constantinescu",
+   "rol": "Editorialist",
+   "rubrica": "După ecou",
+   "club": "Rapid",
+   "club_slug": "rapid",
+   "coleg": "FR09",
+   "secundare": {
+    "Cupa României": "FR01",
+    "Stranieri": "FR05",
+    "Nations League": "FR07",
+    "FRF și LPF": "FR31"
+   }
+  },
+  {
+   "id": "FR11",
+   "login": "dragos-marinescu",
+   "nume": "Dragoș Marinescu",
+   "rol": "Reporter",
+   "rubrica": "Fișa de parcurs",
+   "club": "FC Argeș",
+   "club_slug": "fc-arges",
+   "coleg": "FR12",
+   "secundare": {
+    "Liga Elitelor U17": "FR26",
+    "România U20": "FR04",
+    "EURO U21": "FR24"
+   }
+  },
+  {
+   "id": "FR12",
+   "login": "bogdan-parvulescu",
+   "nume": "Bogdan Pârvulescu",
+   "rol": "Editorialist",
+   "rubrica": "Portret în mișcare",
+   "club": "FC Argeș",
+   "club_slug": "fc-arges",
+   "coleg": "FR11",
+   "secundare": {
+    "Baraje promovare/retrogradare": "FR29",
+    "Liga Elitelor U16": "FR19",
+    "România U19": "FR25",
+    "Interviuri și reportaje": "FR01"
+   }
+  },
+  {
+   "id": "FR13",
+   "login": "adrian-salajan",
+   "nume": "Adrian Sălăjan",
+   "rol": "Reporter",
+   "rubrica": "Pe terenurile din vest",
+   "club": "UTA Arad",
+   "club_slug": "uta-arad",
+   "coleg": "FR14",
+   "secundare": {
+    "Liga a IV-a": "FR18",
+    "Juniori U13–U14": "FR30",
+    "Cupa României Futsal": "FR22"
+   }
+  },
+  {
+   "id": "FR14",
+   "login": "lucian-crisan",
+   "nume": "Lucian Crișan",
+   "rol": "Editorialist",
+   "rubrica": "Lupta pentru puncte",
+   "club": "UTA Arad",
+   "club_slug": "uta-arad",
+   "coleg": "FR13",
+   "secundare": {
+    "Liga a II-a": "FR27",
+    "Liga a III-a Feminin": "FR21",
+    "România U18": "FR19",
+    "Naționala de futsal": "FR17"
+   }
+  },
+  {
+   "id": "FR15",
+   "login": "denis-radulescu",
+   "nume": "Denis Rădulescu",
+   "rol": "Reporter",
+   "rubrica": "Piața la zi",
+   "club": "FCSB",
+   "club_slug": "fcsb",
+   "coleg": "FR16",
+   "secundare": {
+    "România U21": "FR02",
+    "Champions League": "FR06",
+    "Transferuri și mercato": "FR09"
+   }
+  },
+  {
+   "id": "FR16",
+   "login": "victor-iordache",
+   "nume": "Victor Iordache",
+   "rol": "Editorialist",
+   "rubrica": "Verdict după reluare",
+   "club": "FCSB",
+   "club_slug": "fcsb",
+   "coleg": "FR15",
+   "secundare": {
+    "Supercupa României": "FR09",
+    "România – Seniori": "FR01",
+    "Campionatul Mondial": "FR23",
+    "Arbitraj și VAR": "FR23"
+   }
+  },
+  {
+   "id": "FR17",
+   "login": "daniel-ailenei",
+   "nume": "Daniel Ailenei",
+   "rol": "Reporter",
+   "rubrica": "Buletin de lot",
+   "club": "FC Botoșani",
+   "club_slug": "fc-botosani",
+   "coleg": "FR18",
+   "secundare": {
+    "Liga a III-a": "FR28",
+    "Juniori U7–U12": "FR28",
+    "Naționala de futsal": "FR14",
+    "Medicină sportivă": "FR32"
+   }
+  },
+  {
+   "id": "FR18",
+   "login": "marius-lupu",
+   "nume": "Marius Lupu",
+   "rol": "Editorialist",
+   "rubrica": "Dincolo de tabelă",
+   "club": "FC Botoșani",
+   "club_slug": "fc-botosani",
+   "coleg": "FR17",
+   "secundare": {
+    "Liga a IV-a": "FR13",
+    "Liga a II-a Futsal": "FR21",
+    "Fotbal și societate": "FR03"
+   }
+  },
+  {
+   "id": "FR19",
+   "login": "cristian-neagu",
+   "nume": "Cristian Neagu",
+   "rol": "Reporter",
+   "rubrica": "Jurnal de deplasare",
+   "club": "Oțelul Galați",
+   "club_slug": "otelul-galati",
+   "coleg": "FR20",
+   "secundare": {
+    "Liga a II-a Feminin": "FR22",
+    "Liga Elitelor U16": "FR12",
+    "România U18": "FR14",
+    "Fotbal pe plajă": "FR28"
+   }
+  },
+  {
+   "id": "FR20",
+   "login": "adrian-dobre",
+   "nume": "Adrian Dobre",
+   "rol": "Editorialist",
+   "rubrica": "Pulsul peluzei",
+   "club": "Oțelul Galați",
+   "club_slug": "otelul-galati",
+   "coleg": "FR19",
+   "secundare": {
+    "Liga a V-a": "FR21",
+    "Cupa României Juniori": "FR27",
+    "Suporteri și galerii": "FR09"
+   }
+  },
+  {
+   "id": "FR21",
+   "login": "levente-nagy",
+   "nume": "Levente Nagy",
+   "rol": "Reporter",
+   "rubrica": "Litera competiției",
+   "club": "Csíkszereda Miercurea Ciuc",
+   "club_slug": "csikszereda-miercurea-ciuc",
+   "coleg": "FR22",
+   "secundare": {
+    "Liga a V-a": "FR20",
+    "Liga a III-a Feminin": "FR14",
+    "Liga a II-a Futsal": "FR18",
+    "Regulamente și disciplină": "FR32"
+   }
+  },
+  {
+   "id": "FR22",
+   "login": "andrei-muntean",
+   "nume": "Andrei Muntean",
+   "rol": "Editorialist",
+   "rubrica": "Școala jocului",
+   "club": "Csíkszereda Miercurea Ciuc",
+   "club_slug": "csikszereda-miercurea-ciuc",
+   "coleg": "FR21",
+   "secundare": {
+    "Liga a II-a Feminin": "FR19",
+    "Liga Elitelor U15": "FR31",
+    "UEFA Youth League": "FR25",
+    "Cupa României Futsal": "FR13"
+   }
+  },
+  {
+   "id": "FR23",
+   "login": "cezar-dumitrescu",
+   "nume": "Cezar Dumitrescu",
+   "rol": "Reporter",
+   "rubrica": "Faza pe minute",
+   "club": "Petrolul Ploiești",
+   "club_slug": "petrolul-ploiesti",
+   "coleg": "FR24",
+   "secundare": {
+    "România U17": "FR26",
+    "Campionatul Mondial": "FR16",
+    "Arbitraj și VAR": "FR16"
+   }
+  },
+  {
+   "id": "FR24",
+   "login": "paul-stanescu",
+   "nume": "Paul Stănescu",
+   "rol": "Editorialist",
+   "rubrica": "Fila de duminică",
+   "club": "Petrolul Ploiești",
+   "club_slug": "petrolul-ploiesti",
+   "coleg": "FR23",
+   "secundare": {
+    "Naționala feminină": "FR29",
+    "Academii și centre de formare": "FR03",
+    "EURO U21": "FR11",
+    "Istoria fotbalului românesc": "FR28"
+   }
+  },
+  {
+   "id": "FR25",
+   "login": "razvan-chiriac",
+   "nume": "Răzvan Chiriac",
+   "rol": "Reporter",
+   "rubrica": "Radarul academiei",
+   "club": "Farul Constanța",
+   "club_slug": "farul-constanta",
+   "coleg": "FR26",
+   "secundare": {
+    "Cupa României Feminin": "FR04",
+    "Liga de Tineret": "FR06",
+    "România U19": "FR12",
+    "UEFA Youth League": "FR22"
+   }
+  },
+  {
+   "id": "FR26",
+   "login": "valentin-badea",
+   "nume": "Valentin Badea",
+   "rol": "Editorialist",
+   "rubrica": "Detaliul tehnic",
+   "club": "Farul Constanța",
+   "club_slug": "farul-constanta",
+   "coleg": "FR25",
+   "secundare": {
+    "SuperLiga Feminină": "FR03",
+    "Liga Elitelor U17": "FR11",
+    "Scouting și tinere talente": "FR05",
+    "România U17": "FR23"
+   }
+  },
+  {
+   "id": "FR27",
+   "login": "darius-pop",
+   "nume": "Darius Pop",
+   "rol": "Reporter",
+   "rubrica": "Harta promovării",
+   "club": "Corvinul Hunedoara",
+   "club_slug": "corvinul-hunedoara",
+   "coleg": "FR28",
+   "secundare": {
+    "Liga a II-a": "FR14",
+    "Cupa României Juniori": "FR20",
+    "Liga I Futsal": "FR30",
+    "Infrastructură și stadioane": "FR32"
+   }
+  },
+  {
+   "id": "FR28",
+   "login": "mircea-sarbu",
+   "nume": "Mircea Sârbu",
+   "rol": "Editorialist",
+   "rubrica": "Generații",
+   "club": "Corvinul Hunedoara",
+   "club_slug": "corvinul-hunedoara",
+   "coleg": "FR27",
+   "secundare": {
+    "Liga a III-a": "FR17",
+    "Juniori U7–U12": "FR17",
+    "România U16 și U15": "FR31",
+    "Fotbal pe plajă": "FR19",
+    "Istoria fotbalului românesc": "FR24"
+   }
+  },
+  {
+   "id": "FR29",
+   "login": "zoltan-farkas",
+   "nume": "Zoltán Farkas",
+   "rol": "Reporter",
+   "rubrica": "Cifre la zi",
+   "club": "Sepsi OSK",
+   "club_slug": "sepsi-osk",
+   "coleg": "FR30",
+   "secundare": {
+    "Baraje promovare/retrogradare": "FR12",
+    "Naționala feminină": "FR24",
+    "Coeficienți UEFA și clasamente FIFA": "FR06",
+    "Statistică și baze de date": "FR32"
+   }
+  },
+  {
+   "id": "FR30",
+   "login": "claudiu-moga",
+   "nume": "Claudiu Moga",
+   "rol": "Editorialist",
+   "rubrica": "Fotbal de aproape",
+   "club": "Sepsi OSK",
+   "club_slug": "sepsi-osk",
+   "coleg": "FR29",
+   "secundare": {
+    "Liga a VI-a": "FR31",
+    "Juniori U13–U14": "FR13",
+    "Women's Champions League": "FR03",
+    "Liga I Futsal": "FR27"
+   }
+  },
+  {
+   "id": "FR31",
+   "login": "ionut-georgescu",
+   "nume": "Ionuț Georgescu",
+   "rol": "Reporter",
+   "rubrica": "Agenda cluburilor",
+   "club": "FC Voluntari",
+   "club_slug": "fc-voluntari",
+   "coleg": "FR32",
+   "secundare": {
+    "Liga a VI-a": "FR30",
+    "Liga Elitelor U15": "FR22",
+    "România U16 și U15": "FR28",
+    "FRF și LPF": "FR10"
+   }
+  },
+  {
+   "id": "FR32",
+   "login": "alexandru-stoica",
+   "nume": "Alexandru Stoica",
+   "rol": "Editorialist",
+   "rubrica": "Bilanțul etapei",
+   "club": "FC Voluntari",
+   "club_slug": "fc-voluntari",
+   "coleg": "FR31",
+   "secundare": {
+    "Statistică și baze de date": "FR29",
+    "Regulamente și disciplină": "FR21",
+    "Economie și finanțe": "FR05",
+    "Infrastructură și stadioane": "FR27",
+    "Medicină sportivă": "FR17"
+   }
+  }
+ ],
+ "arii": [
+  {
+   "arie": "Universitatea Craiova",
+   "redactori": [
+    "FR01",
+    "FR02"
+   ]
+  },
+  {
+   "arie": "Universitatea Cluj",
+   "redactori": [
+    "FR03",
+    "FR04"
+   ]
+  },
+  {
+   "arie": "CFR Cluj",
+   "redactori": [
+    "FR05",
+    "FR06"
+   ]
+  },
+  {
+   "arie": "Dinamo București",
+   "redactori": [
+    "FR07",
+    "FR08"
+   ]
+  },
+  {
+   "arie": "Rapid București",
+   "redactori": [
+    "FR09",
+    "FR10"
+   ]
+  },
+  {
+   "arie": "FC Argeș",
+   "redactori": [
+    "FR11",
+    "FR12"
+   ]
+  },
+  {
+   "arie": "UTA Arad",
+   "redactori": [
+    "FR13",
+    "FR14"
+   ]
+  },
+  {
+   "arie": "FCSB",
+   "redactori": [
+    "FR15",
+    "FR16"
+   ]
+  },
+  {
+   "arie": "FC Botoșani",
+   "redactori": [
+    "FR17",
+    "FR18"
+   ]
+  },
+  {
+   "arie": "Oțelul Galați",
+   "redactori": [
+    "FR19",
+    "FR20"
+   ]
+  },
+  {
+   "arie": "FK Csikszereda",
+   "redactori": [
+    "FR21",
+    "FR22"
+   ]
+  },
+  {
+   "arie": "Petrolul Ploiești",
+   "redactori": [
+    "FR23",
+    "FR24"
+   ]
+  },
+  {
+   "arie": "Farul Constanța",
+   "redactori": [
+    "FR25",
+    "FR26"
+   ]
+  },
+  {
+   "arie": "Corvinul Hunedoara",
+   "redactori": [
+    "FR27",
+    "FR28"
+   ]
+  },
+  {
+   "arie": "Sepsi OSK",
+   "redactori": [
+    "FR29",
+    "FR30"
+   ]
+  },
+  {
+   "arie": "FC Voluntari",
+   "redactori": [
+    "FR31",
+    "FR32"
+   ]
+  },
+  {
+   "arie": "SuperLiga – sinteza etapei",
+   "redactori": [
+    "FR07",
+    "FR02"
+   ]
+  },
+  {
+   "arie": "Liga a II-a",
+   "redactori": [
+    "FR27",
+    "FR14"
+   ]
+  },
+  {
+   "arie": "Liga a III-a",
+   "redactori": [
+    "FR17",
+    "FR28"
+   ]
+  },
+  {
+   "arie": "Liga a IV-a",
+   "redactori": [
+    "FR13",
+    "FR18"
+   ]
+  },
+  {
+   "arie": "Liga a V-a",
+   "redactori": [
+    "FR21",
+    "FR20"
+   ]
+  },
+  {
+   "arie": "Liga a VI-a",
+   "redactori": [
+    "FR31",
+    "FR30"
+   ]
+  },
+  {
+   "arie": "Cupa României",
+   "redactori": [
+    "FR01",
+    "FR10"
+   ]
+  },
+  {
+   "arie": "Supercupa României",
+   "redactori": [
+    "FR09",
+    "FR16"
+   ]
+  },
+  {
+   "arie": "Baraje promovare/retrogradare",
+   "redactori": [
+    "FR29",
+    "FR12"
+   ]
+  },
+  {
+   "arie": "SuperLiga Feminină",
+   "redactori": [
+    "FR03",
+    "FR26"
+   ]
+  },
+  {
+   "arie": "Liga a II-a Feminin",
+   "redactori": [
+    "FR19",
+    "FR22"
+   ]
+  },
+  {
+   "arie": "Liga a III-a Feminin",
+   "redactori": [
+    "FR21",
+    "FR14"
+   ]
+  },
+  {
+   "arie": "Cupa României Feminin",
+   "redactori": [
+    "FR25",
+    "FR04"
+   ]
+  },
+  {
+   "arie": "Naționala feminină",
+   "redactori": [
+    "FR29",
+    "FR24"
+   ]
+  },
+  {
+   "arie": "Liga de Tineret",
+   "redactori": [
+    "FR25",
+    "FR06"
+   ]
+  },
+  {
+   "arie": "Liga Elitelor U17",
+   "redactori": [
+    "FR11",
+    "FR26"
+   ]
+  },
+  {
+   "arie": "Liga Elitelor U16",
+   "redactori": [
+    "FR19",
+    "FR12"
+   ]
+  },
+  {
+   "arie": "Liga Elitelor U15",
+   "redactori": [
+    "FR31",
+    "FR22"
+   ]
+  },
+  {
+   "arie": "Juniori U13–U14",
+   "redactori": [
+    "FR13",
+    "FR30"
+   ]
+  },
+  {
+   "arie": "Juniori U7–U12",
+   "redactori": [
+    "FR17",
+    "FR28"
+   ]
+  },
+  {
+   "arie": "Cupa României Juniori",
+   "redactori": [
+    "FR27",
+    "FR20"
+   ]
+  },
+  {
+   "arie": "Academii și centre de formare",
+   "redactori": [
+    "FR03",
+    "FR24"
+   ]
+  },
+  {
+   "arie": "Scouting și tinere talente",
+   "redactori": [
+    "FR05",
+    "FR26"
+   ]
+  },
+  {
+   "arie": "România – Seniori",
+   "redactori": [
+    "FR01",
+    "FR16"
+   ]
+  },
+  {
+   "arie": "România U21",
+   "redactori": [
+    "FR15",
+    "FR02"
+   ]
+  },
+  {
+   "arie": "România U20",
+   "redactori": [
+    "FR11",
+    "FR04"
+   ]
+  },
+  {
+   "arie": "România U19",
+   "redactori": [
+    "FR25",
+    "FR12"
+   ]
+  },
+  {
+   "arie": "România U18",
+   "redactori": [
+    "FR19",
+    "FR14"
+   ]
+  },
+  {
+   "arie": "România U17",
+   "redactori": [
+    "FR23",
+    "FR26"
+   ]
+  },
+  {
+   "arie": "România U16 și U15",
+   "redactori": [
+    "FR31",
+    "FR28"
+   ]
+  },
+  {
+   "arie": "Stranieri",
+   "redactori": [
+    "FR05",
+    "FR10"
+   ]
+  },
+  {
+   "arie": "Antrenori români în străinătate",
+   "redactori": [
+    "FR09",
+    "FR06"
+   ]
+  },
+  {
+   "arie": "Champions League",
+   "redactori": [
+    "FR15",
+    "FR06"
+   ]
+  },
+  {
+   "arie": "Europa League",
+   "redactori": [
+    "FR05",
+    "FR08"
+   ]
+  },
+  {
+   "arie": "Conference League",
+   "redactori": [
+    "FR01",
+    "FR04"
+   ]
+  },
+  {
+   "arie": "UEFA Youth League",
+   "redactori": [
+    "FR25",
+    "FR22"
+   ]
+  },
+  {
+   "arie": "Women's Champions League",
+   "redactori": [
+    "FR03",
+    "FR30"
+   ]
+  },
+  {
+   "arie": "Nations League",
+   "redactori": [
+    "FR07",
+    "FR10"
+   ]
+  },
+  {
+   "arie": "Campionatul European",
+   "redactori": [
+    "FR09",
+    "FR02"
+   ]
+  },
+  {
+   "arie": "Campionatul Mondial",
+   "redactori": [
+    "FR23",
+    "FR16"
+   ]
+  },
+  {
+   "arie": "EURO U21",
+   "redactori": [
+    "FR11",
+    "FR24"
+   ]
+  },
+  {
+   "arie": "Coeficienți UEFA și clasamente FIFA",
+   "redactori": [
+    "FR29",
+    "FR06"
+   ]
+  },
+  {
+   "arie": "Liga I Futsal",
+   "redactori": [
+    "FR27",
+    "FR30"
+   ]
+  },
+  {
+   "arie": "Liga a II-a Futsal",
+   "redactori": [
+    "FR21",
+    "FR18"
+   ]
+  },
+  {
+   "arie": "Cupa României Futsal",
+   "redactori": [
+    "FR13",
+    "FR22"
+   ]
+  },
+  {
+   "arie": "Naționala de futsal",
+   "redactori": [
+    "FR17",
+    "FR14"
+   ]
+  },
+  {
+   "arie": "Fotbal pe plajă",
+   "redactori": [
+    "FR19",
+    "FR28"
+   ]
+  },
+  {
+   "arie": "Transferuri și mercato",
+   "redactori": [
+    "FR15",
+    "FR09"
+   ]
+  },
+  {
+   "arie": "Investigații jurnalistice",
+   "redactori": [
+    "FR07",
+    "FR08"
+   ]
+  },
+  {
+   "arie": "Arbitraj și VAR",
+   "redactori": [
+    "FR23",
+    "FR16"
+   ]
+  },
+  {
+   "arie": "Analiză tactică",
+   "redactori": [
+    "FR06",
+    "FR02"
+   ]
+  },
+  {
+   "arie": "Statistică și baze de date",
+   "redactori": [
+    "FR29",
+    "FR32"
+   ]
+  },
+  {
+   "arie": "FRF și LPF",
+   "redactori": [
+    "FR31",
+    "FR10"
+   ]
+  },
+  {
+   "arie": "Regulamente și disciplină",
+   "redactori": [
+    "FR21",
+    "FR32"
+   ]
+  },
+  {
+   "arie": "Economie și finanțe",
+   "redactori": [
+    "FR05",
+    "FR32"
+   ]
+  },
+  {
+   "arie": "Istoria fotbalului românesc",
+   "redactori": [
+    "FR28",
+    "FR24"
+   ]
+  },
+  {
+   "arie": "Suporteri și galerii",
+   "redactori": [
+    "FR09",
+    "FR20"
+   ]
+  },
+  {
+   "arie": "Interviuri și reportaje",
+   "redactori": [
+    "FR01",
+    "FR12"
+   ]
+  },
+  {
+   "arie": "Presa sportivă și televiziuni",
+   "redactori": [
+    "FR07",
+    "FR08"
+   ]
+  },
+  {
+   "arie": "Infrastructură și stadioane",
+   "redactori": [
+    "FR27",
+    "FR32"
+   ]
+  },
+  {
+   "arie": "Medicină sportivă",
+   "redactori": [
+    "FR17",
+    "FR32"
+   ]
+  },
+  {
+   "arie": "Fotbal și societate",
+   "redactori": [
+    "FR03",
+    "FR18"
+   ]
+  }
+ ],
+ "nota": "Date publice ale redacției (nume, rol, rubrică, club). Instrucțiunile de scriere ale fiecărui profil NU stau aici, ci doar pe Mac: ~/.config/redactie/fr-redactie.json."
+}
