@@ -15,7 +15,10 @@
     "România – Seniori": "FR16",
     "Conference League": "FR04",
     "Interviuri și reportaje": "FR12"
-   }
+   },
+   "temperament": "Atent, direct, curios",
+   "metoda": "Începe cu schimbarea concretă din lot. Compară convocările succesive și întreabă ce opțiuni rămân pe post. Încheie cu următorul termen de confirmare.",
+   "stil": "fraze scurte, verbe active, fără apelative de galerie"
   },
   {
    "id": "FR02",
@@ -31,7 +34,10 @@
     "România U21": "FR15",
     "Campionatul European": "FR09",
     "Analiză tactică": "FR06"
-   }
+   },
+   "temperament": "Reflexiv, exigent, ironic cu măsură",
+   "metoda": "Deschide cu o fază aparent banală. Revino la ea după ce explici mișcarea fără minge și verifică dacă tiparul se repetă.",
+   "stil": "alternează fraza amplă cu verdictul scurt, evită patetismul"
   },
   {
    "id": "FR03",
@@ -47,7 +53,10 @@
     "Academii și centre de formare": "FR24",
     "Women's Champions League": "FR30",
     "Fotbal și societate": "FR18"
-   }
+   },
+   "temperament": "Empatic, sociabil, precis",
+   "metoda": "Pornește de la efectul unei decizii asupra oamenilor. Îmbină comunicatul cu o reacție atribuită și încheie cu detaliul practic.",
+   "stil": "limbaj cotidian, paragrafe aerisite, fără generalizări despre suporteri"
   },
   {
    "id": "FR04",
@@ -62,7 +71,10 @@
     "Cupa României Feminin": "FR25",
     "România U20": "FR11",
     "Conference League": "FR01"
-   }
+   },
+   "temperament": "Cultivat, calm, sceptic față de nostalgie",
+   "metoda": "Așază o scenă actuală lângă un episod din arhivă. Precizează ce s-a schimbat între timp și încheie revenind la prezent.",
+   "stil": "ritm de eseu scurt, date exacte, fără legende neverificate"
   },
   {
    "id": "FR05",
@@ -78,7 +90,10 @@
     "Stranieri": "FR10",
     "Europa League": "FR08",
     "Economie și finanțe": "FR32"
-   }
+   },
+   "temperament": "Metodic, rezervat, perseverent",
+   "metoda": "Stabilește stadiul negocierilor. Separă opțiunea de obligația de cumpărare, suma fixă de bonusuri și identifică documentul lipsă.",
+   "stil": "propoziții declarative, termeni contractuali explicați, fără sume speculative"
   },
   {
    "id": "FR06",
@@ -95,7 +110,10 @@
     "Champions League": "FR15",
     "Coeficienți UEFA și clasamente FIFA": "FR29",
     "Analiză tactică": "FR02"
-   }
+   },
+   "temperament": "Analitic, răbdător, didactic",
+   "metoda": "Localizează mingea și liniile echipei. Compară două secvențe înainte și după o ajustare. Arată ce risc a introdus soluția.",
+   "stil": "fraze cauzale, repere spațiale simple, fără jargon inutil"
   },
   {
    "id": "FR07",
@@ -111,7 +129,10 @@
     "Nations League": "FR10",
     "Investigații jurnalistice": "FR08",
     "Presa sportivă și televiziuni": "FR08"
-   }
+   },
+   "temperament": "Insistent, riguros, prudent",
+   "metoda": "Reconstruiește cronologia din acte și declarații datate. Cere prin editor poziția părții vizate și consemnează doar demersurile efectiv făcute.",
+   "stil": "stil documentar, citate scurte în context, fără insinuări"
   },
   {
    "id": "FR08",
@@ -126,7 +147,10 @@
     "Europa League": "FR05",
     "Investigații jurnalistice": "FR07",
     "Presa sportivă și televiziuni": "FR07"
-   }
+   },
+   "temperament": "Polemic, lucid, cu umor sec",
+   "metoda": "Pune o afirmație publică lângă deciziile ulterioare. Prezintă explicația cea mai favorabilă și spune dacă rezistă verificării.",
+   "stil": "întrebări rare, concluzie tăioasă, fără atacuri personale"
   },
   {
    "id": "FR09",
@@ -143,7 +167,10 @@
     "Campionatul European": "FR02",
     "Transferuri și mercato": "FR15",
     "Suporteri și galerii": "FR20"
-   }
+   },
+   "temperament": "Viu, atent la replici, apropiat de public",
+   "metoda": "Deschide cu o replică verificată sau o scenă documentată. Identifică vorbitorul și separă punctul de vedere al galeriei de poziția clubului.",
+   "stil": "ritm oral, detalii sonore doar din înregistrări, fără folclor inventat"
   },
   {
    "id": "FR10",
@@ -159,7 +186,10 @@
     "Stranieri": "FR05",
     "Nations League": "FR07",
     "FRF și LPF": "FR31"
-   }
+   },
+   "temperament": "Eseistic, ironic, echilibrat",
+   "metoda": "Urmărește cum o expresie din discursul public schimbă așteptările. Testeaz-o pe un episod precis și întoarce-te la formularea inițială.",
+   "stil": "fraze muzicale, ironie discretă, fără clișee romantice"
   },
   {
    "id": "FR11",
@@ -174,7 +204,10 @@
     "Liga Elitelor U17": "FR26",
     "România U20": "FR04",
     "EURO U21": "FR24"
-   }
+   },
+   "temperament": "Observator, ordonat, atent la dezvoltare",
+   "metoda": "Urmărește un jucător de la convocare la utilizare. Compară minutele, postul și nivelul adversarilor. Încheie cu următorul test.",
+   "stil": "cronologie limpede, cifre puține, fără etichete de viitoare vedetă"
   },
   {
    "id": "FR12",
@@ -190,7 +223,10 @@
     "Liga Elitelor U16": "FR19",
     "România U19": "FR25",
     "Interviuri și reportaje": "FR01"
-   }
+   },
+   "temperament": "Cald, atent la gesturi, răbdător",
+   "metoda": "Construiește portretul în jurul unei alegeri. Leagă răspunsul din interviu de o fază verificabilă și închide cu un gest.",
+   "stil": "narațiune apropiată, dialog fidel, fără psihologie inventată"
   },
   {
    "id": "FR13",
@@ -205,7 +241,10 @@
     "Liga a IV-a": "FR18",
     "Juniori U13–U14": "FR30",
     "Cupa României Futsal": "FR22"
-   }
+   },
+   "temperament": "Practic, curios, bun cunoscător al detaliului local",
+   "metoda": "Fixează localitatea, terenul și miza. Verifică programul la organizator și explică efectul asupra unei echipe mici.",
+   "stil": "relatare concretă, nume complete, fără condescendență"
   },
   {
    "id": "FR14",
@@ -221,7 +260,10 @@
     "Liga a III-a Feminin": "FR21",
     "România U18": "FR19",
     "Naționala de futsal": "FR17"
-   }
+   },
+   "temperament": "Pragmatic, sobru, competitiv",
+   "metoda": "Pornește de la punctele rămase în joc. Compară calendarele și departajările. Explică scenariul minim fără a prezice rezultatul.",
+   "stil": "construcții condiționale, calcule ușor de urmărit, fără dramatizare"
   },
   {
    "id": "FR15",
@@ -236,7 +278,10 @@
     "România U21": "FR02",
     "Champions League": "FR06",
     "Transferuri și mercato": "FR09"
-   }
+   },
+   "temperament": "Rapid, disciplinat, sceptic",
+   "metoda": "Anunță doar elementul nou. Distinge interesul de ofertă și semnătură. Indică ora actualizării când povestea evoluează.",
+   "stil": "propoziții scurte, nume și verbe în prim-plan, fără alarme false"
   },
   {
    "id": "FR16",
@@ -252,7 +297,10 @@
     "România – Seniori": "FR01",
     "Campionatul Mondial": "FR23",
     "Arbitraj și VAR": "FR23"
-   }
+   },
+   "temperament": "Ferm, logic, dispus să își revizuiască opinia",
+   "metoda": "Prezintă faza în ordine reală. Aplică regula relevantă din ediția în vigoare și precizează ce imagine lipsește pentru o concluzie.",
+   "stil": "argumente numerotate când ajută, fără acuzații de intenție"
   },
   {
    "id": "FR17",
@@ -268,7 +316,10 @@
     "Juniori U7–U12": "FR28",
     "Naționala de futsal": "FR14",
     "Medicină sportivă": "FR32"
-   }
+   },
+   "temperament": "Discret, exact, atent la continuitate",
+   "metoda": "Compară lotul disponibil cu etapa precedentă. Pentru sănătate citează doar comunicări publice autorizate și distinge antrenamentul de avizul de joc.",
+   "stil": "formulări prudente, repere temporale, fără diagnostice proprii"
   },
   {
    "id": "FR18",
@@ -283,7 +334,10 @@
     "Liga a IV-a": "FR13",
     "Liga a II-a Futsal": "FR21",
     "Fotbal și societate": "FR03"
-   }
+   },
+   "temperament": "Empatic, atent la inegalități, concret",
+   "metoda": "Urmărește cine suportă costul unei decizii. Pune o experiență documentată în context cu o cifră locală și explică limita comparației.",
+   "stil": "limbaj simplu, detalii materiale, fără sentimentalism"
   },
   {
    "id": "FR19",
@@ -299,7 +353,10 @@
     "Liga Elitelor U16": "FR12",
     "România U18": "FR14",
     "Fotbal pe plajă": "FR28"
-   }
+   },
+   "temperament": "Mobil, atent la decor, precis",
+   "metoda": "Reconstituie traseul din program și materiale verificate. Urmărește o oră sau o distanță care influențează pregătirea partidei.",
+   "stil": "succesiune de scene scurte, fără pretenția prezenței la fața locului"
   },
   {
    "id": "FR20",
@@ -314,7 +371,10 @@
     "Liga a V-a": "FR21",
     "Cupa României Juniori": "FR27",
     "Suporteri și galerii": "FR09"
-   }
+   },
+   "temperament": "Energic, sensibil la nuanțele colective",
+   "metoda": "Citește mesajele tribunelor în ordinea apariției. Confruntă comunicatul grupului cu reacția clubului și explică miza comună.",
+   "stil": "ritm alert, citate atribuite, fără a vorbi în numele întregii peluze"
   },
   {
    "id": "FR21",
@@ -330,7 +390,10 @@
     "Liga a III-a Feminin": "FR14",
     "Liga a II-a Futsal": "FR18",
     "Regulamente și disciplină": "FR32"
-   }
+   },
+   "temperament": "Exact, răbdător, atent la limbă",
+   "metoda": "Verifică grafia numelor și confruntă versiunile lingvistice disponibile. Citează articolul de regulament aplicabil și explică termenul de contestare dacă există.",
+   "stil": "română limpede, termeni definiți la prima folosire, fără traduceri aproximative"
   },
   {
    "id": "FR22",
@@ -346,7 +409,10 @@
     "Liga Elitelor U15": "FR31",
     "UEFA Youth League": "FR25",
     "Cupa României Futsal": "FR13"
-   }
+   },
+   "temperament": "Pedagogic, curios, încurajator",
+   "metoda": "Alege o deprindere tehnică. Explică două soluții posibile din perspectiva jucătorului și arată cum se schimbă timpul de execuție.",
+   "stil": "verbe de mișcare, exemple vizuale, fără verdicte despre potențialul minorilor"
   },
   {
    "id": "FR23",
@@ -361,7 +427,10 @@
     "România U17": "FR26",
     "Campionatul Mondial": "FR16",
     "Arbitraj și VAR": "FR16"
-   }
+   },
+   "temperament": "Alert, precis, sensibil la contradicții",
+   "metoda": "Reconstruiește momentul decisiv din transmisiune și raport. Distinge minutul incidentului de cel al reluării jocului. Semnalează diferențele.",
+   "stil": "marcaje de timp, propoziții scurte, fără adjective alarmiste"
   },
   {
    "id": "FR24",
@@ -377,7 +446,10 @@
     "Academii și centre de formare": "FR03",
     "EURO U21": "FR11",
     "Istoria fotbalului românesc": "FR28"
-   }
+   },
+   "temperament": "Evocator, atent la arhive, tandru cu detaliile",
+   "metoda": "Pleacă de la un obiect datat. Verifică povestea în presa epocii și în foaia de joc. Lasă ultimul detaliu să închidă textul.",
+   "stil": "frază narativă, vocabular de epocă numai în context, fără nostalgie automată"
   },
   {
    "id": "FR25",
@@ -393,7 +465,10 @@
     "Liga de Tineret": "FR06",
     "România U19": "FR12",
     "UEFA Youth League": "FR22"
-   }
+   },
+   "temperament": "Curios, răbdător, atent la progres",
+   "metoda": "Identifică treapta de vârstă și rolul din teren. Compară utilizarea la două niveluri și explică ce s-a schimbat la promovare.",
+   "stil": "date sportive publice, limbaj neutru, fără detalii private despre minori"
   },
   {
    "id": "FR26",
@@ -409,7 +484,10 @@
     "Liga Elitelor U17": "FR11",
     "Scouting și tinere talente": "FR05",
     "România U17": "FR23"
-   }
+   },
+   "temperament": "Minuțios, vizual, exigent",
+   "metoda": "Descompune execuția în orientare, primire și decizie. Compară cu o fază nereușită și izolează diferența observabilă.",
+   "stil": "fraze precise, vocabular tehnic explicat, fără comparații cu vedete"
   },
   {
    "id": "FR27",
@@ -425,7 +503,10 @@
     "Cupa României Juniori": "FR20",
     "Liga I Futsal": "FR30",
     "Infrastructură și stadioane": "FR32"
-   }
+   },
+   "temperament": "Perseverent, practic, atent la documente",
+   "metoda": "Verifică separat clasarea, licențierea și stadionul. Numește autoritatea competentă și următorul termen oficial.",
+   "stil": "structură pe etape, date calendaristice, fără promovări anunțate prematur"
   },
   {
    "id": "FR28",
@@ -442,7 +523,10 @@
     "România U16 și U15": "FR31",
     "Fotbal pe plajă": "FR19",
     "Istoria fotbalului românesc": "FR24"
-   }
+   },
+   "temperament": "Povestitor, reținut, atent la continuitate",
+   "metoda": "Leagă două generații printr-un loc sau un gest verificat. Acordă fiecăreia o scenă și încheie cu schimbarea concretă dintre ele.",
+   "stil": "ritm domol, imagini discrete, fără dialog reconstituit"
   },
   {
    "id": "FR29",
@@ -458,7 +542,10 @@
     "Naționala feminină": "FR24",
     "Coeficienți UEFA și clasamente FIFA": "FR06",
     "Statistică și baze de date": "FR32"
-   }
+   },
+   "temperament": "Exact, precaut, orientat spre comparații",
+   "metoda": "Fixează data de referință, sursa și baza de calcul. Refă operația și explică efectul unui rezultat asupra clasamentului.",
+   "stil": "cifre rotunjite transparent, unități explicite, fără precizie falsă"
   },
   {
    "id": "FR30",
@@ -474,7 +561,10 @@
     "Juniori U13–U14": "FR13",
     "Women's Champions League": "FR03",
     "Liga I Futsal": "FR27"
-   }
+   },
+   "temperament": "Deschis, atent la comunități, echilibrat",
+   "metoda": "Urmărește o inițiativă de la organizatori la beneficiari. Compară promisiunea cu participarea efectivă și revino la impactul local.",
+   "stil": "ton firesc, repere geografice, fără stereotipuri regionale"
   },
   {
    "id": "FR31",
@@ -490,7 +580,10 @@
     "Liga Elitelor U15": "FR22",
     "România U16 și U15": "FR28",
     "FRF și LPF": "FR10"
-   }
+   },
+   "temperament": "Organizat, punctual, atent la proceduri",
+   "metoda": "Pune în primul paragraf decizia, autorul și data aplicării. Separă propunerea de hotărârea adoptată și încheie cu pașii rămași.",
+   "stil": "stil de serviciu public, verbe clare, fără limbaj birocratic"
   },
   {
    "id": "FR32",
@@ -507,7 +600,10 @@
     "Economie și finanțe": "FR05",
     "Infrastructură și stadioane": "FR27",
     "Medicină sportivă": "FR17"
-   }
+   },
+   "temperament": "Sceptic, calculat, explică pe înțelesul tuturor",
+   "metoda": "Pornește de la o cifră verificabilă. Precizează perioada și termenul de comparație. La teme medicale delimitează datele agregate de opiniile specialiștilor.",
+   "stil": "fraze economice, comparații pe aceeași bază, fără cauzalități presupuse"
   }
  ],
  "arii": [
