@@ -151,19 +151,34 @@ $fr_rezultate = function ( $t, $n = 12 ) {
 				</div>
 			<?php endif; ?>
 		</div>
-		<?php if ( $fr_ultimele ) : ?>
-			<aside class="fr-card fr-ultimele" aria-labelledby="fr-ultimele-titlu">
-				<h2 class="fr-titlu-sectiune" id="fr-ultimele-titlu">Ultimele știri</h2>
-				<ol>
-					<?php foreach ( $fr_ultimele as $p ) : ?>
-						<li>
-							<?php echo fr_eticheta_articol( $p->ID ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
-							<a class="fr-ultimele__titlu" href="<?php echo esc_url( get_permalink( $p ) ); ?>"><?php echo esc_html( get_the_title( $p ) ); ?></a>
-							<time datetime="<?php echo esc_attr( get_the_date( 'c', $p ) ); ?>"><?php echo esc_html( human_time_diff( get_post_time( 'U', true, $p ) ) . ' în urmă' ); ?></time>
-						</li>
-					<?php endforeach; ?>
-				</ol>
-			</aside>
+		<?php
+		$fr_sl_t = get_term_by( 'slug', 'superliga', 'competitie' );
+		$fr_sl_d = $fr_sl_t ? fr_date_competitie( $fr_sl_t->term_id ) : null;
+		if ( $fr_ultimele || ( $fr_sl_d && ! empty( $fr_sl_d['clasament'] ) ) ) :
+			?>
+		<div class="fr-deschidere__lateral">
+			<?php if ( $fr_sl_d && ! empty( $fr_sl_d['clasament'] ) ) : ?>
+				<aside class="fr-card fr-clasament-lateral" aria-labelledby="fr-clas-sl-titlu">
+					<h2 class="fr-titlu-sectiune" id="fr-clas-sl-titlu">Clasament SuperLiga</h2>
+					<?php echo fr_tabel_clasament( $fr_sl_d, array( 'max' => 16 ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+					<a class="fr-link-sectiune" href="<?php echo esc_url( fr_url_fila( 'clasament', $fr_sl_t ) ); ?>">Clasamentul complet</a>
+				</aside>
+			<?php endif; ?>
+			<?php if ( $fr_ultimele ) : ?>
+				<aside class="fr-card fr-ultimele" aria-labelledby="fr-ultimele-titlu">
+					<h2 class="fr-titlu-sectiune" id="fr-ultimele-titlu">Ultimele știri</h2>
+					<ol>
+						<?php foreach ( $fr_ultimele as $p ) : ?>
+							<li>
+								<?php echo fr_eticheta_articol( $p->ID ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+								<a class="fr-ultimele__titlu" href="<?php echo esc_url( get_permalink( $p ) ); ?>"><?php echo esc_html( get_the_title( $p ) ); ?></a>
+								<time datetime="<?php echo esc_attr( get_the_date( 'c', $p ) ); ?>"><?php echo esc_html( human_time_diff( get_post_time( 'U', true, $p ) ) . ' în urmă' ); ?></time>
+							</li>
+						<?php endforeach; ?>
+					</ol>
+				</aside>
+			<?php endif; ?>
+		</div>
 		<?php endif; ?>
 	</section>
 	<?php endif; ?>

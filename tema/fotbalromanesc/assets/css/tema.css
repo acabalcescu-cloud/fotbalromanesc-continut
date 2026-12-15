@@ -582,3 +582,10 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-meci-mic__rand .fr-dreapta { text-align: right; }
 .fr-meci-mic .fr-centru { margin: 0; }
 @media (max-width: 899px) { .fr-trei-meciuri { grid-template-columns: minmax(0, 1fr); } }
+
+/* Prima pagină: clasamentul SuperLiga deasupra ultimelor știri */
+.fr-deschidere__lateral { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.fr-clasament-lateral .fr-clasament { font-size: 13px; }
+.fr-clasament-lateral .fr-clasament th, .fr-clasament-lateral .fr-clasament td { padding-left: 4px; padding-right: 4px; }
+.fr-clasament-lateral .fr-clasament .fr-echipa-col { max-width: 150px; }
+.fr-clasament-lateral .fr-clasament .fr-forma-col { display: none; }
