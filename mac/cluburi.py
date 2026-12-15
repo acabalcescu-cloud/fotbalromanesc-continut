@@ -35,6 +35,8 @@ def de_facut(toate, incercate):
     azi = acum().date()
     rez = []
     for c in toate:
+        if (c.get('competitie') or '') != 'superliga':  # deocamdată doar SuperLiga
+            continue
         p = incarca(os.path.join(DEPOZIT, 'date', 'cluburi', c['slug'] + '.json'), None)
         if p:
             try:

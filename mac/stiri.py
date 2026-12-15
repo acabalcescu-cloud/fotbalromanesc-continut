@@ -17,19 +17,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comun import DEPOZIT, STARE, acum, blocheaza, curl, git_pull, incarca, jurnal, ruleaza_claude, salveaza
 
 CAUTARI = [
-    # SuperLiga primele (lista e tăiată la 120 de candidați)
-    'SuperLiga', 'SuperLiga antrenor', 'SuperLiga transfer', 'SuperLiga etapa', 'FCSB', 'CFR Cluj', 'Universitatea Craiova',
-    'Rapid București', 'Dinamo București', 'Farul Constanța', 'Universitatea Cluj', 'Petrolul Ploiești', 'Oțelul Galați',
-    # Stranierii (jucători și antrenori români în străinătate)
-    'fotbalist român gol străinătate', 'stranieri români fotbal', 'Radu Drăgușin', 'Cristi Chivu Inter', 'Ianis Hagi',
-    'Dennis Man', 'Valentin Mihăilă', 'Andrei Rațiu', 'Ionuț Radu', 'Daniel Bîrligea', 'Răzvan Marin', 'Louis Munteanu',
-    'Răzvan Lucescu', 'Cosmin Contra', 'Cosmin Olăroiu', 'Florinel Coman', 'Horațiu Moldovan', 'Vladimir Screciu',
-    # Fotbal feminin
-    'Superliga feminină', 'fotbal feminin România', 'naționala feminină România',
-    'Cupa României fotbal', 'Cupa României grupe',
-    'SuperLiga antrenor demis', 'naționala României', 'selecționerul României',
-    'Liga 2 fotbal antrenor', 'Liga 2 transfer', 'Liga 3 fotbal antrenor', 'naționala României convocare',
-    'naționala de tineret România', 'antrenor demis Liga 2', 'FRF Liga 2 sancțiune',
+    # Deocamdată doar SuperLiga.
+    'SuperLiga', 'SuperLiga antrenor', 'SuperLiga transfer', 'SuperLiga etapa', 'SuperLiga antrenor demis',
+    'FCSB', 'CFR Cluj', 'Universitatea Craiova', 'Rapid București', 'Dinamo București', 'Farul Constanța',
+    'Universitatea Cluj', 'Petrolul Ploiești', 'Oțelul Galați', 'UTA Arad', 'FC Botoșani', 'Sepsi OSK',
+    'Corvinul Hunedoara', 'FC Argeș', 'FC Voluntari', 'Csikszereda', 'LPF sancțiune', 'Comisia de Disciplină FRF',
 ]
 VAZUTE_LOCAL = os.path.join(STARE, 'stiri-vazute.json')
 

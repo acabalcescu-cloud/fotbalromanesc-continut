@@ -22,14 +22,12 @@ MAX_PE_RULARE = 6
 # Competițiile cu cronică la fiecare meci: (slug pe site, etichetă, căi LiveScore).
 COMPETITII = [
     ('superliga', 'SuperLiga', ['romania/liga-1']),
-    ('liga-2', 'Liga 2', ['romania/liga-ii']),
-    ('cupa-romaniei', 'Cupa României', ['romania/romania-cup-group-a', 'romania/romania-cup-group-b',
-                                        'romania/romania-cup-group-c', 'romania/romania-cup-group-d', 'romania/cup']),
+    # Oprite deocamdată (doar SuperLiga): ('liga-2', 'Liga 2', ['romania/liga-ii']), Cupa României.
 ]
 
 # Competițiile fără LiveScore, luate din fluxul SuperScore: (slug pe site, etichetă, pagina competiției pe superscore.live).
 SUPERSCORE = [
-    ('superliga-feminina', 'Superliga feminină', 'women-superliga/gi7btryj'),
+    # Oprită deocamdată (doar SuperLiga): ('superliga-feminina', 'Superliga feminină', 'women-superliga/gi7btryj'),
 ]
 SS_FLUX = 'https://scorealarm-stats.freetls.fastly.net/v2/soccer/'
 

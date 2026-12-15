@@ -75,8 +75,8 @@ ora() { echo "<dict><key>Weekday</key><integer>$1</integer><key>Hour</key><integ
 
 scrie_plist "$PLIST_L2" ro.fotbalromanesc.liga2 liga2.py \
   '<key>StartInterval</key><integer>300</integer>' launchd-liga2.log
-scrie_plist "$PLIST_L3" ro.fotbalromanesc.liga3 liga3.py \
-  "<key>StartCalendarInterval</key><array>$(ora 6 19)$(ora 0 10)$(ora 0 18)$(ora 1 10)</array>" launchd-liga3.log
+# scrie_plist "$PLIST_L3" ro.fotbalromanesc.liga3 liga3.py \
+#   "<key>StartCalendarInterval</key><array>$(ora 6 19)$(ora 0 10)$(ora 0 18)$(ora 1 10)</array>" launchd-liga3.log
 scrie_plist "$PLIST_ST" ro.fotbalromanesc.stiri stiri.py \
   '<key>StartCalendarInterval</key><array><dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>47</integer></dict><dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>47</integer></dict><dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>47</integer></dict></array>' launchd-stiri.log
 scrie_plist "$PLIST_VI" ro.fotbalromanesc.video video.py \
@@ -100,21 +100,23 @@ porneste_agent() {
   return 0
 }
 
-for p in "$PLIST_L2" "$PLIST_L3" "$PLIST_ST" "$PLIST_CL" "$PLIST_VI"; do
+# Deocamdată doar SuperLiga: rutina Liga 3 rămâne oprită.
+launchctl bootout "gui/$(id -u)" "$PLIST_L3" 2>/dev/null || true
+rm -f "$PLIST_L3"
+for p in "$PLIST_L2" "$PLIST_ST" "$PLIST_CL" "$PLIST_VI"; do
   porneste_agent "$p"
 done
 
 echo
 echo "Gata."
-echo "Liga 2 si Cupa: verificare la 5 minute; cronica la 2 ore dupa START, reincercare la 15 minute."
-echo "Liga 3: sambata 19:37, duminica 10:37 si 18:37, luni 10:37."
-echo "Stiri: zilnic la 09:47, 14:47 si 20:47 (fixeaza stirea zilei dupa acoperirea din presa)."
-echo "Cluburi: zilnic la 04:17 si 14:17, cate 5 profiluri (stadion, antrenor, lot)."
-echo "Video: la 2 ore, rezumatele oficiale de pe YouTube pentru meciurile din ultimele 6 zile."
+echo "DOAR SUPERLIGA (Liga 2, Liga 3, Cupa, feminin, stranieri sunt oprite)."
+echo "Cronici SuperLiga: verificare la 5 minute; cronica la 2 ore dupa START, reincercare la 15 minute."
+echo "Stiri SuperLiga: zilnic la 09:47, 14:47 si 20:47 (fixeaza stirea zilei dupa acoperirea din presa)."
+echo "Cluburi SuperLiga: zilnic la 04:17 si 14:17, cate 5 profiluri (stadion, antrenor, lot)."
+echo "Video SuperLiga: la 2 ore, rezumatele oficiale de pe YouTube pentru meciurile din ultimele 6 zile."
 echo
 echo "Teste fara Claude:"
 echo "  python3 mac/liga2.py --doar-lista"
-echo "  python3 mac/liga3.py --doar-lista"
 echo "  python3 mac/stiri.py --doar-lista"
 echo "  python3 mac/cluburi.py --doar-lista"
 echo "  python3 mac/video.py --doar-lista"

@@ -27,6 +27,7 @@ FISIER = os.path.join(DEPOZIT, 'date', 'video.json')
 def competitie(c):
     if c == 'superliga':
         return 'superliga'
+    return None  # deocamdată doar SuperLiga
     if c == 'liga-2':
         return 'liga-2'
     if c.startswith('liga-3'):
