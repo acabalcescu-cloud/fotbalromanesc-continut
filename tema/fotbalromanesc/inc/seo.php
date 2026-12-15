@@ -32,7 +32,7 @@ add_filter( 'query_vars', fn( $v ) => array_merge( $v, array( 'fila', 'fr_news_s
 add_action( 'init', 'fr_reguli_adrese', 20 );
 function fr_reguli_adrese() {
 	add_rewrite_rule( '^competitie/([^/]+)/(clasament|meciuri)/?$', 'index.php?competitie=$matches[1]&fila=$matches[2]', 'top' );
-	add_rewrite_rule( '^club/([^/]+)/(meciuri|stiri|opinii|lot)/?$', 'index.php?club=$matches[1]&fila=$matches[2]', 'top' );
+	add_rewrite_rule( '^club/([^/]+)/(meciuri|stiri|opinii|lot|clasament)/?$', 'index.php?club=$matches[1]&fila=$matches[2]', 'top' );
 	add_rewrite_rule( '^club/([^/]+)/(opinii|stiri)/page/([0-9]+)/?$', 'index.php?club=$matches[1]&fila=$matches[2]&paged=$matches[3]', 'top' );
 	add_rewrite_rule( '^news-sitemap\.xml$', 'index.php?fr_news_sitemap=1', 'top' );
 	if ( get_option( 'fr_reguli_versiune' ) !== FR_VERSIUNE ) {

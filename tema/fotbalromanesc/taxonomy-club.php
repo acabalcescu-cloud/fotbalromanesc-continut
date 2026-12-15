@@ -26,6 +26,9 @@ $fr_file    = array( 'prezentare' => 'Prezentare' );
 if ( $fr_meciuri ) {
 	$fr_file['meciuri'] = 'Meciuri';
 }
+if ( $fr_bilant ) {
+	$fr_file['clasament'] = 'Clasament';
+}
 $fr_file['stiri'] = 'Știri';
 $fr_redactori = function_exists( 'fr_redactorii_clubului' ) ? fr_redactorii_clubului( $fr_club ) : array();
 $fr_opinie    = get_term_by( 'slug', 'opinie', 'competitie' );
@@ -149,6 +152,12 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 		<div class="fr-card"><p class="fr-gol">Primele opinii despre <?php echo esc_html( $fr_club->name ); ?> apar în curând.</p></div>
 	<?php endif; ?>
 
+<?php elseif ( 'clasament' === $fr_fila ) : ?>
+	<section class="fr-card">
+		<?php echo fr_titlu_sectiune( 'Clasament ' . ( $fr_compt ? fr_eticheta_competitie( $fr_compt ) : '' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+		<?php echo fr_tabel_clasament( $fr_date, array( 'evidentiaza' => $fr_nume, 'complet' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+	</section>
+
 <?php elseif ( 'lot' === $fr_fila ) : ?>
 	<?php fr_club_lot( $fr_profil ); ?>
 
@@ -168,6 +177,40 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 	<?php endif; ?>
 
 <?php else : ?>
+
+<?php if ( $fr_terminate || $fr_urmatoare ) : ?>
+<?php
+$fr_ultim_m = $fr_terminate ? end( $fr_terminate ) : null;
+$fr_penult  = count( $fr_terminate ) > 1 ? $fr_terminate[ count( $fr_terminate ) - 2 ] : null;
+$fr_trei    = array(
+	array( $fr_urmatoare ? $fr_urmatoare[0] : null, $fr_urmatoare && 'live' === $fr_urmatoare[0]['stare'] ? 'Acum, în direct' : 'Următorul meci' ),
+	array( $fr_ultim_m, 'Ultimul meci' ),
+	array( $fr_penult, 'Meciul dinainte' ),
+);
+?>
+<section class="fr-trei-meciuri" aria-label="Meciurile echipei">
+	<?php foreach ( $fr_trei as $fr_t ) : ?>
+		<?php
+		list( $m, $eticheta ) = $fr_t;
+		if ( ! $m ) {
+			continue;
+		}
+		$fin = 'terminat' === $m['stare'] && $m['scor'];
+		$art = $fin ? fr_articol_meci( $m ) : 0;
+		?>
+		<article class="fr-card fr-meci-mic">
+			<h2 class="fr-meci-mic__eticheta"><?php echo esc_html( $eticheta ); ?></h2>
+			<p class="fr-meci-mic__sus"><?php echo esc_html( ( $fr_compt ? fr_eticheta_competitie( $fr_compt ) . ' · ' : '' ) . fr_data_meci( $m['data'], 'zi' ) ); ?></p>
+			<div class="fr-meci-mic__rand">
+				<b><?php echo fr_echipa( $m['gazde'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></b>
+				<span class="fr-meci-mare__scor<?php echo $fin ? '' : ' fr-meci-mare__scor--ora'; ?>"><?php echo esc_html( $m['scor'] && 'programat' !== $m['stare'] ? (int) $m['scor'][0] . ':' . (int) $m['scor'][1] : fr_data_meci( $m['data'], 'ora' ) ); ?></span>
+				<b class="fr-dreapta"><?php echo fr_echipa( $m['oaspeti'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></b>
+			</div>
+			<?php if ( $art ) : ?><p class="fr-centru"><a class="fr-buton fr-buton--mic" href="<?php echo esc_url( get_permalink( $art ) ); ?>">Cronica</a></p><?php endif; ?>
+		</article>
+	<?php endforeach; ?>
+</section>
+<?php endif; ?>
 
 <div class="fr-layout fr-layout--club">
 	<div class="fr-layout__principal">
@@ -214,45 +257,6 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 				<p class="fr-ultimele-meciuri">Ultimele meciuri: <?php echo fr_sir_forma( array_map( $fr_rezultat, array_slice( $fr_terminate, -5 ) ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></p>
 			<?php endif; ?>
 		</section>
-	<?php endif; ?>
-
-	<?php if ( $fr_terminate || $fr_urmatoare ) : ?>
-		<div class="fr-doua">
-			<?php if ( $fr_terminate ) : ?>
-				<?php
-				$m    = end( $fr_terminate );
-				$marc = fr_marcatori_meci( $m );
-				$art  = fr_articol_meci( $m );
-				$fmt  = fn( $l ) => implode( '<br>', array_map( fn( $g ) => esc_html( $g['nume'] . ' ' . $g['minut'] . '′' . ( $g['tip'] ? ' (' . $g['tip'] . ')' : '' ) ), $l ) );
-				?>
-				<section aria-labelledby="fr-ultim-t">
-					<h2 class="fr-eticheta-mare" id="fr-ultim-t">Ultimul rezultat</h2>
-					<div class="fr-card fr-meci-mare">
-						<p class="fr-meci-mare__sus"><?php echo esc_html( ( $fr_compt ? fr_eticheta_competitie( $fr_compt ) . ' · ' : '' ) . fr_data_meci( $m['data'], 'zi' ) ); ?></p>
-						<div class="fr-meci-mare__rand">
-							<div><b><?php echo fr_echipa( $m['gazde'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></b><?php if ( $marc ) : ?><p class="fr-marcatori"><?php echo $fmt( $marc['gazde'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></p><?php endif; ?></div>
-							<span class="fr-meci-mare__scor"><?php echo (int) $m['scor'][0] . ':' . (int) $m['scor'][1]; ?></span>
-							<div class="fr-dreapta"><b><?php echo fr_echipa( $m['oaspeti'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></b><?php if ( $marc ) : ?><p class="fr-marcatori"><?php echo $fmt( $marc['oaspeti'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></p><?php endif; ?></div>
-						</div>
-						<?php if ( $art ) : ?><p class="fr-centru"><a class="fr-buton fr-buton--mic" href="<?php echo esc_url( get_permalink( $art ) ); ?>">Cronica</a></p><?php endif; ?>
-					</div>
-				</section>
-			<?php endif; ?>
-			<?php if ( $fr_urmatoare ) : ?>
-				<?php $m = $fr_urmatoare[0]; ?>
-				<section aria-labelledby="fr-urm-t">
-					<h2 class="fr-eticheta-mare" id="fr-urm-t"><?php echo 'live' === $m['stare'] ? 'Acum, în direct' : 'Următorul meci'; ?></h2>
-					<div class="fr-card fr-meci-mare">
-						<p class="fr-meci-mare__sus"><?php echo esc_html( ( $fr_compt ? fr_eticheta_competitie( $fr_compt ) . ' · ' : '' ) . fr_data_meci( $m['data'], 'zi' ) ); ?></p>
-						<div class="fr-meci-mare__rand">
-							<div><b><?php echo fr_echipa( $m['gazde'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></b></div>
-							<span class="fr-meci-mare__scor fr-meci-mare__scor--ora"><?php echo esc_html( 'live' === $m['stare'] && $m['scor'] ? $m['scor'][0] . ':' . $m['scor'][1] : fr_data_meci( $m['data'], 'ora' ) ); ?></span>
-							<div class="fr-dreapta"><b><?php echo fr_echipa( $m['oaspeti'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?></b></div>
-						</div>
-					</div>
-				</section>
-			<?php endif; ?>
-		</div>
 	<?php endif; ?>
 
 	<?php

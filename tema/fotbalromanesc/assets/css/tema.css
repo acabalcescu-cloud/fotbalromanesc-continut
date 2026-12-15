@@ -571,3 +571,14 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-layout--club .fr-layout__lateral .fr-cifra span { font-size: 12px; }
 .fr-layout--club .fr-layout__lateral .fr-clasament .fr-forma-col { display: none; }
 .fr-layout--club .fr-layout__lateral .fr-clasament .fr-echipa-col { max-width: 170px; }
+
+/* Pagina clubului: rândul cu cele trei meciuri */
+.fr-trei-meciuri { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.fr-meci-mic { padding: 16px; display: flex; flex-direction: column; gap: 8px; text-align: center; }
+.fr-meci-mic__eticheta { margin: 0; font: 700 14px var(--fr-titlu); text-transform: uppercase; letter-spacing: .5px; color: var(--fr-navy); }
+.fr-meci-mic__sus { margin: 0; font-size: 12.5px; color: var(--fr-text-2); }
+.fr-meci-mic__rand { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 8px; align-items: center; font-size: 14px; }
+.fr-meci-mic__rand .fr-meci-mare__scor { font-size: 24px; }
+.fr-meci-mic__rand .fr-dreapta { text-align: right; }
+.fr-meci-mic .fr-centru { margin: 0; }
+@media (max-width: 899px) { .fr-trei-meciuri { grid-template-columns: minmax(0, 1fr); } }
