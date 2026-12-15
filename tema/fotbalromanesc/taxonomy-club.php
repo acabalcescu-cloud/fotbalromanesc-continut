@@ -28,20 +28,6 @@ if ( $fr_meciuri ) {
 }
 $fr_file['stiri'] = 'Știri';
 $fr_redactori = function_exists( 'fr_redactorii_clubului' ) ? fr_redactorii_clubului( $fr_club ) : array();
-$fr_opinie    = get_term_by( 'slug', 'opinie', 'competitie' );
-$fr_q_opinii  = array(
-	'post_type'      => 'post',
-	'posts_per_page' => 12,
-	'paged'          => max( 1, (int) get_query_var( 'paged' ) ),
-	'tax_query'      => array(
-		'relation' => 'AND',
-		array( 'taxonomy' => 'club', 'terms' => $fr_club->term_id ),
-		array( 'taxonomy' => 'competitie', 'terms' => $fr_opinie ? array( $fr_opinie->term_id ) : array( 0 ), 'include_children' => true ),
-	),
-);
-if ( $fr_redactori || ( $fr_opinie && get_posts( array_merge( $fr_q_opinii, array( 'posts_per_page' => 1, 'fields' => 'ids' ) ) ) ) ) {
-	$fr_file['opinii'] = 'Opinii';
-}
 if ( ! empty( $fr_profil['lot'] ) && is_array( $fr_profil['lot'] ) ) {
 	$fr_file['lot'] = 'Lot';
 }
@@ -133,34 +119,6 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 		<?php echo fr_titlu_sectiune( 'Rezultate' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		<ul class="fr-randuri-meci"><?php foreach ( array_reverse( $fr_terminate ) as $m ) { echo $fr_rand_meci( $m ); } // phpcs:ignore WordPress.Security.EscapeOutput ?></ul>
 	</section>
-
-<?php elseif ( 'opinii' === $fr_fila ) : ?>
-	<?php
-	$fr_op = new WP_Query( $fr_q_opinii );
-	$fr_edit = count( $fr_redactori ) > 1 ? $fr_redactori[1] : null;
-	if ( $fr_edit ) :
-		?>
-		<section class="fr-card fr-rubrica-cap">
-			<span class="fr-eticheta fr-eticheta--opinie"><?php echo esc_html( get_user_meta( $fr_edit->ID, 'fr_rubrica', true ) ); ?></span>
-			<p>Opiniile despre <?php echo esc_html( $fr_club->name ); ?>, semnate de <a href="<?php echo esc_url( get_author_posts_url( $fr_edit->ID ) ); ?>"><?php echo esc_html( $fr_edit->display_name ); ?></a><?php echo function_exists( 'fr_mentiune_ai' ) ? fr_mentiune_ai() : ''; // phpcs:ignore WordPress.Security.EscapeOutput ?>.</p>
-		</section>
-	<?php endif; ?>
-	<?php if ( $fr_op->have_posts() ) : ?>
-		<div class="fr-grila">
-			<?php
-			while ( $fr_op->have_posts() ) :
-				$fr_op->the_post();
-				echo fr_card_articol( get_post(), 'card' ); // phpcs:ignore WordPress.Security.EscapeOutput
-			endwhile;
-			wp_reset_postdata();
-			?>
-		</div>
-		<?php if ( $fr_op->max_num_pages > 1 ) : ?>
-			<nav class="navigation pagination" aria-label="Pagini"><div class="nav-links"><?php echo paginate_links( array( 'total' => $fr_op->max_num_pages, 'current' => max( 1, (int) get_query_var( 'paged' ) ), 'prev_text' => '‹ Mai noi', 'next_text' => 'Mai vechi ›' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></div></nav>
-		<?php endif; ?>
-	<?php else : ?>
-		<div class="fr-card"><p class="fr-gol">Primele opinii despre <?php echo esc_html( $fr_club->name ); ?> apar în curând.</p></div>
-	<?php endif; ?>
 
 <?php elseif ( 'lot' === $fr_fila ) : ?>
 	<?php fr_club_lot( $fr_profil ); ?>

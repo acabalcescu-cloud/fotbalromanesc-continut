@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FR_VERSIUNE', '1.6.28' );
+define( 'FR_VERSIUNE', '1.6.29' );
 define( 'FR_DIR', get_template_directory() );
 define( 'FR_URI', get_template_directory_uri() );
 
@@ -144,6 +144,14 @@ add_filter( 'excerpt_more', fn() => '…' );
 /**
  * Fără meniu definit în admin: competițiile principale, în ordinea lor.
  */
+// „Opinie” nu apare în meniul principal nici când meniul e făcut manual în Aspect › Meniuri.
+add_filter( 'wp_nav_menu_objects', function ( $items, $args ) {
+	if ( isset( $args->theme_location ) && 'principal' === $args->theme_location ) {
+		$items = array_filter( $items, fn( $i ) => 'opinie' !== sanitize_title( $i->title ) );
+	}
+	return $items;
+}, 10, 2 );
+
 function fr_meniu_implicit() {
 	$termeni = get_terms( array(
 		'taxonomy'   => 'competitie',
@@ -158,8 +166,7 @@ function fr_meniu_implicit() {
 	}
 	// Meniul rămâne scurt: Supercupa (un meci pe an) doar în pagina Program; Opinie la final; etichete scurte.
 	$scurt    = array( 'cupa-romaniei' => 'Cupa', 'superliga-feminina' => 'Feminin' );
-	$termeni  = array_values( array_filter( $termeni, fn( $t ) => 'supercupa' !== $t->slug ) );
-	usort( $termeni, fn( $a, $b ) => ( 'opinie' === $a->slug ) <=> ( 'opinie' === $b->slug ) );
+	$termeni  = array_values( array_filter( $termeni, fn( $t ) => ! in_array( $t->slug, array( 'supercupa', 'opinie' ), true ) ) );
 	echo '<ul class="fr-meniu">';
 	foreach ( $termeni as $t ) {
 		$activ = is_tax( 'competitie', $t->term_id ) || ( is_singular( 'post' ) && has_term( $t->term_id, 'competitie' ) );
