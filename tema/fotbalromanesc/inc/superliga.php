@@ -287,8 +287,8 @@ function fr_superliga_la_zi( $t, $date ) {
 		<h3 class="fr-sub">Capacitate</h3>
 		<?php
 		echo fr_tabel_scroll( // phpcs:ignore WordPress.Security.EscapeOutput
-			array( 'Echipa', 'Stadion', 'Oraș', 'Capacitate' ),
-			array_map( fn( $x ) => array( fr_echipa_sigla( $x['echipa'] ), esc_html( $x['nume'] ), esc_html( $x['oras'] ), $x['cap'] ? '<b>' . fr_nr( $x['cap'] ) . '</b>' : '—' ), $cap_sort ),
+			array( 'Echipa', 'Locuri', 'Stadion', 'Oraș' ),
+			array_map( fn( $x ) => array( fr_echipa_sigla( $x['echipa'] ), $x['cap'] ? '<b>' . fr_nr( $x['cap'] ) . '</b>' : '—', esc_html( $x['nume'] ), esc_html( $x['oras'] ) ), $cap_sort ),
 			'fr-tabel-scroll--text'
 		);
 		$pr_sort = $cu_date;

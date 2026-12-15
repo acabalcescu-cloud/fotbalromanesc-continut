@@ -639,3 +639,12 @@ h1, h2, h3 { line-height: 1.15; }
 	.fr-cifre-liga { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 	.fr-tabel-stat { font-size: 15px; }
 }
+
+.fr-tabel-stat tbody th { max-width: 150px; }
+.fr-ech-sigla { max-width: 100%; }
+.fr-ech-sigla a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 112px; display: inline-block; vertical-align: bottom; }
+.fr-tabel-stat th, .fr-tabel-stat td { padding: 10px 6px; }
+.fr-tabel-stat td:not(.fr-nr), .fr-tabel-scroll--text td.fr-nr:nth-child(n+3) { text-align: left; }
+.fr-bare__nume, .fr-bare__nume b, .fr-bare__nume small { text-align: left; align-items: flex-start; }
+.fr-bare--clasa li { grid-template-columns: minmax(110px, 42%) minmax(0, 1fr) 28px; }
+@media (min-width: 640px) { .fr-ech-sigla a { max-width: none; } .fr-tabel-stat tbody th { max-width: none; } }
