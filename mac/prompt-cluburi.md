@@ -11,3 +11,5 @@ Sarcina: profilul fiecărui club din `.stare-mac/cluburi-de-facut.json` (câmpur
 7. Commit (`Cluburi: <nume>, <nume>`) și `git push origin main`; dacă e respins, `git pull --rebase origin main` și din nou push.
 8. Nu accesa fotbalromanesc.ro. Nu scrie parole în fișiere.
 9. Raport scurt în română, fără diacritice: prima linie = „Profiluri: <cluburi completate>” (sau „Nimic nou” dacă n-ai găsit date pentru niciunul), apoi ce a lipsit și de ce.
+
+**Citarea surselor (regulă din 15.12.2026):** scorurile, marcatorii, clasamentul și programul, ca orice fapt public și ușor de găsit din mai multe surse, se scriu fără să numești sursa (rămân confirmate din cel puțin două surse). Numești sursa în text („potrivit …”, „a declarat pentru …”) doar pentru declarații și citate, interviuri, exclusivități sau informații găsite la un singur site. Fără listă „Surse:” la final.
