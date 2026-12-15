@@ -125,3 +125,10 @@ Fișierul `date/cluburi/<slug>.json` (slug-ul paginii clubului de pe site, de ex
 ## Redacția pe cluburi (semnături)
 
 `date/redactie.json` conține cele 32 de profiluri (un Reporter și un Editorialist pentru fiecare club din SuperLiga): `id` (FR01–FR32), `nume`, `rol`, `rubrica`, `club_slug`, `coleg`, `temperament`, `metoda`, `stil`, `voce` (versiunea 2.0 a vocilor). Un articol se semnează adăugând în JSON-ul lui `"redactor": "FR01"`; site-ul creează autorul, îl leagă de club și arată rubrica lângă nume. Cronicile și știrile despre un club: Reporterul lui. Textele de opinie (`competitie`: `opinie`, `cluburi`: [clubul]): Editorialistul lui. Pagina clubului are filele Opinii și Lot și caseta „Redacția clubului”. Mențiunea „profil editorial AI” se activează din Setări › fotbalromanesc › Redacția (implicit oprită).
+
+## Citarea surselor (regulă editorială)
+
+- **Fapte de interes public, verificabile din mai multe surse** (scoruri, marcatori, clasament, program, rezultate, subiecte pe care le acoperă la fel Gazeta Sporturilor, Fanatik, ProSport etc.): scrii articolul cu structura și stilul nostru și **nu numești sursa**. Faptele rămân confirmate din cel puțin două surse, dar nu le atribui în text.
+- **Exclusivități și declarații care apar pe un singur site** (interviu, declarație, informație dată doar de o publicație): atribuie în text, scurt („potrivit Gazetei Sporturilor”, „a declarat pentru ProSport”). Citatul rămâne scurt și între ghilimele.
+- Fără paragraf sau listă „Surse: …” la sfârșitul articolului. Adresele merg doar în câmpul `surse` din JSON.
+- Zvonurile dintr-o singură publicație nu devin fapt: ori sunt atribuite explicit, ori nu intră în articol.
