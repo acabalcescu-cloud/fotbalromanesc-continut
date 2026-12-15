@@ -2,7 +2,7 @@
 # Instalează pe Mac (launchd) rutinele fotbalromanesc.ro:
 #   - Liga 2 și Cupa României: la 5 minute (mac/liga2.py), cronica fiecărui meci la 2 ore după start, reîncercare la 15 minute;
 #   - Liga 3: sâmbătă 19:37, duminică 10:37 și 18:37, luni 10:37 (mac/liga3.py), rezumatul fiecărei serii;
-#   - Știri: zilnic la 09:47, 14:47 și 20:47 (mac/stiri.py), inclusiv știrea zilei fixată după acoperirea din presă;
+#   - Știri: din 2 în 2 ore, la :47, între 08:47 și 22:47 (mac/stiri.py), inclusiv știrea zilei fixată după acoperirea din presă;
 #   - Video: la 2 ore (mac/video.py), rezumatele video oficiale (fără AI);
 #   - Cluburi: zilnic la 04:17 și 14:17 (mac/cluburi.py), profilurile (stadion, antrenor, lot), câte 5 cluburi.
 # Claude pornește doar când verificarea (fără AI) găsește ceva de scris.
@@ -79,7 +79,7 @@ scrie_plist "$PLIST_L2" ro.fotbalromanesc.liga2 liga2.py \
 # scrie_plist "$PLIST_L3" ro.fotbalromanesc.liga3 liga3.py \
 #   "<key>StartCalendarInterval</key><array>$(ora 6 19)$(ora 0 10)$(ora 0 18)$(ora 1 10)</array>" launchd-liga3.log
 scrie_plist "$PLIST_ST" ro.fotbalromanesc.stiri stiri.py \
-  '<key>StartCalendarInterval</key><array><dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>47</integer></dict><dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>47</integer></dict><dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>47</integer></dict></array>' launchd-stiri.log
+  "<key>StartCalendarInterval</key><array>$(for h in 8 10 12 14 16 18 20 22; do echo "<dict><key>Hour</key><integer>$h</integer><key>Minute</key><integer>47</integer></dict>"; done)</array>" launchd-stiri.log
 scrie_plist "$PLIST_VI" ro.fotbalromanesc.video video.py \
   '<key>StartInterval</key><integer>7200</integer>' launchd-video.log
 scrie_plist "$PLIST_CL" ro.fotbalromanesc.cluburi cluburi.py \
@@ -115,7 +115,7 @@ echo
 echo "Gata."
 echo "DOAR SUPERLIGA (Liga 2, Liga 3, Cupa, feminin, stranieri sunt oprite)."
 echo "Cronici SuperLiga: verificare la 5 minute; cronica la 2 ore dupa START, reincercare la 15 minute."
-echo "Stiri SuperLiga: zilnic la 09:47, 14:47 si 20:47 (fixeaza stirea zilei dupa acoperirea din presa)."
+echo "Stiri SuperLiga: din 2 in 2 ore (08:47-22:47) (fixeaza stirea zilei dupa acoperirea din presa)."
 echo "Cluburi SuperLiga: zilnic la 04:17 si 14:17, cate 5 profiluri (stadion, antrenor, lot)."
 echo "Statistici SuperLiga: la 6 ore (spectatori, arbitri, cartonase, pase), fara Claude."
 echo "Video SuperLiga: la 2 ore, rezumatele oficiale de pe YouTube pentru meciurile din ultimele 6 zile."
