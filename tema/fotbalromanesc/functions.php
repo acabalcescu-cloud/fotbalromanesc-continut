@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FR_VERSIUNE', '1.6.25' );
+define( 'FR_VERSIUNE', '1.6.26' );
 define( 'FR_DIR', get_template_directory() );
 define( 'FR_URI', get_template_directory_uri() );
 
@@ -38,6 +38,7 @@ require FR_DIR . '/inc/video.php';
 require FR_DIR . '/inc/superscore.php';
 require FR_DIR . '/inc/live.php';
 require FR_DIR . '/inc/redactie.php';
+require FR_DIR . '/inc/superliga.php';
 
 add_action( 'after_setup_theme', 'fr_setup' );
 function fr_setup() {

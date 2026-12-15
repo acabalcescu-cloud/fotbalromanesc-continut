@@ -306,9 +306,13 @@ function fr_url_fila( $fila, $term = null ) {
 function fr_file( $file, $activa ) {
 	echo '<nav class="fr-file" aria-label="Secțiuni"><ul>';
 	foreach ( $file as $cheie => $nume ) {
+		$url = fr_url_fila( $cheie );
+		if ( is_array( $nume ) ) { // [ etichetă, adresă proprie ]
+			list( $nume, $url ) = $nume;
+		}
 		printf(
 			'<li><a href="%s"%s>%s</a></li>',
-			esc_url( fr_url_fila( $cheie ) ),
+			esc_url( $url ),
 			$cheie === $activa ? ' aria-current="page"' : '',
 			esc_html( $nume )
 		);

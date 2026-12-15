@@ -26,9 +26,6 @@ $fr_file    = array( 'prezentare' => 'Prezentare' );
 if ( $fr_meciuri ) {
 	$fr_file['meciuri'] = 'Meciuri';
 }
-if ( $fr_bilant ) {
-	$fr_file['clasament'] = 'Clasament';
-}
 $fr_file['stiri'] = 'Știri';
 $fr_redactori = function_exists( 'fr_redactorii_clubului' ) ? fr_redactorii_clubului( $fr_club ) : array();
 $fr_opinie    = get_term_by( 'slug', 'opinie', 'competitie' );
@@ -49,6 +46,19 @@ if ( ! empty( $fr_profil['lot'] ) && is_array( $fr_profil['lot'] ) ) {
 	$fr_file['lot'] = 'Lot';
 }
 $fr_fila  = fr_fila_curenta( array_keys( $fr_file ), 'prezentare' );
+// „Clasament” duce la pagina comună a competiției (SuperLiga: clasament și statistici), după „Meciuri”.
+if ( $fr_bilant && $fr_compt ) {
+	$fr_nav = array();
+	foreach ( $fr_file as $k => $v ) {
+		$fr_nav[ $k ] = $v;
+		if ( 'meciuri' === $k || ( 'prezentare' === $k && ! isset( $fr_file['meciuri'] ) ) ) {
+			$fr_nav['clasament'] = array( 'Clasament', fr_url_fila( 'clasament', $fr_compt ) );
+		}
+	}
+	$fr_file_nav = $fr_nav;
+} else {
+	$fr_file_nav = $fr_file;
+}
 $fr_culoare = function_exists( 'fr_culoare_club' ) ? fr_culoare_club( $fr_club ) : '';
 $fr_sigla = get_term_meta( $fr_club->term_id, 'fr_sigla', true );
 
@@ -107,7 +117,7 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 			</div>
 			<a class="fr-buton fr-buton--galben" href="<?php echo esc_url( get_term_feed_link( $fr_club->term_id, 'club' ) ); ?>"><?php echo fr_icon( 'rss' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>Urmărește</a>
 		</div>
-		<?php fr_file( $fr_file, $fr_fila ); ?>
+		<?php fr_file( $fr_file_nav, $fr_fila ); ?>
 	</div>
 </section>
 
@@ -151,12 +161,6 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 	<?php else : ?>
 		<div class="fr-card"><p class="fr-gol">Primele opinii despre <?php echo esc_html( $fr_club->name ); ?> apar în curând.</p></div>
 	<?php endif; ?>
-
-<?php elseif ( 'clasament' === $fr_fila ) : ?>
-	<section class="fr-card">
-		<?php echo fr_titlu_sectiune( 'Clasament ' . ( $fr_compt ? fr_eticheta_competitie( $fr_compt ) : '' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
-		<?php echo fr_tabel_clasament( $fr_date, array( 'evidentiaza' => $fr_nume, 'complet' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
-	</section>
 
 <?php elseif ( 'lot' === $fr_fila ) : ?>
 	<?php fr_club_lot( $fr_profil ); ?>

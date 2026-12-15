@@ -16,9 +16,10 @@ PLIST_L3="$AGENTI/ro.fotbalromanesc.liga3.plist"
 PLIST_ST="$AGENTI/ro.fotbalromanesc.stiri.plist"
 PLIST_CL="$AGENTI/ro.fotbalromanesc.cluburi.plist"
 PLIST_VI="$AGENTI/ro.fotbalromanesc.video.plist"
+PLIST_SA="$AGENTI/ro.fotbalromanesc.statistici.plist"
 
 if [ "$1" = "--sterge" ]; then
-  for p in "$PLIST_L2" "$PLIST_L3" "$PLIST_ST" "$PLIST_CL" "$PLIST_VI"; do
+  for p in "$PLIST_L2" "$PLIST_L3" "$PLIST_ST" "$PLIST_CL" "$PLIST_VI" "$PLIST_SA"; do
     launchctl bootout "gui/$(id -u)" "$p" 2>/dev/null || true
     rm -f "$p"
   done
@@ -84,6 +85,9 @@ scrie_plist "$PLIST_VI" ro.fotbalromanesc.video video.py \
 scrie_plist "$PLIST_CL" ro.fotbalromanesc.cluburi cluburi.py \
   '<key>StartCalendarInterval</key><array><dict><key>Hour</key><integer>4</integer><key>Minute</key><integer>17</integer></dict><dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>17</integer></dict></array>' launchd-cluburi.log
 
+scrie_plist "$PLIST_SA" ro.fotbalromanesc.statistici statistici.py \
+  '<key>StartInterval</key><integer>21600</integer>' launchd-statistici.log
+
 # porneste_agent <plist>: reactivează agentul (poate fi dezactivat cu launchctl disable), îl reîncarcă și reîncearcă;
 # eroarea „Bootstrap failed: 5” nu mai oprește instalarea celorlalte rutine.
 porneste_agent() {
@@ -103,7 +107,7 @@ porneste_agent() {
 # Deocamdată doar SuperLiga: rutina Liga 3 rămâne oprită.
 launchctl bootout "gui/$(id -u)" "$PLIST_L3" 2>/dev/null || true
 rm -f "$PLIST_L3"
-for p in "$PLIST_L2" "$PLIST_ST" "$PLIST_CL" "$PLIST_VI"; do
+for p in "$PLIST_L2" "$PLIST_ST" "$PLIST_CL" "$PLIST_VI" "$PLIST_SA"; do
   porneste_agent "$p"
 done
 
@@ -113,6 +117,7 @@ echo "DOAR SUPERLIGA (Liga 2, Liga 3, Cupa, feminin, stranieri sunt oprite)."
 echo "Cronici SuperLiga: verificare la 5 minute; cronica la 2 ore dupa START, reincercare la 15 minute."
 echo "Stiri SuperLiga: zilnic la 09:47, 14:47 si 20:47 (fixeaza stirea zilei dupa acoperirea din presa)."
 echo "Cluburi SuperLiga: zilnic la 04:17 si 14:17, cate 5 profiluri (stadion, antrenor, lot)."
+echo "Statistici SuperLiga: la 6 ore (spectatori, arbitri, cartonase, pase), fara Claude."
 echo "Video SuperLiga: la 2 ore, rezumatele oficiale de pe YouTube pentru meciurile din ultimele 6 zile."
 echo
 echo "Teste fara Claude:"

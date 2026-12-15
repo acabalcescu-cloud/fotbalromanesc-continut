@@ -164,3 +164,33 @@
 		}
 	} );
 } )();
+
+/* Banda cu siglele cluburilor: ultima siglă vizibilă rămâne tăiată la jumătate, ca să se vadă că se poate derula. */
+( function () {
+	var rand = document.querySelector( '.fr-banda-cluburi__rand' );
+	if ( ! rand ) {
+		return;
+	}
+	var linkuri = rand.querySelectorAll( 'a' );
+	function potriveste() {
+		rand.style.removeProperty( '--fr-banda-gol' );
+		if ( linkuri.length < 2 || rand.scrollWidth <= rand.clientWidth + 1 ) {
+			return; // încap toate: nimic de ascuns
+		}
+		var stil = getComputedStyle( rand );
+		var stanga = parseFloat( stil.paddingLeft ) || 0;
+		var disponibil = rand.clientWidth - stanga;
+		var w = linkuri[ 0 ].getBoundingClientRect().width;
+		var k = Math.max( 2, Math.floor( disponibil / ( w + 14 ) ) );
+		var gol = ( disponibil - ( k + 0.5 ) * w ) / k;
+		if ( gol > 4 ) {
+			rand.style.setProperty( '--fr-banda-gol', gol.toFixed( 1 ) + 'px' );
+		}
+	}
+	potriveste();
+	var t;
+	window.addEventListener( 'resize', function () {
+		clearTimeout( t );
+		t = setTimeout( potriveste, 120 );
+	} );
+} )();

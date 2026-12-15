@@ -1,0 +1,1037 @@
+{
+ "actualizat": "2026-12-15T15:25+02:00",
+ "meciuri_analizate": 151,
+ "total": {
+  "meciuri": 151,
+  "goluri": 397,
+  "gazde": 75,
+  "egaluri": 36,
+  "oaspeti": 40,
+  "zero_zero": 12,
+  "autogoluri": 5,
+  "galbene": 674,
+  "penaltiuri_marcate": 36,
+  "rosii_directe": 22,
+  "goluri_prelungiri_final": 25,
+  "penaltiuri_ratate": 9,
+  "rosii_2galbene": 21
+ },
+ "goluri_pe_interval": [
+  43,
+  67,
+  54,
+  78,
+  65,
+  85
+ ],
+ "goluri_pe_repriza": [
+  178,
+  214
+ ],
+ "cel_mai_mare_scor": {
+  "meci": "CFR Cluj 5-0 FC Voluntari",
+  "data": "2026-07-27"
+ },
+ "cele_mai_multe_goluri": {
+  "meci": "UTA Arad 2-6 CS Universitatea Craiova",
+  "data": "2026-11-22"
+ },
+ "golgheteri": [
+  {
+   "nume": "S. Elisor",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 10,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "A. Dobre",
+   "echipa": "FC Rapid 1923",
+   "valoare": 9,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "J. Lukić",
+   "echipa": "Universitatea Cluj",
+   "valoare": 9,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "A. Cordea",
+   "echipa": "CFR Cluj",
+   "valoare": 8,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "A. Dumiter",
+   "echipa": "Botosani",
+   "valoare": 8,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "S. Dražić",
+   "echipa": "CFR Cluj",
+   "valoare": 8,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Assad Al Hamlawi",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 7,
+   "penaltiuri": 1
+  },
+  {
+   "nume": "F. Stojilković",
+   "echipa": "FC Rapid 1923",
+   "valoare": 7,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "M. Ahlinvi",
+   "echipa": "FCV Farul Constanta",
+   "valoare": 7,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "A. Aliev",
+   "echipa": "Universitatea Cluj",
+   "valoare": 6,
+   "penaltiuri": 3
+  },
+  {
+   "nume": "D. Armstrong",
+   "echipa": "Dinamo Bucuresti",
+   "valoare": 6,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "E. Radaslavescu",
+   "echipa": "FCV Farul Constanta",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Martín Pascual",
+   "echipa": "Dinamo Bucuresti",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "R. Guțea",
+   "echipa": "FC Voluntari",
+   "valoare": 6,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "M. Coman",
+   "echipa": "UTA Arad",
+   "valoare": 5,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "M. Eppel",
+   "echipa": "Miercurea Ciuc",
+   "valoare": 5,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Pedro Nuno",
+   "echipa": "Otelul Galati",
+   "valoare": 5,
+   "penaltiuri": 3
+  },
+  {
+   "nume": "S. Mailat",
+   "echipa": "Botosani",
+   "valoare": 5,
+   "penaltiuri": 3
+  },
+  {
+   "nume": "S. Nsimba",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 5,
+   "penaltiuri": 1
+  },
+  {
+   "nume": "A. Bran",
+   "echipa": "Petrolul Ploiesti",
+   "valoare": 4,
+   "penaltiuri": 1
+  }
+ ],
+ "pasatori": [
+  {
+   "nume": "D. Armstrong",
+   "echipa": "Dinamo Bucuresti",
+   "valoare": 11,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "O. Moruțan",
+   "echipa": "FC Rapid 1923",
+   "valoare": 8,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Pedro Nuno",
+   "echipa": "Otelul Galati",
+   "valoare": 7,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Ș. Baiaram",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 7,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "A. Roman",
+   "echipa": "UTA Arad",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "C. Mora",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "J. Cisotti",
+   "echipa": "FCSB",
+   "valoare": 5,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "N. Bancu",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 5,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "A. Cicâldău",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 4,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Alberto Soro",
+   "echipa": "Dinamo Bucuresti",
+   "valoare": 4,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Andrézinho",
+   "echipa": "Otelul Galati",
+   "valoare": 4,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "C. Braun",
+   "echipa": "CFR Cluj",
+   "valoare": 4,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "D. Matei",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 4,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "E. Radaslavescu",
+   "echipa": "FCV Farul Constanta",
+   "valoare": 4,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "I. Gheorghe",
+   "echipa": "FC Voluntari",
+   "valoare": 4,
+   "penaltiuri": 0
+  }
+ ],
+ "galbene_jucatori": [
+  {
+   "nume": "D. Nlundulu",
+   "echipa": "Petrolul Ploiesti",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "D. Oancea",
+   "echipa": "ACS Champions FC Arges",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "M. Țuțu",
+   "echipa": "Petrolul Ploiesti",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Martín Pascual",
+   "echipa": "Dinamo Bucuresti",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "P. Papp",
+   "echipa": "Petrolul Ploiesti",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "S. Vereș",
+   "echipa": "Miercurea Ciuc",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "V. Dican",
+   "echipa": "FCV Farul Constanta",
+   "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "A. Benga",
+   "echipa": "UTA Arad",
+   "valoare": 5,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "D. Codrea",
+   "echipa": "Universitatea Cluj",
+   "valoare": 5,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "D. Pospelov",
+   "echipa": "UTA Arad",
+   "valoare": 5,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "F. Borţa",
+   "echipa": "ACS Champions FC Arges",
+   "valoare": 5,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "L. Sadriu",
+   "echipa": "ACS Champions FC Arges",
+   "valoare": 5,
+   "penaltiuri": 0
+  }
+ ],
+ "rosii_jucatori": [
+  {
+   "nume": "N. Ilaș",
+   "echipa": "Botosani",
+   "valoare": 2
+  },
+  {
+   "nume": "A. Ciobanu",
+   "echipa": "Otelul Galati",
+   "valoare": 1
+  },
+  {
+   "nume": "A. Crețu",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 1
+  },
+  {
+   "nume": "A. Dobrosavlevici",
+   "echipa": "Sepsi OSK",
+   "valoare": 1
+  },
+  {
+   "nume": "A. Gheorghiță",
+   "echipa": "Universitatea Cluj",
+   "valoare": 1
+  },
+  {
+   "nume": "A. Manolache",
+   "echipa": "Corvinul Hunedoara",
+   "valoare": 1
+  },
+  {
+   "nume": "A. Musi",
+   "echipa": "Dinamo Bucuresti",
+   "valoare": 1
+  },
+  {
+   "nume": "A. Pașcanu",
+   "echipa": "FC Rapid 1923",
+   "valoare": 1
+  },
+  {
+   "nume": "A. Rus",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 1
+  },
+  {
+   "nume": "André Duarte",
+   "echipa": "FCSB",
+   "valoare": 1
+  },
+  {
+   "nume": "C. Cîrjan",
+   "echipa": "Dinamo Bucuresti",
+   "valoare": 1
+  },
+  {
+   "nume": "D. Alibec",
+   "echipa": "FCV Farul Constanta",
+   "valoare": 1
+  }
+ ],
+ "echipe": {
+  "FC Voluntari": {
+   "meciuri": 19,
+   "goluri_date": 18,
+   "goluri_primite": 39,
+   "fara_gol_primit": 3,
+   "fara_gol_marcat": 6,
+   "acasa_puncte": 9,
+   "acasa_meciuri": 10,
+   "deplasare_puncte": 1,
+   "deplasare_meciuri": 9,
+   "rosii_directe": 1,
+   "galbene": 39,
+   "penaltiuri_marcate": 2,
+   "rosii_2galbene": 2
+  },
+  "Botosani": {
+   "meciuri": 19,
+   "goluri_date": 24,
+   "goluri_primite": 34,
+   "fara_gol_primit": 5,
+   "fara_gol_marcat": 4,
+   "deplasare_puncte": 3,
+   "deplasare_meciuri": 10,
+   "acasa_puncte": 13,
+   "acasa_meciuri": 9,
+   "galbene": 46,
+   "rosii_directe": 3,
+   "penaltiuri_marcate": 4,
+   "penaltiuri_ratate": 1,
+   "rosii_2galbene": 2
+  },
+  "FCSB": {
+   "meciuri": 19,
+   "goluri_date": 27,
+   "goluri_primite": 21,
+   "fara_gol_primit": 8,
+   "fara_gol_marcat": 6,
+   "acasa_puncte": 20,
+   "acasa_meciuri": 10,
+   "galbene": 41,
+   "penaltiuri_marcate": 3,
+   "deplasare_puncte": 11,
+   "deplasare_meciuri": 9,
+   "penaltiuri_ratate": 2,
+   "rosii_directe": 1
+  },
+  "ACS Champions FC Arges": {
+   "meciuri": 18,
+   "goluri_date": 11,
+   "goluri_primite": 17,
+   "fara_gol_primit": 6,
+   "fara_gol_marcat": 9,
+   "deplasare_puncte": 8,
+   "deplasare_meciuri": 9,
+   "galbene": 49,
+   "acasa_puncte": 12,
+   "acasa_meciuri": 9,
+   "rosii_directe": 1,
+   "penaltiuri_marcate": 2,
+   "rosii_2galbene": 1
+  },
+  "Otelul Galati": {
+   "meciuri": 19,
+   "goluri_date": 21,
+   "goluri_primite": 29,
+   "fara_gol_primit": 3,
+   "fara_gol_marcat": 5,
+   "acasa_puncte": 16,
+   "acasa_meciuri": 10,
+   "deplasare_puncte": 3,
+   "deplasare_meciuri": 9,
+   "galbene": 42,
+   "penaltiuri_ratate": 1,
+   "rosii_directe": 2,
+   "penaltiuri_marcate": 3,
+   "rosii_2galbene": 4
+  },
+  "CFR Cluj": {
+   "meciuri": 19,
+   "goluri_date": 23,
+   "goluri_primite": 26,
+   "fara_gol_primit": 6,
+   "fara_gol_marcat": 7,
+   "deplasare_puncte": 8,
+   "deplasare_meciuri": 10,
+   "galbene": 37,
+   "acasa_puncte": 15,
+   "acasa_meciuri": 9,
+   "penaltiuri_marcate": 2,
+   "rosii_2galbene": 1,
+   "penaltiuri_ratate": 1
+  },
+  "CS Universitatea Craiova": {
+   "meciuri": 18,
+   "goluri_date": 44,
+   "goluri_primite": 13,
+   "fara_gol_primit": 10,
+   "fara_gol_marcat": 2,
+   "acasa_puncte": 24,
+   "acasa_meciuri": 9,
+   "galbene": 36,
+   "deplasare_puncte": 18,
+   "deplasare_meciuri": 9,
+   "rosii_directe": 2,
+   "rosii_2galbene": 2,
+   "penaltiuri_marcate": 2,
+   "penaltiuri_ratate": 1
+  },
+  "UTA Arad": {
+   "meciuri": 19,
+   "goluri_date": 21,
+   "goluri_primite": 29,
+   "fara_gol_primit": 6,
+   "fara_gol_marcat": 8,
+   "deplasare_puncte": 7,
+   "deplasare_meciuri": 10,
+   "galbene": 44,
+   "acasa_puncte": 15,
+   "acasa_meciuri": 9,
+   "rosii_directe": 1,
+   "rosii_2galbene": 1,
+   "penaltiuri_marcate": 1
+  },
+  "Universitatea Cluj": {
+   "meciuri": 19,
+   "goluri_date": 35,
+   "goluri_primite": 24,
+   "fara_gol_primit": 6,
+   "fara_gol_marcat": 4,
+   "acasa_puncte": 19,
+   "acasa_meciuri": 10,
+   "galbene": 48,
+   "deplasare_puncte": 16,
+   "deplasare_meciuri": 9,
+   "penaltiuri_marcate": 5,
+   "rosii_directe": 3
+  },
+  "FCV Farul Constanta": {
+   "meciuri": 19,
+   "goluri_date": 28,
+   "goluri_primite": 31,
+   "fara_gol_primit": 3,
+   "fara_gol_marcat": 5,
+   "deplasare_puncte": 7,
+   "deplasare_meciuri": 10,
+   "galbene": 29,
+   "acasa_puncte": 17,
+   "acasa_meciuri": 9,
+   "penaltiuri_ratate": 2,
+   "rosii_directe": 1
+  },
+  "Petrolul Ploiesti": {
+   "meciuri": 19,
+   "goluri_date": 21,
+   "goluri_primite": 21,
+   "fara_gol_primit": 6,
+   "fara_gol_marcat": 6,
+   "acasa_puncte": 14,
+   "acasa_meciuri": 9,
+   "penaltiuri_marcate": 4,
+   "galbene": 62,
+   "deplasare_puncte": 16,
+   "deplasare_meciuri": 10,
+   "rosii_2galbene": 3
+  },
+  "Dinamo Bucuresti": {
+   "meciuri": 19,
+   "goluri_date": 38,
+   "goluri_primite": 15,
+   "fara_gol_primit": 8,
+   "fara_gol_marcat": 2,
+   "deplasare_puncte": 15,
+   "deplasare_meciuri": 10,
+   "galbene": 47,
+   "acasa_puncte": 24,
+   "acasa_meciuri": 9,
+   "penaltiuri_marcate": 4,
+   "rosii_2galbene": 2,
+   "penaltiuri_ratate": 1
+  },
+  "Corvinul Hunedoara": {
+   "meciuri": 19,
+   "goluri_date": 27,
+   "goluri_primite": 18,
+   "fara_gol_primit": 8,
+   "fara_gol_marcat": 7,
+   "acasa_puncte": 20,
+   "acasa_meciuri": 10,
+   "penaltiuri_marcate": 2,
+   "deplasare_puncte": 14,
+   "deplasare_meciuri": 9,
+   "galbene": 34,
+   "rosii_directe": 2,
+   "rosii_2galbene": 1
+  },
+  "Miercurea Ciuc": {
+   "meciuri": 19,
+   "goluri_date": 11,
+   "goluri_primite": 35,
+   "fara_gol_primit": 3,
+   "fara_gol_marcat": 12,
+   "deplasare_puncte": 1,
+   "deplasare_meciuri": 9,
+   "acasa_puncte": 9,
+   "acasa_meciuri": 10,
+   "galbene": 41,
+   "rosii_directe": 1,
+   "rosii_2galbene": 2
+  },
+  "FC Rapid 1923": {
+   "meciuri": 19,
+   "goluri_date": 35,
+   "goluri_primite": 17,
+   "fara_gol_primit": 8,
+   "fara_gol_marcat": 2,
+   "acasa_puncte": 23,
+   "acasa_meciuri": 10,
+   "galbene": 45,
+   "deplasare_puncte": 18,
+   "deplasare_meciuri": 9,
+   "rosii_directe": 2,
+   "penaltiuri_marcate": 2
+  },
+  "Sepsi OSK": {
+   "meciuri": 19,
+   "goluri_date": 13,
+   "goluri_primite": 28,
+   "fara_gol_primit": 5,
+   "fara_gol_marcat": 9,
+   "deplasare_puncte": 10,
+   "deplasare_meciuri": 10,
+   "galbene": 34,
+   "rosii_directe": 2,
+   "acasa_puncte": 11,
+   "acasa_meciuri": 9
+  }
+ },
+ "arbitri": [
+  {
+   "nume": "George Roman",
+   "meciuri": 14,
+   "galbene": 61,
+   "rosii": 3,
+   "penaltiuri": 3
+  },
+  {
+   "nume": "H. Fesnic",
+   "meciuri": 13,
+   "galbene": 54,
+   "rosii": 5,
+   "penaltiuri": 3
+  },
+  {
+   "nume": "Marian Barbu",
+   "meciuri": 10,
+   "galbene": 33,
+   "rosii": 5,
+   "penaltiuri": 4
+  },
+  {
+   "nume": "F. Andrei",
+   "meciuri": 9,
+   "galbene": 55,
+   "rosii": 3,
+   "penaltiuri": 1
+  },
+  {
+   "nume": "Gabriel Mihuleac",
+   "meciuri": 9,
+   "galbene": 42,
+   "rosii": 1,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "Andrei Moroita",
+   "meciuri": 8,
+   "galbene": 36,
+   "rosii": 1,
+   "penaltiuri": 5
+  },
+  {
+   "nume": "George Gaman",
+   "meciuri": 8,
+   "galbene": 25,
+   "rosii": 1,
+   "penaltiuri": 1
+  },
+  {
+   "nume": "Iulian Calin",
+   "meciuri": 8,
+   "galbene": 31,
+   "rosii": 1,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "R.G. Vidican",
+   "meciuri": 8,
+   "galbene": 53,
+   "rosii": 4,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "S. Kovacs",
+   "meciuri": 8,
+   "galbene": 36,
+   "rosii": 2,
+   "penaltiuri": 3
+  },
+  {
+   "nume": "Andrei Chivulete",
+   "meciuri": 7,
+   "galbene": 34,
+   "rosii": 1,
+   "penaltiuri": 3
+  },
+  {
+   "nume": "Adrian Cojocaru",
+   "meciuri": 6,
+   "galbene": 32,
+   "rosii": 1,
+   "penaltiuri": 5
+  },
+  {
+   "nume": "M. Birsan",
+   "meciuri": 6,
+   "galbene": 30,
+   "rosii": 2,
+   "penaltiuri": 1
+  },
+  {
+   "nume": "Viorel Flueran",
+   "meciuri": 6,
+   "galbene": 17,
+   "rosii": 0,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "I. Kovács",
+   "meciuri": 5,
+   "galbene": 29,
+   "rosii": 7,
+   "penaltiuri": 3
+  },
+  {
+   "nume": "Horia Gabriel Mladinovici",
+   "meciuri": 4,
+   "galbene": 12,
+   "rosii": 1,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "Petrescu",
+   "meciuri": 4,
+   "galbene": 15,
+   "rosii": 1,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Marcel Birsan",
+   "meciuri": 3,
+   "galbene": 12,
+   "rosii": 1,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "Florin Andrei",
+   "meciuri": 2,
+   "galbene": 5,
+   "rosii": 0,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "István Kovács",
+   "meciuri": 2,
+   "galbene": 15,
+   "rosii": 0,
+   "penaltiuri": 1
+  },
+  {
+   "nume": "Rares George Vidican",
+   "meciuri": 2,
+   "galbene": 7,
+   "rosii": 0,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Sorin Vadana",
+   "meciuri": 2,
+   "galbene": 5,
+   "rosii": 1,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Szabolcs Kovacs",
+   "meciuri": 2,
+   "galbene": 9,
+   "rosii": 0,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Vlad Baban",
+   "meciuri": 2,
+   "galbene": 9,
+   "rosii": 1,
+   "penaltiuri": 2
+  },
+  {
+   "nume": "A. Chivulete",
+   "meciuri": 1,
+   "galbene": 3,
+   "rosii": 0,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Horatiu Fesnic",
+   "meciuri": 1,
+   "galbene": 12,
+   "rosii": 1,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "Mihai Laurentiu Ene",
+   "meciuri": 1,
+   "galbene": 2,
+   "rosii": 0,
+   "penaltiuri": 0
+  }
+ ],
+ "stadioane": {
+  "FC Voluntari": {
+   "nume": "Stadionul Anghel Iordanescu",
+   "oras": "Voluntari",
+   "meciuri": 10,
+   "total": 10459,
+   "cu_date": 10,
+   "max": 3540,
+   "max_meci": "FC Voluntari - Dinamo Bucuresti"
+  },
+  "FCSB": {
+   "nume": "Arena Nationala",
+   "oras": "Bucureşti",
+   "meciuri": 10,
+   "total": 93803,
+   "cu_date": 10,
+   "max": 38353,
+   "max_meci": "FCSB - FC Rapid 1923"
+  },
+  "Otelul Galati": {
+   "nume": "Stadionul Otelul",
+   "oras": "Galaţi",
+   "meciuri": 10,
+   "total": 42057,
+   "cu_date": 9,
+   "max": 9595,
+   "max_meci": "Otelul Galati - Dinamo Bucuresti"
+  },
+  "CS Universitatea Craiova": {
+   "nume": "Stadionul Ion Oblemenco",
+   "oras": "Craiova",
+   "meciuri": 9,
+   "total": 123667,
+   "cu_date": 9,
+   "max": 27696,
+   "max_meci": "CS Universitatea Craiova - FCSB"
+  },
+  "Universitatea Cluj": {
+   "nume": "Cluj Arena",
+   "oras": "Cluj-Napoca",
+   "meciuri": 10,
+   "total": 61450,
+   "cu_date": 10,
+   "max": 16104,
+   "max_meci": "Universitatea Cluj - FCSB"
+  },
+  "Petrolul Ploiesti": {
+   "nume": "Stadionul Ilie Oana",
+   "oras": "Ploieşti",
+   "meciuri": 9,
+   "total": 42978,
+   "cu_date": 9,
+   "max": 8340,
+   "max_meci": "Petrolul Ploiesti - FC Rapid 1923"
+  },
+  "Corvinul Hunedoara": {
+   "nume": "Stadionul Michael Klein",
+   "oras": "Petroșani",
+   "meciuri": 10,
+   "total": 33699,
+   "cu_date": 10,
+   "max": 6521,
+   "max_meci": "Corvinul Hunedoara - Dinamo Bucuresti"
+  },
+  "FC Rapid 1923": {
+   "nume": "Stadionul Rapid-Giulesti",
+   "oras": "Bucharest",
+   "meciuri": 10,
+   "total": 86975,
+   "cu_date": 10,
+   "max": 13154,
+   "max_meci": "FC Rapid 1923 - Dinamo Bucuresti"
+  },
+  "UTA Arad": {
+   "nume": "Arena Francisc Neuman",
+   "oras": "Arad",
+   "meciuri": 9,
+   "total": 50410,
+   "cu_date": 9,
+   "max": 10342,
+   "max_meci": "UTA Arad - FC Rapid 1923"
+  },
+  "ACS Champions FC Arges": {
+   "nume": "Stadionul Orasenesc",
+   "oras": "Mioveni",
+   "meciuri": 9,
+   "total": 26818,
+   "cu_date": 9,
+   "max": 4467,
+   "max_meci": "ACS Champions FC Arges - FCSB"
+  },
+  "FCV Farul Constanta": {
+   "nume": "Stadionul Viitorul",
+   "oras": "Ovidiu",
+   "meciuri": 9,
+   "total": 25836,
+   "cu_date": 9,
+   "max": 4186,
+   "max_meci": "FCV Farul Constanta - FC Rapid 1923"
+  },
+  "Dinamo Bucuresti": {
+   "nume": "Arena Nationala",
+   "oras": "Bucureşti",
+   "meciuri": 9,
+   "total": 68883,
+   "cu_date": 9,
+   "max": 14779,
+   "max_meci": "Dinamo Bucuresti - FCV Farul Constanta"
+  },
+  "Sepsi OSK": {
+   "nume": "Stadionul Sepsi",
+   "oras": "Sfântu Gheorghe",
+   "meciuri": 9,
+   "total": 37043,
+   "cu_date": 9,
+   "max": 7900,
+   "max_meci": "Sepsi OSK - FCSB"
+  },
+  "Miercurea Ciuc": {
+   "nume": "Stadionul Municipal, Miercurea Ciuc",
+   "oras": "Miercurea Ciuc",
+   "meciuri": 10,
+   "total": 11317,
+   "cu_date": 10,
+   "max": 2250,
+   "max_meci": "Miercurea Ciuc - Sepsi OSK"
+  },
+  "CFR Cluj": {
+   "nume": "Stadionul Dr. Constantin Radulescu",
+   "oras": "Cluj-Napoca",
+   "meciuri": 9,
+   "total": 46530,
+   "cu_date": 9,
+   "max": 10543,
+   "max_meci": "CFR Cluj - FCSB"
+  },
+  "Botosani": {
+   "nume": "Stadionul Municipal, Botosani",
+   "oras": "Botoşani",
+   "meciuri": 9,
+   "total": 27785,
+   "cu_date": 9,
+   "max": 6113,
+   "max_meci": "Botosani - FC Rapid 1923"
+  }
+ },
+ "spectatori_top": [
+  {
+   "spectatori": 38353,
+   "meci": "FCSB - FC Rapid 1923",
+   "stadion": "Arena Nationala",
+   "data": "2026-10-24",
+   "scor": "4-1"
+  },
+  {
+   "spectatori": 27696,
+   "meci": "CS Universitatea Craiova - FCSB",
+   "stadion": "Stadionul Ion Oblemenco",
+   "data": "2026-09-19",
+   "scor": "5-0"
+  },
+  {
+   "spectatori": 19876,
+   "meci": "CS Universitatea Craiova - Dinamo Bucuresti",
+   "stadion": "Stadionul Ion Oblemenco",
+   "data": "2026-11-30",
+   "scor": "3-1"
+  },
+  {
+   "spectatori": 16104,
+   "meci": "Universitatea Cluj - FCSB",
+   "stadion": "Cluj Arena",
+   "data": "2026-11-02",
+   "scor": "1-0"
+  },
+  {
+   "spectatori": 14779,
+   "meci": "Dinamo Bucuresti - FCV Farul Constanta",
+   "stadion": "Arena Nationala",
+   "data": "2026-09-20",
+   "scor": "4-0"
+  },
+  {
+   "spectatori": 14106,
+   "meci": "CS Universitatea Craiova - Universitatea Cluj",
+   "stadion": "Stadionul Ion Oblemenco",
+   "data": "2026-09-07",
+   "scor": "4-0"
+  },
+  {
+   "spectatori": 13154,
+   "meci": "FC Rapid 1923 - Dinamo Bucuresti",
+   "stadion": "Stadionul Rapid-Giulesti",
+   "data": "2026-08-15",
+   "scor": "0-1"
+  },
+  {
+   "spectatori": 12347,
+   "meci": "FC Rapid 1923 - CS Universitatea Craiova",
+   "stadion": "Stadionul Rapid-Giulesti",
+   "data": "2026-08-31",
+   "scor": "1-1"
+  },
+  {
+   "spectatori": 12000,
+   "meci": "CS Universitatea Craiova - ACS Champions FC Arges",
+   "stadion": "Stadionul Ion Oblemenco",
+   "data": "2026-08-09",
+   "scor": "0-1"
+  },
+  {
+   "spectatori": 11088,
+   "meci": "CS Universitatea Craiova - FCV Farul Constanta",
+   "stadion": "Stadionul Ion Oblemenco",
+   "data": "2026-10-18",
+   "scor": "2-0"
+  }
+ ],
+ "tipuri_necunoscute": {}
+}

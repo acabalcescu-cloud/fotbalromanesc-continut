@@ -16,9 +16,10 @@ if ( $fr_date && $fr_date['meciuri'] ) {
 	$fr_file['meciuri'] = 'Meciuri';
 }
 if ( $fr_date && $fr_date['clasament'] ) {
-	$fr_file['clasament'] = 'Clasament';
+	$fr_file['clasament'] = 'superliga' === $fr_t->slug ? 'Clasament și statistici' : 'Clasament';
 }
 $fr_fila  = fr_fila_curenta( array_keys( $fr_file ), 'stiri' );
+$fr_snapshot = 'superliga' === $fr_t->slug && 'clasament' === $fr_fila;
 $fr_copii = get_terms( array( 'taxonomy' => 'competitie', 'parent' => $fr_t->parent ?: $fr_t->term_id, 'hide_empty' => false, 'meta_key' => 'fr_ordine', 'orderby' => 'meta_value_num' ) );
 $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 ?>
@@ -54,7 +55,7 @@ $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 	</div>
 </section>
 
-<main id="continut" class="fr-container fr-layout">
+<main id="continut" class="fr-container fr-layout<?php echo $fr_snapshot ? ' fr-layout--lat' : ''; ?>">
 	<div class="fr-layout__principal">
 	<?php if ( 'meciuri' === $fr_fila && get_term_meta( $fr_t->term_id, 'fr_echipa_livescore', true ) ) : ?>
 		<?php
@@ -109,6 +110,9 @@ $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 			<?php echo fr_lista_meciuri( $fr_runde[ $fr_runda ] ?? array() ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		</div>
 
+	<?php elseif ( 'clasament' === $fr_fila && $fr_snapshot ) : ?>
+		<?php fr_superliga_la_zi( $fr_t, $fr_date ); ?>
+
 	<?php elseif ( 'clasament' === $fr_fila ) : ?>
 		<div class="fr-card">
 			<?php echo fr_titlu_sectiune( 'Clasament' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
@@ -132,6 +136,7 @@ $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 	<?php endif; ?>
 	</div>
 
+	<?php if ( ! $fr_snapshot ) : ?>
 	<aside class="fr-layout__lateral">
 		<?php if ( 'clasament' !== $fr_fila && $fr_date && $fr_date['clasament'] ) : ?>
 			<section class="fr-card">
@@ -144,6 +149,7 @@ $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 			<?php dynamic_sidebar( 'bara-laterala' ); ?>
 		<?php endif; ?>
 	</aside>
+	<?php endif; ?>
 </main>
 
 <?php

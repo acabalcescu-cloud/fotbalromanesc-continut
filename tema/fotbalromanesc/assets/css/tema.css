@@ -542,12 +542,12 @@ h1, h2, h3 { line-height: 1.15; }
 
 /* Banda cu siglele cluburilor din SuperLiga */
 .fr-banda-cluburi { background: var(--fr-fundal); border-bottom: 1px solid var(--fr-linie); }
-.fr-banda-cluburi__rand { display: flex; align-items: center; gap: 8px 22px; padding-top: 10px; padding-bottom: 10px; overflow-x: auto; scrollbar-width: none; }
+.fr-banda-cluburi__rand { display: flex; align-items: center; gap: 8px var(--fr-banda-gol, 22px); padding-top: 10px; padding-bottom: 10px; overflow-x: auto; scrollbar-width: none; }
 .fr-banda-cluburi__rand::-webkit-scrollbar { display: none; }
 .fr-banda-cluburi a { flex: 0 0 auto; display: block; line-height: 0; padding: 2px; border-radius: 6px; transition: transform .15s; }
 .fr-banda-cluburi a:hover, .fr-banda-cluburi a:focus-visible { transform: scale(1.12); }
 .fr-banda-cluburi img { width: 40px; height: 40px; object-fit: contain; }
-@media (min-width: 900px) { .fr-banda-cluburi__rand { justify-content: space-between; } }
+@media (min-width: 900px) { .fr-banda-cluburi__rand:not([style*="--fr-banda-gol"]) { justify-content: space-between; } }
 @media print { .fr-banda-cluburi { display: none !important; } }
 
 /* Pagina clubului: articolele în centru, informațiile în sidebar */
@@ -589,3 +589,53 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-clasament-lateral .fr-clasament th, .fr-clasament-lateral .fr-clasament td { padding-left: 4px; padding-right: 4px; }
 .fr-clasament-lateral .fr-clasament .fr-echipa-col { max-width: 150px; }
 .fr-clasament-lateral .fr-clasament .fr-forma-col { display: none; }
+
+/* Mobil: pe prima pagină, ultimele știri înaintea clasamentului lung */
+@media (max-width: 899px) { .fr-deschidere__lateral .fr-ultimele { order: -1; } }
+
+/* SuperLiga la zi (mobil întâi) */
+.fr-layout--lat .fr-layout__principal { flex: 1 1 100%; }
+.fr-la-zi { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.fr-la-zi > section, .fr-la-zi__grila > section { min-width: 0; }
+.fr-la-zi__grila { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.fr-cifre-liga { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 6px 0 12px; }
+.fr-cifra-liga { background: var(--fr-alb); border: 1px solid var(--fr-linie); border-radius: var(--fr-raza); padding: 14px 10px; text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.fr-cifra-liga b { font: 700 30px/1 var(--fr-titlu); color: var(--fr-navy); white-space: nowrap; }
+.fr-cifra-liga span { font-size: 13px; font-weight: 600; color: var(--fr-text-2); }
+.fr-la-zi .fr-nota { margin: 10px 0 0; font-size: 12.5px; color: var(--fr-text-2); }
+.fr-sub { margin: 22px 0 8px; font: 700 18px var(--fr-titlu); text-transform: uppercase; letter-spacing: .4px; color: var(--fr-navy); }
+.fr-tabel-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -4px; padding: 0 4px; }
+.fr-tabel-stat { width: 100%; border-collapse: collapse; font-size: 14px; white-space: nowrap; }
+.fr-tabel-stat th, .fr-tabel-stat td { padding: 10px 8px; border-bottom: 1px solid var(--fr-linie-2); text-align: left; }
+.fr-tabel-stat thead th { font-size: 12px; font-weight: 700; color: var(--fr-text-2); text-transform: uppercase; letter-spacing: .3px; vertical-align: bottom; white-space: normal; line-height: 1.2; }
+.fr-tabel-stat .fr-nr { text-align: right; font-variant-numeric: tabular-nums; }
+.fr-tabel-stat tbody th { font-weight: 600; position: sticky; left: 0; background: var(--fr-alb); z-index: 1; box-shadow: 1px 0 0 var(--fr-linie-2); }
+.fr-tabel-stat tbody tr:nth-child(even) th, .fr-tabel-stat tbody tr:nth-child(even) td { background: #FAFBFC; }
+.fr-tabel-stat tbody tr:nth-child(even) th { background: #FAFBFC; }
+.fr-tabel-scroll--text .fr-tabel-stat td { white-space: nowrap; }
+.fr-ech-sigla { display: inline-flex; align-items: center; gap: 8px; }
+.fr-ech-sigla img { width: 20px; height: 20px; object-fit: contain; flex: 0 0 auto; }
+.fr-ech-sigla a { color: var(--fr-text); text-decoration: none; }
+.fr-bare--clasa { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.fr-bare--clasa li { display: grid; grid-template-columns: minmax(96px, 38%) minmax(0, 1fr) 30px; gap: 10px; align-items: center; }
+.fr-bare__nume { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+.fr-bare__nume b { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fr-bare__nume small { font-size: 12px; color: var(--fr-text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fr-bare--clasa .fr-bara { display: block; height: 10px; background: var(--fr-linie-2); border-radius: 5px; overflow: hidden; }
+.fr-bare--clasa .fr-bara span { display: block; height: 100%; background: var(--fr-galben); border-radius: 5px; }
+.fr-bare__val { text-align: right; font-variant-numeric: tabular-nums; }
+.fr-impartire { display: flex; gap: 2px; margin-top: 14px; border-radius: 8px; overflow: hidden; font: 700 14px var(--fr-titlu); color: var(--fr-alb); text-align: center; }
+.fr-impartire span { background: var(--fr-navy); padding: 8px 0; min-width: 28px; }
+.fr-impartire__e { background: #8A93A3 !important; }
+.fr-impartire__o { background: var(--fr-verde, #1B7F4B) !important; }
+.fr-recorduri { margin: 14px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.fr-top-prezenta { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.fr-top-prezenta li { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; padding: 10px 0; border-top: 1px solid var(--fr-linie-2); font-size: 14px; align-items: baseline; }
+.fr-top-prezenta li b { font: 700 20px var(--fr-titlu); color: var(--fr-navy); }
+.fr-top-prezenta small { display: block; color: var(--fr-text-2); }
+@media (min-width: 640px) { .fr-cifre-liga { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 900px) {
+	.fr-la-zi__grila { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.fr-cifre-liga { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+	.fr-tabel-stat { font-size: 15px; }
+}
