@@ -640,9 +640,9 @@ h1, h2, h3 { line-height: 1.15; }
 	.fr-tabel-stat { font-size: 15px; }
 }
 
-.fr-tabel-stat tbody th { max-width: 150px; }
+.fr-tabel-stat tbody th { max-width: 176px; }
 .fr-ech-sigla { max-width: 100%; }
-.fr-ech-sigla a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 112px; display: inline-block; vertical-align: bottom; }
+.fr-ech-sigla a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 128px; display: inline-block; vertical-align: bottom; }
 .fr-tabel-stat th, .fr-tabel-stat td { padding: 10px 6px; }
 .fr-tabel-stat td:not(.fr-nr), .fr-tabel-scroll--text td.fr-nr:nth-child(n+3) { text-align: left; }
 .fr-bare__nume, .fr-bare__nume b, .fr-bare__nume small { text-align: left; align-items: flex-start; }

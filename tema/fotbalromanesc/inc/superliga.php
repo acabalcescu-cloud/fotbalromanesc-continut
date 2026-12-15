@@ -32,7 +32,7 @@ function fr_statistici_superliga() {
  */
 function fr_echipa_sigla( $nume_date ) {
 	$club = fr_club_dupa_nume_date( $nume_date );
-	$nume = esc_html( fr_nume_echipa( $nume_date ) );
+	$nume = esc_html( preg_replace( '/^Universitatea /u', 'Univ. ', fr_nume_echipa( $nume_date ) ) );
 	$img  = '';
 	if ( $club ) {
 		$sigla = get_term_meta( $club->term_id, 'fr_sigla', true );
