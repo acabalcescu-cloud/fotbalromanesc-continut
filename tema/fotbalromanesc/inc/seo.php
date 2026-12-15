@@ -35,8 +35,9 @@ function fr_reguli_adrese() {
 	add_rewrite_rule( '^club/([^/]+)/(meciuri|stiri|opinii|lot|clasament)/?$', 'index.php?club=$matches[1]&fila=$matches[2]', 'top' );
 	add_rewrite_rule( '^club/([^/]+)/(opinii|stiri)/page/([0-9]+)/?$', 'index.php?club=$matches[1]&fila=$matches[2]&paged=$matches[3]', 'top' );
 	add_rewrite_rule( '^news-sitemap\.xml$', 'index.php?fr_news_sitemap=1', 'top' );
-	if ( get_option( 'fr_reguli_versiune' ) !== FR_VERSIUNE ) {
-		update_option( 'fr_reguli_versiune', FR_VERSIUNE, false );
+	$fr_cheie_reguli = FR_VERSIUNE . '-' . substr( md5( (string) file_get_contents( __FILE__ ) ), 0, 8 );
+	if ( get_option( 'fr_reguli_versiune' ) !== $fr_cheie_reguli ) {
+		update_option( 'fr_reguli_versiune', $fr_cheie_reguli, false );
 		flush_rewrite_rules( false );
 		// LiteSpeed Cache poate ține redirecționări vechi: golim paginile pe care le-am schimbat.
 		do_action( 'litespeed_purge_url', home_url( '/news-sitemap.xml' ) );
