@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FR_VERSIUNE', '1.6.31' );
+define( 'FR_VERSIUNE', '1.6.32' );
 define( 'FR_DIR', get_template_directory() );
 define( 'FR_URI', get_template_directory_uri() );
 
@@ -282,3 +282,48 @@ function fr_url_program() {
 	$id = fr_pagina_program();
 	return $id ? get_permalink( $id ) : home_url( '/#meciuri' );
 }
+
+
+/**
+ * Candidații pentru deschiderea primei pagini: cele mai noi 8 știri din ligile mari.
+ */
+function fr_deschideri_rotative() {
+	$ids = array();
+	foreach ( array( 'superliga', 'nationala', 'liga-2', 'cupa-romaniei', 'stranierii' ) as $s ) {
+		$t = get_term_by( 'slug', $s, 'competitie' );
+		if ( $t ) {
+			$ids[] = $t->term_id;
+		}
+	}
+	if ( ! $ids ) {
+		return array();
+	}
+	foreach ( array( '36 hours ago', '4 days ago' ) as $de_cand ) {
+		$p = get_posts( array(
+			'numberposts'         => 8,
+			'ignore_sticky_posts' => true,
+			'date_query'          => array( array( 'after' => $de_cand ) ),
+			'tax_query'           => array( array( 'taxonomy' => 'competitie', 'terms' => $ids, 'include_children' => true ) ),
+		) );
+		if ( count( $p ) >= 4 ) {
+			return $p;
+		}
+	}
+	return $p ?? array();
+}
+
+/* La fiecare 2 ore (la ore pare, ora României) golim cache-ul primei pagini, ca deschiderea să se schimbe. */
+add_filter( 'cron_schedules', function ( $s ) {
+	$s['fr_doua_ore'] = array( 'interval' => 2 * HOUR_IN_SECONDS, 'display' => 'La 2 ore' );
+	return $s;
+} );
+add_action( 'init', function () {
+	if ( ! wp_next_scheduled( 'fr_rotatie_prima' ) ) {
+		$ora = (int) ( floor( time() / ( 2 * HOUR_IN_SECONDS ) ) + 1 ) * 2 * HOUR_IN_SECONDS;
+		wp_schedule_event( $ora, 'fr_doua_ore', 'fr_rotatie_prima' );
+	}
+} );
+add_action( 'fr_rotatie_prima', function () {
+	do_action( 'litespeed_purge_url', home_url( '/' ) );
+	do_action( 'litespeed_purge_url', home_url( '/index.php' ) );
+} );

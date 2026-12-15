@@ -44,21 +44,13 @@ $fr_cel_mai_nou = function ( $sluguri, $exclus = array(), $extra = array() ) {
 	return $q ? $q[0] : null;
 };
 
-// Știrea zilei: articolul fixat; altfel cel mai important subiect din Naționale sau SuperLiga din ultimele
-// 36 de ore (câmpul „importanta” din articol, apoi cel mai nou); altfel cel mai nou din ele (7 zile); altfel cel mai nou.
-$fr_lipite = get_option( 'sticky_posts' );
+// Deschiderea se rotește la fiecare 2 ore între cele mai noi 8 știri din ligile mari (SuperLiga, Naționale, Liga 2,
+// Cupa, Străinii) din ultimele 36 de ore (dacă sunt prea puține: 4 zile). Articolul „fixat” nu mai ține locul ore în șir.
 $fr_lead   = null;
-if ( $fr_lipite ) {
-	$q       = get_posts( array( 'post__in' => $fr_lipite, 'numberposts' => 1, 'ignore_sticky_posts' => true ) );
-	$fr_lead = $q ? $q[0] : null;
-}
-$fr_mari = array( 'nationala', 'superliga' );
-if ( ! $fr_lead ) {
-	$fr_lead = $fr_cel_mai_nou( $fr_mari, array(), array(
-		'date_query' => array( array( 'after' => '36 hours ago' ) ),
-		'meta_query' => array( 'relation' => 'OR', 'imp' => array( 'key' => '_fr_importanta', 'type' => 'NUMERIC' ), array( 'key' => '_fr_importanta', 'compare' => 'NOT EXISTS' ) ),
-		'orderby'    => array( 'imp' => 'DESC', 'date' => 'DESC' ),
-	) ) ?: $fr_cel_mai_nou( $fr_mari, array(), array( 'date_query' => array( array( 'after' => '7 days ago' ) ) ) );
+$fr_mari   = array( 'nationala', 'superliga' );
+$fr_pool   = fr_deschideri_rotative();
+if ( $fr_pool ) {
+	$fr_lead = $fr_pool[ (int) floor( time() / ( 2 * HOUR_IN_SECONDS ) ) % count( $fr_pool ) ];
 }
 if ( ! $fr_lead ) {
 	$q       = get_posts( array( 'numberposts' => 1, 'ignore_sticky_posts' => true ) );
