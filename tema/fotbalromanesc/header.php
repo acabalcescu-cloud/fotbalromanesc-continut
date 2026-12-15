@@ -49,4 +49,5 @@ defined( 'ABSPATH' ) || exit;
 			<?php get_search_form(); ?>
 		</div>
 	</div>
+<?php echo fr_banda_cluburi(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </header>

@@ -539,3 +539,13 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-autor-club img { width: 20px; height: 20px; object-fit: contain; }
 .fr-autor .fr-redactor__initiale { width: 56px; height: 56px; }
 .fr-autor__nume a { color: inherit; }
+
+/* Banda cu siglele cluburilor din SuperLiga */
+.fr-banda-cluburi { background: var(--fr-fundal); border-bottom: 1px solid var(--fr-linie); }
+.fr-banda-cluburi__rand { display: flex; align-items: center; gap: 8px 22px; padding-top: 10px; padding-bottom: 10px; overflow-x: auto; scrollbar-width: none; }
+.fr-banda-cluburi__rand::-webkit-scrollbar { display: none; }
+.fr-banda-cluburi a { flex: 0 0 auto; display: block; line-height: 0; padding: 2px; border-radius: 6px; transition: transform .15s; }
+.fr-banda-cluburi a:hover, .fr-banda-cluburi a:focus-visible { transform: scale(1.12); }
+.fr-banda-cluburi img { width: 40px; height: 40px; object-fit: contain; }
+@media (min-width: 900px) { .fr-banda-cluburi__rand { justify-content: space-between; } }
+@media print { .fr-banda-cluburi { display: none !important; } }

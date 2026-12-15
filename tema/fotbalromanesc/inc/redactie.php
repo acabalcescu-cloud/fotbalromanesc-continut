@@ -286,3 +286,46 @@ function fr_club_redactia( $club, $redactori ) {
 	</section>
 	<?php
 }
+
+
+/**
+ * Banda cu siglele cluburilor din SuperLiga (sub meniu), în ordinea clasamentului. Cache 1 oră.
+ */
+function fr_banda_cluburi() {
+	$html = get_transient( 'fr_banda_cluburi' );
+	if ( false !== $html ) {
+		return $html;
+	}
+	$html = '';
+	$t    = get_term_by( 'slug', 'superliga', 'competitie' );
+	$d    = $t ? get_option( 'fr_date_' . $t->term_id ) : array();
+	if ( $t && ! empty( $d['clasament'] ) ) {
+		$cluburi = get_terms( array(
+			'taxonomy'   => 'club',
+			'hide_empty' => false,
+			'meta_key'   => 'fr_competitie',
+			'meta_value' => $t->term_id,
+		) );
+		$cluburi = is_wp_error( $cluburi ) ? array() : $cluburi;
+		$vazute  = array();
+		foreach ( $d['clasament'] as $r ) {
+			$c = $cluburi ? fr_gaseste_club( $r['echipa'], $cluburi ) : null;
+			$c = is_object( $c ) ? $c : null;
+			if ( ! $c || isset( $vazute[ $c->term_id ] ) ) {
+				continue;
+			}
+			$vazute[ $c->term_id ] = true;
+			$sigla = get_term_meta( $c->term_id, 'fr_sigla', true );
+			$link  = get_term_link( $c );
+			if ( ! $sigla || is_wp_error( $link ) ) {
+				continue;
+			}
+			$html .= '<a href="' . esc_url( $link ) . '" title="' . esc_attr( $c->name ) . '"><img src="' . esc_url( $sigla ) . '" alt="' . esc_attr( $c->name ) . '" width="40" height="40" loading="lazy" decoding="async"></a>';
+		}
+	}
+	if ( $html ) {
+		$html = '<nav class="fr-banda-cluburi" aria-label="Cluburile din SuperLiga"><div class="fr-container fr-banda-cluburi__rand">' . $html . '</div></nav>';
+	}
+	set_transient( 'fr_banda_cluburi', $html, $html ? HOUR_IN_SECONDS : 5 * MINUTE_IN_SECONDS );
+	return $html;
+}
