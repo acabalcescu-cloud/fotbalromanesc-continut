@@ -27,13 +27,14 @@ add_filter( 'redirect_canonical', function ( $redirect ) {
 
 /* ---------- Adrese curate: /competitie/liga-2/clasament/, /club/x/meciuri/ ---------- */
 
-add_filter( 'query_vars', fn( $v ) => array_merge( $v, array( 'fila', 'fr_news_sitemap' ) ) );
+add_filter( 'query_vars', fn( $v ) => array_merge( $v, array( 'fila', 'fr_news_sitemap', 'fr_suporteri' ) ) );
 
 add_action( 'init', 'fr_reguli_adrese', 20 );
 function fr_reguli_adrese() {
 	add_rewrite_rule( '^competitie/([^/]+)/(clasament|meciuri)/?$', 'index.php?competitie=$matches[1]&fila=$matches[2]', 'top' );
 	add_rewrite_rule( '^club/([^/]+)/(meciuri|stiri|opinii|lot|clasament)/?$', 'index.php?club=$matches[1]&fila=$matches[2]', 'top' );
 	add_rewrite_rule( '^club/([^/]+)/(opinii|stiri)/page/([0-9]+)/?$', 'index.php?club=$matches[1]&fila=$matches[2]&paged=$matches[3]', 'top' );
+	add_rewrite_rule( '^scrie-pentru-noi/?$', 'index.php?fr_suporteri=1', 'top' );
 	add_rewrite_rule( '^news-sitemap\.xml$', 'index.php?fr_news_sitemap=1', 'top' );
 	$fr_cheie_reguli = FR_VERSIUNE . '-' . substr( md5( (string) file_get_contents( __FILE__ ) ), 0, 8 );
 	if ( get_option( 'fr_reguli_versiune' ) !== $fr_cheie_reguli ) {

@@ -28,6 +28,7 @@ $fr_program = fr_url_program();
 		) );
 		?>
 		<ul class="fr-sociale">
+			<li><a href="<?php echo esc_url( fr_url_suporteri() ); ?>">Scrie pentru noi</a></li>
 			<li><a href="<?php echo esc_url( get_feed_link() ); ?>">RSS</a></li>
 			<?php if ( is_email( fr_setare( 'email' ) ) ) : ?>
 				<li><a href="mailto:<?php echo esc_attr( antispambot( fr_setare( 'email' ) ) ); ?>"><?php echo esc_html( antispambot( fr_setare( 'email' ) ) ); ?></a></li>

@@ -648,3 +648,35 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-bare__nume, .fr-bare__nume b, .fr-bare__nume small { text-align: left; align-items: flex-start; }
 .fr-bare--clasa li { grid-template-columns: minmax(110px, 42%) minmax(0, 1fr) 28px; }
 @media (min-width: 640px) { .fr-ech-sigla a { max-width: none; } .fr-tabel-stat tbody th { max-width: none; } }
+
+/* Invitația către suporteri și formularul „Scrie pentru noi” */
+.fr-banner-suporteri { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px; padding: 22px 20px; border-radius: var(--fr-raza); background: linear-gradient(120deg, var(--fr-navy) 55%, #12408F); color: var(--fr-alb); }
+.fr-banner-suporteri__text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.fr-banner-suporteri__eticheta { margin: 0; font: 700 13px var(--fr-titlu); letter-spacing: .8px; text-transform: uppercase; color: var(--fr-galben); }
+.fr-banner-suporteri__titlu { margin: 0; font: 700 28px/1.1 var(--fr-titlu); text-transform: uppercase; }
+.fr-banner-suporteri p { margin: 0; font-size: 15px; line-height: 1.5; }
+.fr-banner-suporteri .fr-banner-suporteri__mic { font-size: 13px; opacity: .85; }
+.fr-banner-suporteri__buton { flex: 0 0 auto; }
+@media (max-width: 639px) { .fr-banner-suporteri__titlu { font-size: 24px; } .fr-banner-suporteri__buton { width: 100%; text-align: center; justify-content: center; } }
+.fr-suporteri { display: flex; flex-direction: column; gap: 22px; padding-top: 24px; padding-bottom: 40px; }
+.fr-suporteri__cap { display: flex; flex-direction: column; gap: 10px; }
+.fr-suporteri__cap .fr-banner-suporteri__eticheta { color: var(--fr-verde, #1B7F4B); }
+.fr-suporteri__intro { margin: 0; max-width: 70ch; font-size: 17px; line-height: 1.55; }
+.fr-suporteri__rand { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (min-width: 900px) { .fr-suporteri__rand { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.fr-suporteri__reguli ul { margin: 12px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5; }
+.fr-suporteri__formular form p { margin: 0 0 14px; }
+.fr-suporteri__formular label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 6px; }
+.fr-suporteri__formular label small { font-weight: 400; color: var(--fr-text-2); }
+.fr-suporteri__formular input[type="text"], .fr-suporteri__formular input[type="email"], .fr-suporteri__formular select, .fr-suporteri__formular textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 12px 12px; border: 1px solid #C9CED6; border-radius: 8px; background: var(--fr-alb); color: var(--fr-text); }
+.fr-suporteri__formular input[type="file"] { width: 100%; font-size: 15px; padding: 10px 0; }
+.fr-suporteri__formular textarea { min-height: 180px; resize: vertical; }
+.fr-suporteri__formular input:focus, .fr-suporteri__formular select:focus, .fr-suporteri__formular textarea:focus { outline: 3px solid var(--fr-galben); outline-offset: 1px; }
+.fr-camp-2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 14px; }
+@media (min-width: 560px) { .fr-camp-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fr-acord label { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; line-height: 1.45; }
+.fr-acord input { width: 22px; height: 22px; flex: 0 0 auto; margin-top: 2px; }
+.fr-suporteri__capcana { position: absolute !important; left: -9999px; height: 0; overflow: hidden; }
+.fr-suporteri__mesaj--eroare { padding: 12px 14px; border-radius: 8px; background: #FDECEC; color: #8A1C1C; font-size: 15px; }
+.fr-suporteri__mesaj--ok { max-width: 70ch; }
+.fr-suporteri__formular .fr-buton { min-height: 48px; font-size: 17px; }

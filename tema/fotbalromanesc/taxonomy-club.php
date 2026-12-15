@@ -302,6 +302,8 @@ $fr_trei    = array(
 	</aside>
 </div>
 <?php endif; ?>
+
+<?php echo fr_banner_suporteri( $fr_club ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </main>
 
 <?php

@@ -183,6 +183,8 @@ $fr_rezultate = function ( $t, $n = 12 ) {
 	</section>
 	<?php endif; ?>
 
+	<?php echo fr_banner_suporteri(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+
 	<!-- Rezultatele etapei -->
 	<?php
 	$fr_blocuri = array();
