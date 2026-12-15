@@ -27,7 +27,26 @@ if ( $fr_meciuri ) {
 	$fr_file['meciuri'] = 'Meciuri';
 }
 $fr_file['stiri'] = 'Știri';
+$fr_redactori = function_exists( 'fr_redactorii_clubului' ) ? fr_redactorii_clubului( $fr_club ) : array();
+$fr_opinie    = get_term_by( 'slug', 'opinie', 'competitie' );
+$fr_q_opinii  = array(
+	'post_type'      => 'post',
+	'posts_per_page' => 12,
+	'paged'          => max( 1, (int) get_query_var( 'paged' ) ),
+	'tax_query'      => array(
+		'relation' => 'AND',
+		array( 'taxonomy' => 'club', 'terms' => $fr_club->term_id ),
+		array( 'taxonomy' => 'competitie', 'terms' => $fr_opinie ? array( $fr_opinie->term_id ) : array( 0 ), 'include_children' => true ),
+	),
+);
+if ( $fr_redactori || ( $fr_opinie && get_posts( array_merge( $fr_q_opinii, array( 'posts_per_page' => 1, 'fields' => 'ids' ) ) ) ) ) {
+	$fr_file['opinii'] = 'Opinii';
+}
+if ( ! empty( $fr_profil['lot'] ) && is_array( $fr_profil['lot'] ) ) {
+	$fr_file['lot'] = 'Lot';
+}
 $fr_fila  = fr_fila_curenta( array_keys( $fr_file ), 'prezentare' );
+$fr_culoare = function_exists( 'fr_culoare_club' ) ? fr_culoare_club( $fr_club ) : '';
 $fr_sigla = get_term_meta( $fr_club->term_id, 'fr_sigla', true );
 
 $fr_terminate = array_values( array_filter( $fr_meciuri, fn( $m ) => 'terminat' === $m['stare'] && $m['scor'] ) );
@@ -59,7 +78,7 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 };
 ?>
 
-<section class="fr-club-erou">
+<section class="fr-club-erou<?php echo $fr_culoare ? ' fr-club-erou--culoare' : ''; ?>"<?php echo $fr_culoare ? ' style="--fr-club: ' . esc_attr( $fr_culoare ) . '"' : ''; ?>>
 	<div class="fr-container">
 		<div class="fr-club-erou__rand">
 			<?php if ( $fr_sigla ) : ?>
@@ -89,7 +108,7 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 	</div>
 </section>
 
-<main id="continut" class="fr-container fr-club">
+<main id="continut" class="fr-container fr-club"<?php echo $fr_culoare ? ' style="--fr-club: ' . esc_attr( $fr_culoare ) . '"' : ''; ?>>
 <?php if ( 'meciuri' === $fr_fila ) : ?>
 	<section class="fr-card">
 		<?php echo fr_titlu_sectiune( 'Program' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
@@ -101,6 +120,37 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 		<?php echo fr_titlu_sectiune( 'Rezultate' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		<ul class="fr-randuri-meci"><?php foreach ( array_reverse( $fr_terminate ) as $m ) { echo $fr_rand_meci( $m ); } // phpcs:ignore WordPress.Security.EscapeOutput ?></ul>
 	</section>
+
+<?php elseif ( 'opinii' === $fr_fila ) : ?>
+	<?php
+	$fr_op = new WP_Query( $fr_q_opinii );
+	$fr_edit = count( $fr_redactori ) > 1 ? $fr_redactori[1] : null;
+	if ( $fr_edit ) :
+		?>
+		<section class="fr-card fr-rubrica-cap">
+			<span class="fr-eticheta fr-eticheta--opinie"><?php echo esc_html( get_user_meta( $fr_edit->ID, 'fr_rubrica', true ) ); ?></span>
+			<p>Opiniile despre <?php echo esc_html( $fr_club->name ); ?>, semnate de <a href="<?php echo esc_url( get_author_posts_url( $fr_edit->ID ) ); ?>"><?php echo esc_html( $fr_edit->display_name ); ?></a><?php echo function_exists( 'fr_mentiune_ai' ) ? fr_mentiune_ai() : ''; // phpcs:ignore WordPress.Security.EscapeOutput ?>.</p>
+		</section>
+	<?php endif; ?>
+	<?php if ( $fr_op->have_posts() ) : ?>
+		<div class="fr-grila">
+			<?php
+			while ( $fr_op->have_posts() ) :
+				$fr_op->the_post();
+				echo fr_card_articol( get_post(), 'card' ); // phpcs:ignore WordPress.Security.EscapeOutput
+			endwhile;
+			wp_reset_postdata();
+			?>
+		</div>
+		<?php if ( $fr_op->max_num_pages > 1 ) : ?>
+			<nav class="navigation pagination" aria-label="Pagini"><div class="nav-links"><?php echo paginate_links( array( 'total' => $fr_op->max_num_pages, 'current' => max( 1, (int) get_query_var( 'paged' ) ), 'prev_text' => '‹ Mai noi', 'next_text' => 'Mai vechi ›' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></div></nav>
+		<?php endif; ?>
+	<?php else : ?>
+		<div class="fr-card"><p class="fr-gol">Primele opinii despre <?php echo esc_html( $fr_club->name ); ?> apar în curând.</p></div>
+	<?php endif; ?>
+
+<?php elseif ( 'lot' === $fr_fila ) : ?>
+	<?php fr_club_lot( $fr_profil ); ?>
 
 <?php elseif ( 'stiri' === $fr_fila ) : ?>
 	<?php if ( have_posts() ) : ?>
@@ -181,6 +231,12 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 		</div>
 	<?php endif; ?>
 
+	<?php
+	if ( function_exists( 'fr_club_redactia' ) ) {
+		fr_club_redactia( $fr_club, $fr_redactori );
+	}
+	?>
+
 	<?php if ( $fr_bilant ) : ?>
 		<section aria-labelledby="fr-clas-t">
 			<h2 class="fr-eticheta-mare" id="fr-clas-t">Clasament</h2>
@@ -250,40 +306,13 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 		</section>
 	<?php endif; ?>
 
-	<?php if ( ! empty( $fr_profil['antrenor']['nume'] ) ) : ?>
-		<?php $an = $fr_profil['antrenor']; ?>
-		<section aria-labelledby="fr-antr-t">
-			<h2 class="fr-eticheta-mare" id="fr-antr-t">Antrenor</h2>
-			<div class="fr-card">
-				<table class="fr-lot"><thead><tr><th scope="col">Nume</th><th scope="col">Vârstă</th><th scope="col">Naționalitate</th></tr></thead>
-				<tbody><tr><td><b><?php echo esc_html( $an['nume'] ); ?></b></td><td><?php echo ! empty( $an['varsta'] ) ? (int) $an['varsta'] : '—'; ?></td><td><?php echo esc_html( $an['nationalitate'] ?? '—' ); ?></td></tr></tbody></table>
-			</div>
-		</section>
-	<?php endif; ?>
-
-	<?php if ( ! empty( $fr_profil['lot'] ) && is_array( $fr_profil['lot'] ) ) : ?>
-		<section aria-labelledby="fr-lot-t">
-			<h2 class="fr-eticheta-mare" id="fr-lot-t">Lot</h2>
-			<div class="fr-card">
-				<?php foreach ( array( 'portar' => 'Portari', 'fundas' => 'Fundași', 'mijlocas' => 'Mijlocași', 'atacant' => 'Atacanți' ) as $fr_post => $fr_titlu ) : ?>
-					<?php $fr_j = array_values( array_filter( $fr_profil['lot'], fn( $j ) => ( $j['post'] ?? '' ) === $fr_post ) ); ?>
-					<?php if ( $fr_j ) : ?>
-						<h3 class="fr-lot__post"><?php echo esc_html( $fr_titlu ); ?></h3>
-						<table class="fr-lot"><thead><tr><th scope="col">Nr.</th><th scope="col">Jucător</th><th scope="col">Vârstă</th><th scope="col">Naționalitate</th></tr></thead><tbody>
-						<?php foreach ( $fr_j as $j ) : ?>
-							<tr><td class="fr-lot__nr"><?php echo isset( $j['nr'] ) ? (int) $j['nr'] : ''; ?></td><td><b><?php echo esc_html( $j['nume'] ?? '' ); ?></b></td><td><?php echo ! empty( $j['varsta'] ) ? (int) $j['varsta'] : '—'; ?></td><td><?php echo esc_html( $j['nationalitate'] ?? '—' ); ?></td></tr>
-						<?php endforeach; ?>
-						</tbody></table>
-					<?php endif; ?>
-				<?php endforeach; ?>
-				<?php if ( ! empty( $fr_profil['actualizat'] ) ) : ?><p class="fr-nota">Lot actualizat la <?php echo esc_html( $fr_profil['actualizat'] ); ?>.</p><?php endif; ?>
-			</div>
-		</section>
+	<?php if ( isset( $fr_file['lot'] ) ) : ?>
+		<p class="fr-centru"><a class="fr-buton" href="<?php echo esc_url( fr_url_fila( 'lot' ) ); ?>">Lotul și antrenorul</a></p>
 	<?php endif; ?>
 
 	<?php
 	$fr_colab = (int) get_term_meta( $fr_club->term_id, 'fr_colaborator', true );
-	if ( $fr_colab ) :
+	if ( $fr_colab && ! $fr_redactori ) :
 		?>
 		<section class="fr-card">
 			<span class="fr-eticheta fr-eticheta--opinie">Vocea din tribună</span>

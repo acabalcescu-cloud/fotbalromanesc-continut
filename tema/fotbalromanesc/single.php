@@ -24,7 +24,11 @@ while ( have_posts() ) :
 				<?php endif; ?>
 				<p class="fr-text__meta">
 					<?php if ( get_the_author() ) : ?>
-						<a href="<?php echo esc_url( get_author_posts_url( get_the_author_meta( 'ID' ) ) ); ?>"><?php the_author(); ?></a> ·
+						<a href="<?php echo esc_url( get_author_posts_url( get_the_author_meta( 'ID' ) ) ); ?>"><?php the_author(); ?></a><?php
+						$fr_rubrica = get_user_meta( get_the_author_meta( 'ID' ), 'fr_rubrica', true );
+						echo $fr_rubrica ? ', <span class="fr-text__rubrica">' . esc_html( $fr_rubrica ) . '</span>' : '';
+						echo $fr_rubrica && function_exists( 'fr_mentiune_ai' ) ? fr_mentiune_ai() : ''; // phpcs:ignore WordPress.Security.EscapeOutput
+						?> ·
 					<?php endif; ?>
 					<time datetime="<?php echo esc_attr( get_the_date( 'c' ) ); ?>"><?php echo esc_html( get_the_date( 'j F Y, H:i' ) ); ?></time>
 					<?php if ( get_the_modified_time( 'U' ) - get_the_time( 'U' ) > HOUR_IN_SECONDS ) : ?>
@@ -60,11 +64,17 @@ while ( have_posts() ) :
 				<?php the_tags( '<p class="fr-text__etichete">', ' ', '</p>' ); ?>
 
 				<?php if ( get_the_author_meta( 'description' ) ) : ?>
+					<?php $fr_club_aut = function_exists( 'fr_clubul_autorului' ) ? fr_clubul_autorului( get_the_author_meta( 'ID' ) ) : null; ?>
 					<div class="fr-autor">
-						<?php echo get_avatar( get_the_author_meta( 'ID' ), 56 ); ?>
+						<?php if ( get_user_meta( get_the_author_meta( 'ID' ), 'fr_redactor', true ) ) : ?>
+							<span class="fr-redactor__initiale"<?php echo $fr_club_aut && fr_culoare_club( $fr_club_aut ) ? ' style="background: ' . esc_attr( fr_culoare_club( $fr_club_aut ) ) . '"' : ''; ?> aria-hidden="true"><?php echo esc_html( fr_initiale( get_the_author() ) ); ?></span>
+						<?php else : ?>
+							<?php echo get_avatar( get_the_author_meta( 'ID' ), 56 ); ?>
+						<?php endif; ?>
 						<div>
-							<p class="fr-autor__nume"><?php the_author(); ?></p>
+							<p class="fr-autor__nume"><a href="<?php echo esc_url( get_author_posts_url( get_the_author_meta( 'ID' ) ) ); ?>"><?php the_author(); ?></a></p>
 							<p><?php echo esc_html( get_the_author_meta( 'description' ) ); ?></p>
+							<?php if ( $fr_club_aut ) : ?><p><a class="fr-pastila" href="<?php echo esc_url( get_term_link( $fr_club_aut ) ); ?>"><?php echo esc_html( $fr_club_aut->name ); ?></a></p><?php endif; ?>
 						</div>
 					</div>
 				<?php endif; ?>

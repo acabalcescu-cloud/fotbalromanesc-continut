@@ -120,3 +120,8 @@ Fișierul `date/cluburi/<slug>.json` (slug-ul paginii clubului de pe site, de ex
 - Nimic nou → fără commit.
 - Înainte de commit: JSON valid (`python3 -c "import json,sys; json.load(open(sys.argv[1]))" <fișier>`), numele echipelor identice în date și articole, nicio dată în viitor.
 - Raport scurt la final: ce s-a publicat, ce n-a putut fi confirmat.
+
+
+## Redacția pe cluburi (semnături)
+
+`date/redactie.json` conține cele 32 de profiluri (un Reporter și un Editorialist pentru fiecare club din SuperLiga): `id` (FR01–FR32), `nume`, `rol`, `rubrica`, `club_slug`, `coleg`, `temperament`, `metoda`, `stil`. Un articol se semnează adăugând în JSON-ul lui `"redactor": "FR01"`; site-ul creează autorul, îl leagă de club și arată rubrica lângă nume. Cronicile și știrile despre un club: Reporterul lui. Textele de opinie (`competitie`: `opinie`, `cluburi`: [clubul]): Editorialistul lui. Pagina clubului are filele Opinii și Lot și caseta „Redacția clubului”. Mențiunea „profil editorial AI” se activează din Setări › fotbalromanesc › Redacția (implicit oprită).

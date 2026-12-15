@@ -19,6 +19,7 @@ function fr_setari_implicite() {
 		'tiktok'       => 'https://www.tiktok.com/@fotbal.romanesc.ro',
 		'email'        => 'contact@fotbalromanesc.ro',
 		'google_verificare' => '',
+		'mentiune_ai'  => '',
 		'text_subsol'  => 'Tot fotbalul românesc, de la SuperLiga la Liga 3, de la naționale la românii din străinătate.',
 	);
 }
@@ -82,6 +83,7 @@ function fr_curata_setari( $in ) {
 	$out['sponsor']     = sanitize_text_field( $in['sponsor'] ?? '' );
 	$out['text_subsol'] = sanitize_text_field( $in['text_subsol'] ?? '' );
 	$out['email']       = sanitize_email( $in['email'] ?? '' );
+	$out['mentiune_ai'] = empty( $in['mentiune_ai'] ) ? '' : '1';
 	$out['google_verificare'] = preg_replace( '/[^A-Za-z0-9_\-]/', '', (string) ( $in['google_verificare'] ?? '' ) );
 	foreach ( array( 'sponsor_url', 'facebook', 'instagram', 'youtube', 'tiktok' ) as $k ) {
 		$out[ $k ] = esc_url_raw( $in[ $k ] ?? '' );
@@ -155,6 +157,10 @@ function fr_pagina_setari() {
 				$camp( 'text_subsol', 'Textul din subsol' );
 				$camp( 'google_verificare', 'Cod Google Search Console', 'Doar codul din eticheta meta de verificare (content="…").' );
 				?>
+			</table>
+			<h2>Redacția</h2>
+			<table class="form-table" role="presentation">
+				<tr><th scope="row">Mențiune AI</th><td><label><input type="checkbox" name="fr_setari[mentiune_ai]" value="1" <?php checked( fr_setare( 'mentiune_ai' ) ); ?>> Arată lângă semnătura redactorilor „profil editorial AI” și explicația pe pagina autorului</label></td></tr>
 			</table>
 			<?php submit_button( 'Salvează' ); ?>
 		</form>

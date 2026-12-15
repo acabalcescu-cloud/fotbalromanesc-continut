@@ -11,6 +11,7 @@
  *   "etichete": [ … ],
  *   "imagine": "<id>.jpg" (lângă fișierul JSON) sau "imagine_url": "https://…",
  *   "autor": { "login": "…", "nume": "…" },
+ *   "redactor": "FR01"   (semnătura din date/redactie.json; are prioritate față de „autor”),
  *   "data_publicare": "2026-11-15 09:30" (ora României), "status": "draft" (implicit: publicat),
  *   "actualizat": "2026-11-15 18:00" (cu fișierul trecut și la „actualizate”: înlocuiește textul)
  * }
@@ -157,7 +158,7 @@ function fr_importa_articol( $item, $cale ) {
 	$postarr = array(
 		'post_type'    => 'post',
 		'post_status'  => 'draft',
-		'post_author'  => fr_autor_import( $item['autor'] ?? array() ),
+		'post_author'  => ( ! empty( $item['redactor'] ) && function_exists( 'fr_utilizator_redactor' ) && fr_utilizator_redactor( $item['redactor'] ) ) ? fr_utilizator_redactor( $item['redactor'] ) : fr_autor_import( $item['autor'] ?? array() ),
 		'post_title'   => wp_strip_all_tags( $item['titlu'] ),
 		'post_excerpt' => wp_strip_all_tags( $item['rezumat'] ?? '' ),
 		'post_content' => $video ? esc_url_raw( $item['video_url'] ) : wp_kses_post( $item['continut'] ),

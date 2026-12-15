@@ -26,6 +26,24 @@ if ( is_search() ) {
 		<h1 class="fr-titlu-mare"><?php echo esc_html( $fr_titlu ); ?></h1>
 		<?php if ( is_author() && get_the_author_meta( 'description', get_queried_object_id() ) ) : ?>
 			<p class="fr-pagina-cap__desc"><?php echo esc_html( get_the_author_meta( 'description', get_queried_object_id() ) ); ?></p>
+			<?php
+			$fr_aut  = get_queried_object_id();
+			$fr_ca   = function_exists( 'fr_clubul_autorului' ) ? fr_clubul_autorului( $fr_aut ) : null;
+			$fr_rid  = get_user_meta( $fr_aut, 'fr_redactor', true );
+			$fr_col  = null;
+			if ( $fr_rid && function_exists( 'fr_redactor' ) ) {
+				$fr_r   = fr_redactor( $fr_rid );
+				$fr_col = ! empty( $fr_r['coleg'] ) ? get_users( array( 'meta_key' => 'fr_redactor', 'meta_value' => $fr_r['coleg'], 'number' => 1 ) ) : array();
+				$fr_col = $fr_col ? $fr_col[0] : null;
+			}
+			if ( $fr_ca ) :
+				$fr_st = get_term_meta( $fr_ca->term_id, 'fr_sigla', true );
+				?>
+				<p class="fr-autor-club">
+					<a class="fr-pastila" href="<?php echo esc_url( get_term_link( $fr_ca ) ); ?>"><?php if ( $fr_st ) : ?><img src="<?php echo esc_url( $fr_st ); ?>" alt="" width="20" height="20"><?php endif; ?><?php echo esc_html( $fr_ca->name ); ?></a>
+					<?php if ( $fr_col ) : ?><span>Coleg de club: <a href="<?php echo esc_url( get_author_posts_url( $fr_col->ID ) ); ?>"><?php echo esc_html( $fr_col->display_name ); ?></a></span><?php endif; ?>
+				</p>
+			<?php endif; ?>
 		<?php elseif ( get_the_archive_description() ) : ?>
 			<div class="fr-pagina-cap__desc"><?php echo wp_kses_post( get_the_archive_description() ); ?></div>
 		<?php endif; ?>
