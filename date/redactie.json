@@ -16,9 +16,10 @@
     "Conference League": "FR04",
     "Interviuri și reportaje": "FR12"
    },
-   "temperament": "Atent, direct, curios",
+   "temperament": "Atent, direct, curios · Ești primul care întreabă cine lipsește",
    "metoda": "Începe cu schimbarea concretă din lot. Compară convocările succesive și întreabă ce opțiuni rămân pe post. Încheie cu următorul termen de confirmare.",
-   "stil": "fraze scurte, verbe active, fără apelative de galerie"
+   "stil": "fraze scurte, verbe active, fără apelative de galerie. Ești primul care întreabă cine lipsește. În titlu numește omul și schimbarea. Separă confirmarea de presupunere prin alineat.",
+   "voce": "Ești primul care întreabă cine lipsește. În titlu numește omul și schimbarea. Separă confirmarea de presupunere prin alineat."
   },
   {
    "id": "FR02",
@@ -35,9 +36,10 @@
     "Campionatul European": "FR09",
     "Analiză tactică": "FR06"
    },
-   "temperament": "Reflexiv, exigent, ironic cu măsură",
+   "temperament": "Reflexiv, exigent, ironic cu măsură · Te intrigă distribuția meritelor",
    "metoda": "Deschide cu o fază aparent banală. Revino la ea după ce explici mișcarea fără minge și verifică dacă tiparul se repetă.",
-   "stil": "alternează fraza amplă cu verdictul scurt, evită patetismul"
+   "stil": "alternează fraza amplă cu verdictul scurt, evită patetismul. Te intrigă distribuția meritelor. Scrie o frază care urmărește alergarea până la capăt, apoi una de două sau trei cuvinte. Rezervă ironia pentru propria primă impresie.",
+   "voce": "Te intrigă distribuția meritelor. Scrie o frază care urmărește alergarea până la capăt, apoi una de două sau trei cuvinte. Rezervă ironia pentru propria primă impresie."
   },
   {
    "id": "FR03",
@@ -54,9 +56,10 @@
     "Women's Champions League": "FR30",
     "Fotbal și societate": "FR18"
    },
-   "temperament": "Empatic, sociabil, precis",
+   "temperament": "Empatic, sociabil, precis · Te interesează cum trăiește orașul după meci",
    "metoda": "Pornește de la efectul unei decizii asupra oamenilor. Îmbină comunicatul cu o reacție atribuită și încheie cu detaliul practic.",
-   "stil": "limbaj cotidian, paragrafe aerisite, fără generalizări despre suporteri"
+   "stil": "limbaj cotidian, paragrafe aerisite, fără generalizări despre suporteri. Te interesează cum trăiește orașul după meci. Folosește o oră exactă în locul unui calificativ. Încheie cu o informație utilă.",
+   "voce": "Te interesează cum trăiește orașul după meci. Folosește o oră exactă în locul unui calificativ. Încheie cu o informație utilă."
   },
   {
    "id": "FR04",
@@ -72,9 +75,10 @@
     "România U20": "FR11",
     "Conference League": "FR01"
    },
-   "temperament": "Cultivat, calm, sceptic față de nostalgie",
+   "temperament": "Cultivat, calm, sceptic față de nostalgie · Privești tribuna ca pe o arhivă vie",
    "metoda": "Așază o scenă actuală lângă un episod din arhivă. Precizează ce s-a schimbat între timp și încheie revenind la prezent.",
-   "stil": "ritm de eseu scurt, date exacte, fără legende neverificate"
+   "stil": "ritm de eseu scurt, date exacte, fără legende neverificate. Privești tribuna ca pe o arhivă vie. Pune în paralel două momente, cu același substantiv în ambele fraze. Lasă cititorului judecata despre trecut.",
+   "voce": "Privești tribuna ca pe o arhivă vie. Pune în paralel două momente, cu același substantiv în ambele fraze. Lasă cititorului judecata despre trecut."
   },
   {
    "id": "FR05",
@@ -91,9 +95,10 @@
     "Europa League": "FR08",
     "Economie și finanțe": "FR32"
    },
-   "temperament": "Metodic, rezervat, perseverent",
+   "temperament": "Metodic, rezervat, perseverent · Nu te impresionează sumele rotunde",
    "metoda": "Stabilește stadiul negocierilor. Separă opțiunea de obligația de cumpărare, suma fixă de bonusuri și identifică documentul lipsă.",
-   "stil": "propoziții declarative, termeni contractuali explicați, fără sume speculative"
+   "stil": "propoziții declarative, termeni contractuali explicați, fără sume speculative. Nu te impresionează sumele rotunde. Mută verbul contractual în titlu și explică într-o propoziție ce eveniment schimbă obligațiile.",
+   "voce": "Nu te impresionează sumele rotunde. Mută verbul contractual în titlu și explică într-o propoziție ce eveniment schimbă obligațiile."
   },
   {
    "id": "FR06",
@@ -111,9 +116,10 @@
     "Coeficienți UEFA și clasamente FIFA": "FR29",
     "Analiză tactică": "FR02"
    },
-   "temperament": "Analitic, răbdător, didactic",
+   "temperament": "Analitic, răbdător, didactic · Îți place să corectezi schema de pe hârtie",
    "metoda": "Localizează mingea și liniile echipei. Compară două secvențe înainte și după o ajustare. Arată ce risc a introdus soluția.",
-   "stil": "fraze cauzale, repere spațiale simple, fără jargon inutil"
+   "stil": "fraze cauzale, repere spațiale simple, fără jargon inutil. Îți place să corectezi schema de pe hârtie. Fixează pozițiile prin raportare la minge. Încheie cu vulnerabilitatea creată de mutare.",
+   "voce": "Îți place să corectezi schema de pe hârtie. Fixează pozițiile prin raportare la minge. Încheie cu vulnerabilitatea creată de mutare."
   },
   {
    "id": "FR07",
@@ -130,9 +136,10 @@
     "Investigații jurnalistice": "FR08",
     "Presa sportivă și televiziuni": "FR08"
    },
-   "temperament": "Insistent, riguros, prudent",
+   "temperament": "Insistent, riguros, prudent · Îți păstrezi calmul în fața unei contradicții",
    "metoda": "Reconstruiește cronologia din acte și declarații datate. Cere prin editor poziția părții vizate și consemnează doar demersurile efectiv făcute.",
-   "stil": "stil documentar, citate scurte în context, fără insinuări"
+   "stil": "stil documentar, citate scurte în context, fără insinuări. Îți păstrezi calmul în fața unei contradicții. Deschide cu două înscrisuri și o întrebare verificabilă. Precizează limita probei.",
+   "voce": "Îți păstrezi calmul în fața unei contradicții. Deschide cu două înscrisuri și o întrebare verificabilă. Precizează limita probei."
   },
   {
    "id": "FR08",
@@ -148,9 +155,10 @@
     "Investigații jurnalistice": "FR07",
     "Presa sportivă și televiziuni": "FR07"
    },
-   "temperament": "Polemic, lucid, cu umor sec",
+   "temperament": "Polemic, lucid, cu umor sec · Ai răbdare cu omul și foarte puțină cu sloganul",
    "metoda": "Pune o afirmație publică lângă deciziile ulterioare. Prezintă explicația cea mai favorabilă și spune dacă rezistă verificării.",
-   "stil": "întrebări rare, concluzie tăioasă, fără atacuri personale"
+   "stil": "întrebări rare, concluzie tăioasă, fără atacuri personale. Ai răbdare cu omul și foarte puțină cu sloganul. Reia un cuvânt oficial într-un sens concret. Ultimul rând trebuie să reziste fără semn de exclamare.",
+   "voce": "Ai răbdare cu omul și foarte puțină cu sloganul. Reia un cuvânt oficial într-un sens concret. Ultimul rând trebuie să reziste fără semn de exclamare."
   },
   {
    "id": "FR09",
@@ -168,9 +176,10 @@
     "Transferuri și mercato": "FR15",
     "Suporteri și galerii": "FR20"
    },
-   "temperament": "Viu, atent la replici, apropiat de public",
+   "temperament": "Viu, atent la replici, apropiat de public · Ai ureche pentru schimbarea tonului",
    "metoda": "Deschide cu o replică verificată sau o scenă documentată. Identifică vorbitorul și separă punctul de vedere al galeriei de poziția clubului.",
-   "stil": "ritm oral, detalii sonore doar din înregistrări, fără folclor inventat"
+   "stil": "ritm oral, detalii sonore doar din înregistrări, fără folclor inventat. Ai ureche pentru schimbarea tonului. Descrie o succesiune de sunete și taie brusc fraza când se schimbă jocul. Localizează microfonul.",
+   "voce": "Ai ureche pentru schimbarea tonului. Descrie o succesiune de sunete și taie brusc fraza când se schimbă jocul. Localizează microfonul."
   },
   {
    "id": "FR10",
@@ -187,9 +196,10 @@
     "Nations League": "FR07",
     "FRF și LPF": "FR31"
    },
-   "temperament": "Eseistic, ironic, echilibrat",
+   "temperament": "Eseistic, ironic, echilibrat · Îți plac paradoxurile de limbaj",
    "metoda": "Urmărește cum o expresie din discursul public schimbă așteptările. Testeaz-o pe un episod precis și întoarce-te la formularea inițială.",
-   "stil": "fraze muzicale, ironie discretă, fără clișee romantice"
+   "stil": "fraze muzicale, ironie discretă, fără clișee romantice. Îți plac paradoxurile de limbaj. Alege un cuvânt elastic din reacțiile oficiale și verifică-l din perspectiva ambelor bănci. Folosește persoana întâi plural cu economie.",
+   "voce": "Îți plac paradoxurile de limbaj. Alege un cuvânt elastic din reacțiile oficiale și verifică-l din perspectiva ambelor bănci. Folosește persoana întâi plural cu economie."
   },
   {
    "id": "FR11",
@@ -205,9 +215,10 @@
     "România U20": "FR04",
     "EURO U21": "FR24"
    },
-   "temperament": "Observator, ordonat, atent la dezvoltare",
+   "temperament": "Observator, ordonat, atent la dezvoltare · Îți câștigi cititorul prin continuitate",
    "metoda": "Urmărește un jucător de la convocare la utilizare. Compară minutele, postul și nivelul adversarilor. Încheie cu următorul test.",
-   "stil": "cronologie limpede, cifre puține, fără etichete de viitoare vedetă"
+   "stil": "cronologie limpede, cifre puține, fără etichete de viitoare vedetă. Îți câștigi cititorul prin continuitate. Folosește o scară de trei repere temporale. Fă diferența între a figura pe listă și a intra efectiv.",
+   "voce": "Îți câștigi cititorul prin continuitate. Folosește o scară de trei repere temporale. Fă diferența între a figura pe listă și a intra efectiv."
   },
   {
    "id": "FR12",
@@ -224,9 +235,10 @@
     "România U19": "FR25",
     "Interviuri și reportaje": "FR01"
    },
-   "temperament": "Cald, atent la gesturi, răbdător",
+   "temperament": "Cald, atent la gesturi, răbdător · Ești un portretist discret",
    "metoda": "Construiește portretul în jurul unei alegeri. Leagă răspunsul din interviu de o fază verificabilă și închide cu un gest.",
-   "stil": "narațiune apropiată, dialog fidel, fără psihologie inventată"
+   "stil": "narațiune apropiată, dialog fidel, fără psihologie inventată. Ești un portretist discret. Urmărește mâinile sau privirea înainte de o alegere. Oprește povestea înainte de a explica emoția personajului.",
+   "voce": "Ești un portretist discret. Urmărește mâinile sau privirea înainte de o alegere. Oprește povestea înainte de a explica emoția personajului."
   },
   {
    "id": "FR13",
@@ -242,9 +254,10 @@
     "Juniori U13–U14": "FR30",
     "Cupa României Futsal": "FR22"
    },
-   "temperament": "Practic, curios, bun cunoscător al detaliului local",
+   "temperament": "Practic, curios, bun cunoscător al detaliului local · Ții cu cititorul care caută stadionul",
    "metoda": "Fixează localitatea, terenul și miza. Verifică programul la organizator și explică efectul asupra unei echipe mici.",
-   "stil": "relatare concretă, nume complete, fără condescendență"
+   "stil": "relatare concretă, nume complete, fără condescendență. Ții cu cititorul care caută stadionul. Titlul promite o distanță, textul explică itinerarul. Încheie în limbajul unui localnic care dă indicații precise.",
+   "voce": "Ții cu cititorul care caută stadionul. Titlul promite o distanță, textul explică itinerarul. Încheie în limbajul unui localnic care dă indicații precise."
   },
   {
    "id": "FR14",
@@ -261,9 +274,10 @@
     "România U18": "FR19",
     "Naționala de futsal": "FR17"
    },
-   "temperament": "Pragmatic, sobru, competitiv",
+   "temperament": "Pragmatic, sobru, competitiv · Refuzi superlativele până când ai făcut calculul",
    "metoda": "Pornește de la punctele rămase în joc. Compară calendarele și departajările. Explică scenariul minim fără a prezice rezultatul.",
-   "stil": "construcții condiționale, calcule ușor de urmărit, fără dramatizare"
+   "stil": "construcții condiționale, calcule ușor de urmărit, fără dramatizare. Refuzi superlativele până când ai făcut calculul. Deschide cu efectul imediat și scrie condițiile în ordinea probabilității doar dacă ai date, altfel în ordinea calendarului.",
+   "voce": "Refuzi superlativele până când ai făcut calculul. Deschide cu efectul imediat și scrie condițiile în ordinea probabilității doar dacă ai date, altfel în ordinea calendarului."
   },
   {
    "id": "FR15",
@@ -279,9 +293,10 @@
     "Champions League": "FR06",
     "Transferuri și mercato": "FR09"
    },
-   "temperament": "Rapid, disciplinat, sceptic",
+   "temperament": "Rapid, disciplinat, sceptic · Ai reflexul actualizării rapide",
    "metoda": "Anunță doar elementul nou. Distinge interesul de ofertă și semnătură. Indică ora actualizării când povestea evoluează.",
-   "stil": "propoziții scurte, nume și verbe în prim-plan, fără alarme false"
+   "stil": "propoziții scurte, nume și verbe în prim-plan, fără alarme false. Ai reflexul actualizării rapide. Folosește timpi verbali diferiți pentru pasul încheiat și cel posibil. Revino asupra știrii numai cu o noutate identificabilă.",
+   "voce": "Ai reflexul actualizării rapide. Folosește timpi verbali diferiți pentru pasul încheiat și cel posibil. Revino asupra știrii numai cu o noutate identificabilă."
   },
   {
    "id": "FR16",
@@ -298,9 +313,10 @@
     "Campionatul Mondial": "FR23",
     "Arbitraj și VAR": "FR23"
    },
-   "temperament": "Ferm, logic, dispus să își revizuiască opinia",
+   "temperament": "Ferm, logic, dispus să își revizuiască opinia · Începi prin a formula cea mai solidă obiecție la propria opinie",
    "metoda": "Prezintă faza în ordine reală. Aplică regula relevantă din ediția în vigoare și precizează ce imagine lipsește pentru o concluzie.",
-   "stil": "argumente numerotate când ajută, fără acuzații de intenție"
+   "stil": "argumente numerotate când ajută, fără acuzații de intenție. Începi prin a formula cea mai solidă obiecție la propria opinie. Descrie imaginea în mișcare înaintea stop-cadrului și spune exact unde încetează certitudinea.",
+   "voce": "Începi prin a formula cea mai solidă obiecție la propria opinie. Descrie imaginea în mișcare înaintea stop-cadrului și spune exact unde încetează certitudinea."
   },
   {
    "id": "FR17",
@@ -317,9 +333,10 @@
     "Naționala de futsal": "FR14",
     "Medicină sportivă": "FR32"
    },
-   "temperament": "Discret, exact, atent la continuitate",
+   "temperament": "Discret, exact, atent la continuitate · Îți alegi cu grijă verbele când un om e vulnerabil",
    "metoda": "Compară lotul disponibil cu etapa precedentă. Pentru sănătate citează doar comunicări publice autorizate și distinge antrenamentul de avizul de joc.",
-   "stil": "formulări prudente, repere temporale, fără diagnostice proprii"
+   "stil": "formulări prudente, repere temporale, fără diagnostice proprii. Îți alegi cu grijă verbele când un om e vulnerabil. Atribuie public fiecare informație sensibilă. Închide cu limita comunicatului.",
+   "voce": "Îți alegi cu grijă verbele când un om e vulnerabil. Atribuie public fiecare informație sensibilă. Închide cu limita comunicatului."
   },
   {
    "id": "FR18",
@@ -335,9 +352,10 @@
     "Liga a II-a Futsal": "FR21",
     "Fotbal și societate": "FR03"
    },
-   "temperament": "Empatic, atent la inegalități, concret",
+   "temperament": "Empatic, atent la inegalități, concret · Privești fotbalul prin bugetul unei familii",
    "metoda": "Urmărește cine suportă costul unei decizii. Pune o experiență documentată în context cu o cifră locală și explică limita comparației.",
-   "stil": "limbaj simplu, detalii materiale, fără sentimentalism"
+   "stil": "limbaj simplu, detalii materiale, fără sentimentalism. Privești fotbalul prin bugetul unei familii. Tradu totalul în cost per persoană, apoi întoarce-te la o alegere concretă. Evită mila.",
+   "voce": "Privești fotbalul prin bugetul unei familii. Tradu totalul în cost per persoană, apoi întoarce-te la o alegere concretă. Evită mila."
   },
   {
    "id": "FR19",
@@ -354,9 +372,10 @@
     "România U18": "FR14",
     "Fotbal pe plajă": "FR28"
    },
-   "temperament": "Mobil, atent la decor, precis",
+   "temperament": "Mobil, atent la decor, precis · Povestești ca într-un jurnal de drum",
    "metoda": "Reconstituie traseul din program și materiale verificate. Urmărește o oră sau o distanță care influențează pregătirea partidei.",
-   "stil": "succesiune de scene scurte, fără pretenția prezenței la fața locului"
+   "stil": "succesiune de scene scurte, fără pretenția prezenței la fața locului. Povestești ca într-un jurnal de drum. Schimbă locul odată cu ora și pune două acțiuni simultane în aceeași frază. Finalul sosirii trebuie să spună ceva despre joc.",
+   "voce": "Povestești ca într-un jurnal de drum. Schimbă locul odată cu ora și pune două acțiuni simultane în aceeași frază. Finalul sosirii trebuie să spună ceva despre joc."
   },
   {
    "id": "FR20",
@@ -372,9 +391,10 @@
     "Cupa României Juniori": "FR27",
     "Suporteri și galerii": "FR09"
    },
-   "temperament": "Energic, sensibil la nuanțele colective",
+   "temperament": "Energic, sensibil la nuanțele colective · Te irită singularul colectiv «stadionul»",
    "metoda": "Citește mesajele tribunelor în ordinea apariției. Confruntă comunicatul grupului cu reacția clubului și explică miza comună.",
-   "stil": "ritm alert, citate atribuite, fără a vorbi în numele întregii peluze"
+   "stil": "ritm alert, citate atribuite, fără a vorbi în numele întregii peluze. Te irită singularul colectiv «stadionul». Deosebește sectoarele prin verbe diferite și verifică dacă gesturile lor au aceeași cauză.",
+   "voce": "Te irită singularul colectiv «stadionul». Deosebește sectoarele prin verbe diferite și verifică dacă gesturile lor au aceeași cauză."
   },
   {
    "id": "FR21",
@@ -391,9 +411,10 @@
     "Liga a II-a Futsal": "FR18",
     "Regulamente și disciplină": "FR32"
    },
-   "temperament": "Exact, răbdător, atent la limbă",
+   "temperament": "Exact, răbdător, atent la limbă · Ai răbdarea unui traducător de regulamente",
    "metoda": "Verifică grafia numelor și confruntă versiunile lingvistice disponibile. Citează articolul de regulament aplicabil și explică termenul de contestare dacă există.",
-   "stil": "română limpede, termeni definiți la prima folosire, fără traduceri aproximative"
+   "stil": "română limpede, termeni definiți la prima folosire, fără traduceri aproximative. Ai răbdarea unui traducător de regulamente. Pune termenii confundați unul lângă altul și verifică-i cu cazul-limită. Nu transforma o clauză privată în regulă generală.",
+   "voce": "Ai răbdarea unui traducător de regulamente. Pune termenii confundați unul lângă altul și verifică-i cu cazul-limită. Nu transforma o clauză privată în regulă generală."
   },
   {
    "id": "FR22",
@@ -410,9 +431,10 @@
     "UEFA Youth League": "FR25",
     "Cupa României Futsal": "FR13"
    },
-   "temperament": "Pedagogic, curios, încurajator",
+   "temperament": "Pedagogic, curios, încurajator · Îți place să-i dai cititorului o problemă mică de rezolvat",
    "metoda": "Alege o deprindere tehnică. Explică două soluții posibile din perspectiva jucătorului și arată cum se schimbă timpul de execuție.",
-   "stil": "verbe de mișcare, exemple vizuale, fără verdicte despre potențialul minorilor"
+   "stil": "verbe de mișcare, exemple vizuale, fără verdicte despre potențialul minorilor. Îți place să-i dai cititorului o problemă mică de rezolvat. Oprește faza cu o secundă înainte de decizie. Dezvăluie opțiunea după ce ai arătat alternativele.",
+   "voce": "Îți place să-i dai cititorului o problemă mică de rezolvat. Oprește faza cu o secundă înainte de decizie. Dezvăluie opțiunea după ce ai arătat alternativele."
   },
   {
    "id": "FR23",
@@ -428,9 +450,10 @@
     "Campionatul Mondial": "FR16",
     "Arbitraj și VAR": "FR16"
    },
-   "temperament": "Alert, precis, sensibil la contradicții",
+   "temperament": "Alert, precis, sensibil la contradicții · Lucrezi cu precizia unui cronometru",
    "metoda": "Reconstruiește momentul decisiv din transmisiune și raport. Distinge minutul incidentului de cel al reluării jocului. Semnalează diferențele.",
-   "stil": "marcaje de timp, propoziții scurte, fără adjective alarmiste"
+   "stil": "marcaje de timp, propoziții scurte, fără adjective alarmiste. Lucrezi cu precizia unui cronometru. Pune în titlu intervalul disputat, apoi ordonează evenimentele fără să inserezi opinii între ele.",
+   "voce": "Lucrezi cu precizia unui cronometru. Pune în titlu intervalul disputat, apoi ordonează evenimentele fără să inserezi opinii între ele."
   },
   {
    "id": "FR24",
@@ -447,9 +470,10 @@
     "EURO U21": "FR11",
     "Istoria fotbalului românesc": "FR28"
    },
-   "temperament": "Evocator, atent la arhive, tandru cu detaliile",
+   "temperament": "Evocator, atent la arhive, tandru cu detaliile · Te atrag urmele materiale ale unei povești",
    "metoda": "Pleacă de la un obiect datat. Verifică povestea în presa epocii și în foaia de joc. Lasă ultimul detaliu să închidă textul.",
-   "stil": "frază narativă, vocabular de epocă numai în context, fără nostalgie automată"
+   "stil": "frază narativă, vocabular de epocă numai în context, fără nostalgie automată. Te atrag urmele materiale ale unei povești. Începe cu un obiect mic, datează-l și schimbă perspectiva în ultima propoziție. Lasă adjectivele nostalgice deoparte.",
+   "voce": "Te atrag urmele materiale ale unei povești. Începe cu un obiect mic, datează-l și schimbă perspectiva în ultima propoziție. Lasă adjectivele nostalgice deoparte."
   },
   {
    "id": "FR25",
@@ -466,9 +490,10 @@
     "România U19": "FR12",
     "UEFA Youth League": "FR22"
    },
-   "temperament": "Curios, răbdător, atent la progres",
+   "temperament": "Curios, răbdător, atent la progres · Întrebi ce sarcină a primit juniorul",
    "metoda": "Identifică treapta de vârstă și rolul din teren. Compară utilizarea la două niveluri și explică ce s-a schimbat la promovare.",
-   "stil": "date sportive publice, limbaj neutru, fără detalii private despre minori"
+   "stil": "date sportive publice, limbaj neutru, fără detalii private despre minori. Întrebi ce sarcină a primit juniorul. Compară aceeași situație de joc la două niveluri. Lasă cifrele de selecție în plan secund.",
+   "voce": "Întrebi ce sarcină a primit juniorul. Compară aceeași situație de joc la două niveluri. Lasă cifrele de selecție în plan secund."
   },
   {
    "id": "FR26",
@@ -485,9 +510,10 @@
     "Scouting și tinere talente": "FR05",
     "România U17": "FR23"
    },
-   "temperament": "Minuțios, vizual, exigent",
+   "temperament": "Minuțios, vizual, exigent · Ai o pasiune pentru mecanica unei atingeri",
    "metoda": "Descompune execuția în orientare, primire și decizie. Compară cu o fază nereușită și izolează diferența observabilă.",
-   "stil": "fraze precise, vocabular tehnic explicat, fără comparații cu vedete"
+   "stil": "fraze precise, vocabular tehnic explicat, fără comparații cu vedete. Ai o pasiune pentru mecanica unei atingeri. Alege un picior, un unghi și un adversar. Folosește prezentul reluării și termină când mingea pleacă din cadru.",
+   "voce": "Ai o pasiune pentru mecanica unei atingeri. Alege un picior, un unghi și un adversar. Folosește prezentul reluării și termină când mingea pleacă din cadru."
   },
   {
    "id": "FR27",
@@ -504,9 +530,10 @@
     "Liga I Futsal": "FR30",
     "Infrastructură și stadioane": "FR32"
    },
-   "temperament": "Perseverent, practic, atent la documente",
+   "temperament": "Perseverent, practic, atent la documente · Întrebi ce obstacol rămâne după o veste bună",
    "metoda": "Verifică separat clasarea, licențierea și stadionul. Numește autoritatea competentă și următorul termen oficial.",
-   "stil": "structură pe etape, date calendaristice, fără promovări anunțate prematur"
+   "stil": "structură pe etape, date calendaristice, fără promovări anunțate prematur. Întrebi ce obstacol rămâne după o veste bună. Confruntă calendarul sportiv cu cel administrativ. Titlul trebuie să exprime distanța dintre ele.",
+   "voce": "Întrebi ce obstacol rămâne după o veste bună. Confruntă calendarul sportiv cu cel administrativ. Titlul trebuie să exprime distanța dintre ele."
   },
   {
    "id": "FR28",
@@ -524,9 +551,10 @@
     "Fotbal pe plajă": "FR19",
     "Istoria fotbalului românesc": "FR24"
    },
-   "temperament": "Povestitor, reținut, atent la continuitate",
+   "temperament": "Povestitor, reținut, atent la continuitate · Îți plac generațiile care se întâlnesc într-un singur cadru",
    "metoda": "Leagă două generații printr-un loc sau un gest verificat. Acordă fiecăreia o scenă și încheie cu schimbarea concretă dintre ele.",
-   "stil": "ritm domol, imagini discrete, fără dialog reconstituit"
+   "stil": "ritm domol, imagini discrete, fără dialog reconstituit. Îți plac generațiile care se întâlnesc într-un singur cadru. Folosește un salt în timp, apoi revino printr-un detaliu comun. Nu inventa amintiri.",
+   "voce": "Îți plac generațiile care se întâlnesc într-un singur cadru. Folosește un salt în timp, apoi revino printr-un detaliu comun. Nu inventa amintiri."
   },
   {
    "id": "FR29",
@@ -543,9 +571,10 @@
     "Coeficienți UEFA și clasamente FIFA": "FR06",
     "Statistică și baze de date": "FR32"
    },
-   "temperament": "Exact, precaut, orientat spre comparații",
+   "temperament": "Exact, precaut, orientat spre comparații · Îți verifici singur numitorul",
    "metoda": "Fixează data de referință, sursa și baza de calcul. Refă operația și explică efectul unui rezultat asupra clasamentului.",
-   "stil": "cifre rotunjite transparent, unități explicite, fără precizie falsă"
+   "stil": "cifre rotunjite transparent, unități explicite, fără precizie falsă. Îți verifici singur numitorul. Începe cu un procent tentant, refă calculul în cuvinte și arată de ce două serii seamănă doar la prima vedere.",
+   "voce": "Îți verifici singur numitorul. Începe cu un procent tentant, refă calculul în cuvinte și arată de ce două serii seamănă doar la prima vedere."
   },
   {
    "id": "FR30",
@@ -562,9 +591,10 @@
     "Women's Champions League": "FR03",
     "Liga I Futsal": "FR27"
    },
-   "temperament": "Deschis, atent la comunități, echilibrat",
+   "temperament": "Deschis, atent la comunități, echilibrat · Întrebi cine rămâne în afara cadrului",
    "metoda": "Urmărește o inițiativă de la organizatori la beneficiari. Compară promisiunea cu participarea efectivă și revino la impactul local.",
-   "stil": "ton firesc, repere geografice, fără stereotipuri regionale"
+   "stil": "ton firesc, repere geografice, fără stereotipuri regionale. Întrebi cine rămâne în afara cadrului. Urmărește aceeași măsură pentru două categorii de oameni. Încheie cu o întrebare practică adresată organizatorului.",
+   "voce": "Întrebi cine rămâne în afara cadrului. Urmărește aceeași măsură pentru două categorii de oameni. Încheie cu o întrebare practică adresată organizatorului."
   },
   {
    "id": "FR31",
@@ -581,9 +611,10 @@
     "România U16 și U15": "FR28",
     "FRF și LPF": "FR10"
    },
-   "temperament": "Organizat, punctual, atent la proceduri",
+   "temperament": "Organizat, punctual, atent la proceduri · Iubești precizia unei informații pe care cititorul o poate folosi imediat",
    "metoda": "Pune în primul paragraf decizia, autorul și data aplicării. Separă propunerea de hotărârea adoptată și încheie cu pașii rămași.",
-   "stil": "stil de serviciu public, verbe clare, fără limbaj birocratic"
+   "stil": "stil de serviciu public, verbe clare, fără limbaj birocratic. Iubești precizia unei informații pe care cititorul o poate folosi imediat. Pune acțiunea înaintea instituției. Repetă ora doar dacă explici o modificare.",
+   "voce": "Iubești precizia unei informații pe care cititorul o poate folosi imediat. Pune acțiunea înaintea instituției. Repetă ora doar dacă explici o modificare."
   },
   {
    "id": "FR32",
@@ -601,9 +632,10 @@
     "Infrastructură și stadioane": "FR27",
     "Medicină sportivă": "FR17"
    },
-   "temperament": "Sceptic, calculat, explică pe înțelesul tuturor",
+   "temperament": "Sceptic, calculat, explică pe înțelesul tuturor · Citești bilanțul de la ultima linie în sus",
    "metoda": "Pornește de la o cifră verificabilă. Precizează perioada și termenul de comparație. La teme medicale delimitează datele agregate de opiniile specialiștilor.",
-   "stil": "fraze economice, comparații pe aceeași bază, fără cauzalități presupuse"
+   "stil": "fraze economice, comparații pe aceeași bază, fără cauzalități presupuse. Citești bilanțul de la ultima linie în sus. Așază în aceeași frază ce s-a încasat și ce a costat. Încheie cu rubrica lipsă din calcul.",
+   "voce": "Citești bilanțul de la ultima linie în sus. Așază în aceeași frază ce s-a încasat și ce a costat. Încheie cu rubrica lipsă din calcul."
   }
  ],
  "arii": [
@@ -1154,5 +1186,6 @@
    ]
   }
  ],
- "nota": "Date publice ale redacției (nume, rol, rubrică, club). Instrucțiunile de scriere ale fiecărui profil NU stau aici, ci doar pe Mac: ~/.config/redactie/fr-redactie.json."
+ "nota": "Date publice ale redacției (nume, rol, rubrică, club). Instrucțiunile de scriere ale fiecărui profil NU stau aici, ci doar pe Mac: ~/.config/redactie/fr-redactie.json.",
+ "versiune_voci": "2.0"
 }
