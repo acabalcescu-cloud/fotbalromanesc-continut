@@ -1,3 +1,6 @@
 __pycache__/
 .DS_Store
 .stare-mac/
+
+# Fișiere ajutătoare lăsate de rutine
+.tmp_*
