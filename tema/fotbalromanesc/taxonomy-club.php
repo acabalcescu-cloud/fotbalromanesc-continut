@@ -108,6 +108,7 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 </section>
 
 <main id="continut" class="fr-container fr-club"<?php echo $fr_culoare ? ' style="--fr-club: ' . esc_attr( $fr_culoare ) . '"' : ''; ?>>
+<?php if ( 'prezentare' !== $fr_fila ) { echo fr_banner_suporteri( $fr_club ); } // phpcs:ignore WordPress.Security.EscapeOutput ?>
 <?php if ( 'meciuri' === $fr_fila ) : ?>
 	<section class="fr-card">
 		<?php echo fr_titlu_sectiune( 'Program' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
@@ -173,6 +174,8 @@ $fr_trei    = array(
 	<?php endforeach; ?>
 </section>
 <?php endif; ?>
+
+<?php echo fr_banner_suporteri( $fr_club ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 
 <div class="fr-layout fr-layout--club">
 	<div class="fr-layout__principal">
@@ -303,7 +306,6 @@ $fr_trei    = array(
 </div>
 <?php endif; ?>
 
-<?php echo fr_banner_suporteri( $fr_club ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </main>
 
 <?php
