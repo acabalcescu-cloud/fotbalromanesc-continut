@@ -1,5 +1,7 @@
 {
  "articole": [
+  "articole/2026-12-16-stire-petrolul-lukoil-prime-discutii-parteneriat.json",
+  "articole/2026-12-16-stire-csikszereda-hegedus-pleaca-ungaria-finantare-2027.json",
   "articole/2026-12-16-stire-fcsb-tanase-revenire-omonia-reziliere-antalya.json",
   "articole/2026-12-16-stire-fcsb-reghecampf-rotaru-datorie-stinsa-craiova.json",
   "articole/2026-12-16-stire-fcsb-elias-hagen-transfer-oficial-valerenga.json",
@@ -597,11 +599,7 @@
   "articole/2026-11-21-csm-slatina-asa-targu-mures.json",
   "articole/2026-11-21-csm-resita-fc-metaloglobus-bucuresti.json",
   "articole/2026-11-21-csm-olimpia-satu-mare-concordia-chiajna.json",
-  "articole/2026-11-21-csl-stefanesti-fc-unirea-2004-slobozia.json",
-  "articole/2026-11-21-csc-dumbravita-cs-afumati.json",
-  "articole/2026-11-20-stire-fc-botosani-marius-croitoru-demis.json",
-  "articole/2026-11-20-stire-nicolae-stanciu-pleaca-de-la-dalian-yingbo.json",
-  "articole/2026-11-20-fc-bihor-oradea-cs-gloria-bistrita.json"
+  "articole/2026-11-21-csl-stefanesti-fc-unirea-2004-slobozia.json"
  ],
  "actualizate": [
   "articole/2026-11-20-stire-fc-botosani-marius-croitoru-demis.json",
