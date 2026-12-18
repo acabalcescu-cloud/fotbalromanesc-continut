@@ -1,5 +1,8 @@
 {
   "articole": [
+    "articole/2026-12-18-cfr-cluj-corvinul-hunedoara.json",
+    "articole/2026-12-18-stire-fc-arges-andone-probleme-personale-viitor.json",
+    "articole/2026-12-18-stire-otelul-comisia-de-apel-scapa-depunctare.json",
     "articole/2026-12-18-fcv-farul-constanta-acs-champions-fc-arges.json",
     "articole/2026-12-18-stire-frf-lpf-conflict-cfr-cluj-depunctare-justitie-civila.json",
     "articole/2026-12-18-stire-otelul-mihai-stoica-refuza-oferta-galati.json",
@@ -597,9 +600,7 @@
     "articole/2026-11-21-nationala-u17-debut-campionatul-mondial-mexic.json",
     "articole/2026-11-20-stranieri-florinel-coman-gol-al-gharafa-al-arabi.json",
     "articole/2026-11-20-stranieri-razvan-lucescu-al-sadd-lider-qatar.json",
-    "articole/2026-11-19-stranieri-louis-munteanu-salariu-dc-united.json",
-    "articole/2026-11-18-stranieri-cristi-chivu-nominalizat-globe-soccer-awards.json",
-    "articole/2026-11-17-nationala-bosnia-romania-2-1-zenica.json"
+    "articole/2026-11-19-stranieri-louis-munteanu-salariu-dc-united.json"
   ],
   "actualizate": [
     "articole/2026-11-20-stire-fc-botosani-marius-croitoru-demis.json",
