@@ -49,5 +49,5 @@ defined( 'ABSPATH' ) || exit;
 			<?php get_search_form(); ?>
 		</div>
 	</div>
-<?php echo fr_banda_cluburi(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+<?php if ( ! ( is_tax( 'competitie' ) && ( in_array( get_queried_object()->slug, array( 'liga-2' ), true ) || 0 === strpos( get_queried_object()->slug, 'liga-3-' ) ) ) ) { echo fr_banda_cluburi(); } // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </header>

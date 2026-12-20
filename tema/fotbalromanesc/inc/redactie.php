@@ -329,3 +329,52 @@ function fr_banda_cluburi() {
 	set_transient( 'fr_banda_cluburi', $html, $html ? HOUR_IN_SECONDS : 5 * MINUTE_IN_SECONDS );
 	return $html;
 }
+
+
+/**
+ * Banda cu siglele cluburilor dintr-o competiție (Liga 2, o serie din Liga 3), în ordinea clasamentului.
+ * Clubul fără siglă primește un monogram. Se pune în antetul paginii competiției. Cache 1 oră.
+ */
+function fr_banda_competitie( $t ) {
+	if ( ! $t instanceof WP_Term ) {
+		return '';
+	}
+	$cheie = 'fr_banda_comp_' . $t->term_id;
+	$html  = get_transient( $cheie );
+	if ( false !== $html ) {
+		return $html;
+	}
+	$html = '';
+	$d    = get_option( 'fr_date_' . $t->term_id );
+	if ( ! empty( $d['clasament'] ) ) {
+		$vazute = array();
+		foreach ( $d['clasament'] as $r ) {
+			$c = function_exists( 'fr_club_dupa_nume_date' ) ? fr_club_dupa_nume_date( $r['echipa'] ) : null;
+			if ( ! is_object( $c ) || isset( $vazute[ $c->term_id ] ) ) {
+				continue;
+			}
+			$link = get_term_link( $c );
+			if ( is_wp_error( $link ) ) {
+				continue;
+			}
+			$vazute[ $c->term_id ] = true;
+			$sigla = get_term_meta( $c->term_id, 'fr_sigla', true );
+			if ( $sigla ) {
+				$in = '<img src="' . esc_url( $sigla ) . '" alt="' . esc_attr( $c->name ) . '" width="40" height="40" loading="lazy" decoding="async">';
+			} else {
+				$cuv = preg_split( '/[\s\-]+/u', trim( preg_replace( '/\b(FC|CS|CSM|ACS|AFC|SC|FK|CSC)\b|\d{4}/u', '', $c->name ) ), -1, PREG_SPLIT_NO_EMPTY );
+				$ini = '';
+				foreach ( array_slice( $cuv ?: array( $c->name ), 0, 2 ) as $w ) {
+					$ini .= mb_strtoupper( mb_substr( $w, 0, 1 ) );
+				}
+				$in = '<span class="fr-banda-cluburi__mono" aria-hidden="true">' . esc_html( $ini ) . '</span>';
+			}
+			$html .= '<a href="' . esc_url( $link ) . '" title="' . esc_attr( $c->name ) . '">' . $in . '</a>';
+		}
+	}
+	if ( $html ) {
+		$html = '<nav class="fr-banda-cluburi fr-banda-cluburi--liga" aria-label="Cluburile din ' . esc_attr( $t->name ) . '"><div class="fr-banda-cluburi__rand">' . $html . '</div></nav>';
+	}
+	set_transient( $cheie, $html, $html ? HOUR_IN_SECONDS : 5 * MINUTE_IN_SECONDS );
+	return $html;
+}

@@ -99,6 +99,8 @@ function fr_seo_pagina() {
 		$in   = $comp instanceof WP_Term ? ' în ' . fr_eticheta_competitie( $comp ) : '';
 		if ( 'meciuri' === $fila ) {
 			$rez = array( "{$c->name}: program și rezultate {$sezon}", "Toate meciurile {$c->name}{$in} în sezonul {$sezon}: rezultate, program, ora meciurilor și cronicile noastre." );
+		} elseif ( 'clasament' === $fila ) {
+			$rez = array( "{$c->name}: clasament {$sezon}", "Clasamentul la zi din care face parte {$c->name}, sezonul {$sezon}: locul, punctele și golurile fiecărei echipe." );
 		} elseif ( 'stiri' === $fila ) {
 			$rez = array( "{$c->name}: știri și cronici", "Ultimele știri și cronici despre {$c->name}, de la fotbalromanesc.ro." );
 		} else {

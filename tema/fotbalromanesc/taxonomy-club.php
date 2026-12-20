@@ -26,25 +26,16 @@ $fr_file    = array( 'prezentare' => 'Prezentare' );
 if ( $fr_meciuri ) {
 	$fr_file['meciuri'] = 'Meciuri';
 }
+if ( $fr_bilant && $fr_compt ) {
+	$fr_file['clasament'] = 'Clasament';
+}
 $fr_file['stiri'] = 'Știri';
 $fr_redactori = function_exists( 'fr_redactorii_clubului' ) ? fr_redactorii_clubului( $fr_club ) : array();
 if ( ! empty( $fr_profil['lot'] ) && is_array( $fr_profil['lot'] ) ) {
 	$fr_file['lot'] = 'Lot';
 }
 $fr_fila  = fr_fila_curenta( array_keys( $fr_file ), 'prezentare' );
-// „Clasament” duce la pagina comună a competiției (SuperLiga: clasament și statistici), după „Meciuri”.
-if ( $fr_bilant && $fr_compt ) {
-	$fr_nav = array();
-	foreach ( $fr_file as $k => $v ) {
-		$fr_nav[ $k ] = $v;
-		if ( 'meciuri' === $k || ( 'prezentare' === $k && ! isset( $fr_file['meciuri'] ) ) ) {
-			$fr_nav['clasament'] = array( 'Clasament', fr_url_fila( 'clasament', $fr_compt ) );
-		}
-	}
-	$fr_file_nav = $fr_nav;
-} else {
-	$fr_file_nav = $fr_file;
-}
+$fr_file_nav = $fr_file;
 $fr_culoare = function_exists( 'fr_culoare_club' ) ? fr_culoare_club( $fr_club ) : '';
 $fr_sigla = get_term_meta( $fr_club->term_id, 'fr_sigla', true );
 
@@ -120,6 +111,18 @@ $fr_rand_meci = function ( $m ) use ( $fr_nume, $fr_rezultat ) {
 		<?php echo fr_titlu_sectiune( 'Rezultate' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		<ul class="fr-randuri-meci"><?php foreach ( array_reverse( $fr_terminate ) as $m ) { echo $fr_rand_meci( $m ); } // phpcs:ignore WordPress.Security.EscapeOutput ?></ul>
 	</section>
+
+<?php elseif ( 'clasament' === $fr_fila ) : ?>
+	<section class="fr-card" id="fr-clasament-club">
+		<?php echo fr_titlu_sectiune( 'Clasament ' . $fr_compt->name ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+		<?php echo fr_tabel_clasament( $fr_date, array( 'evidentiaza' => $fr_nume, 'complet' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+		<?php if ( 'superliga' === $fr_compt->slug ) : ?>
+			<p class="fr-clasament-mai-mult"><a class="fr-buton" href="<?php echo esc_url( fr_url_fila( 'clasament', $fr_compt ) ); ?>">Vezi toate statisticile SuperLigii</a></p>
+		<?php else : ?>
+			<p class="fr-clasament-mai-mult"><a class="fr-buton" href="<?php echo esc_url( get_term_link( $fr_compt ) ); ?>">Vezi toată competiția</a></p>
+		<?php endif; ?>
+	</section>
+	<script>(function(){var r=document.querySelector('#fr-clasament-club .fr-evidentiat');if(r&&window.matchMedia('(max-width:700px)').matches){setTimeout(function(){r.scrollIntoView({block:'center'});},150);}})();</script>
 
 <?php elseif ( 'lot' === $fr_fila ) : ?>
 	<?php fr_club_lot( $fr_profil ); ?>

@@ -38,6 +38,7 @@ $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 			</div>
 			<a class="fr-buton" href="<?php echo esc_url( get_term_feed_link( $fr_t->term_id, 'competitie' ) ); ?>"><?php echo fr_icon( 'rss' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>Urmărește</a>
 		</div>
+		<?php if ( in_array( $fr_t->slug, array( 'liga-2' ), true ) || ( $fr_par && 'liga-3' === $fr_par->slug ) ) { echo fr_banda_competitie( $fr_t ); } // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		<?php if ( $fr_copii && ! is_wp_error( $fr_copii ) && count( $fr_copii ) > 1 ) : ?>
 			<nav class="fr-pastile fr-pastile--link" aria-label="Serii">
 				<?php $fr_rad = $fr_par ?: $fr_t; ?>

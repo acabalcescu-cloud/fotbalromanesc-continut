@@ -166,11 +166,7 @@
 } )();
 
 /* Banda cu siglele cluburilor: ultima siglă vizibilă rămâne tăiată la jumătate, ca să se vadă că se poate derula. */
-( function () {
-	var rand = document.querySelector( '.fr-banda-cluburi__rand' );
-	if ( ! rand ) {
-		return;
-	}
+Array.prototype.forEach.call( document.querySelectorAll( '.fr-banda-cluburi__rand' ), function ( rand ) {
 	var linkuri = rand.querySelectorAll( 'a' );
 	function potriveste() {
 		rand.style.removeProperty( '--fr-banda-gol' );
@@ -193,4 +189,4 @@
 		clearTimeout( t );
 		t = setTimeout( potriveste, 120 );
 	} );
-} )();
+} );

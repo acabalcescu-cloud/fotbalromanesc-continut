@@ -680,3 +680,9 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-suporteri__mesaj--eroare { padding: 12px 14px; border-radius: 8px; background: #FDECEC; color: #8A1C1C; font-size: 15px; }
 .fr-suporteri__mesaj--ok { max-width: 70ch; }
 .fr-suporteri__formular .fr-buton { min-height: 48px; font-size: 17px; }
+
+.fr-clasament-mai-mult{margin:16px 0 0;text-align:center}
+#fr-clasament-club .fr-evidentiat{scroll-margin-top:90px}
+.fr-banda-cluburi--liga { background: transparent; border: 0; margin: 14px 0 4px; }
+.fr-banda-cluburi--liga .fr-banda-cluburi__rand { padding-top: 6px; padding-bottom: 6px; }
+.fr-banda-cluburi__mono { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--fr-navy); color: var(--fr-alb); font: 700 14px var(--fr-corp); line-height: 1; }
