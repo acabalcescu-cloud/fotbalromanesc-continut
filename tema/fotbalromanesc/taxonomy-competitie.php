@@ -22,6 +22,7 @@ $fr_fila  = fr_fila_curenta( array_keys( $fr_file ), 'stiri' );
 $fr_snapshot = 'superliga' === $fr_t->slug && 'clasament' === $fr_fila;
 $fr_copii = get_terms( array( 'taxonomy' => 'competitie', 'parent' => $fr_t->parent ?: $fr_t->term_id, 'hide_empty' => false, 'meta_key' => 'fr_ordine', 'orderby' => 'meta_value_num' ) );
 $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
+$fr_cupa  = 'cupa-romaniei' === $fr_t->slug ? $fr_t : ( $fr_par && 'cupa-romaniei' === $fr_par->slug ? $fr_par : null );
 ?>
 
 <section class="fr-pagina-cap">
@@ -38,7 +39,7 @@ $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 			</div>
 			<a class="fr-buton" href="<?php echo esc_url( get_term_feed_link( $fr_t->term_id, 'competitie' ) ); ?>"><?php echo fr_icon( 'rss' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>Urmărește</a>
 		</div>
-		<?php if ( in_array( $fr_t->slug, array( 'liga-2' ), true ) || ( $fr_par && 'liga-3' === $fr_par->slug ) ) { echo fr_banda_competitie( $fr_t ); } // phpcs:ignore WordPress.Security.EscapeOutput ?>
+		<?php echo fr_banda_competitie( $fr_t ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		<?php if ( $fr_copii && ! is_wp_error( $fr_copii ) && count( $fr_copii ) > 1 ) : ?>
 			<nav class="fr-pastile fr-pastile--link" aria-label="Serii">
 				<?php $fr_rad = $fr_par ?: $fr_t; ?>
@@ -119,6 +120,90 @@ $fr_par   = $fr_t->parent ? get_term( $fr_t->parent, 'competitie' ) : null;
 			<?php echo fr_titlu_sectiune( 'Clasament' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 			<?php echo fr_tabel_clasament( $fr_date, array( 'complet' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		</div>
+
+	<?php elseif ( $fr_cupa && $fr_t->term_id === $fr_cupa->term_id && fr_cupa_grupe( $fr_cupa ) ) : // Cupa: articolele pe grupe și cluburi ?>
+		<?php
+		$fr_vazute = array();
+		foreach ( fr_cupa_grupe( $fr_cupa ) as $g ) :
+			$q = fr_cupa_articole( $fr_cupa, wp_list_pluck( $g['cluburi'], 'term_id' ), 4 );
+			if ( ! $q->have_posts() ) {
+				continue;
+			}
+			?>
+			<section class="fr-cupa-grupa">
+				<?php echo fr_titlu_sectiune( $g['term']->name, get_term_link( $g['term'] ), 'Toată grupa' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+				<p class="fr-cupa-grupa__cluburi"><?php foreach ( $g['cluburi'] as $c ) { $sg = get_term_meta( $c->term_id, 'fr_sigla', true ); echo '<a href="' . esc_url( get_term_link( $c ) ) . '" title="' . esc_attr( $c->name ) . '">' . ( $sg ? '<img src="' . esc_url( $sg ) . '" alt="" width="28" height="28" loading="lazy"> ' : '' ) . esc_html( $c->name ) . '</a>'; } // phpcs:ignore WordPress.Security.EscapeOutput ?></p>
+				<div class="fr-grila">
+					<?php
+					while ( $q->have_posts() ) {
+						$q->the_post();
+						$fr_vazute[] = get_the_ID();
+						echo fr_card_articol( get_post(), 'card' ); // phpcs:ignore WordPress.Security.EscapeOutput
+					}
+					wp_reset_postdata();
+					?>
+				</div>
+			</section>
+		<?php endforeach; ?>
+		<?php if ( have_posts() ) : ?>
+			<section class="fr-cupa-grupa">
+				<?php echo fr_titlu_sectiune( 'Alte știri din Cupă' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+				<div class="fr-grila">
+					<?php
+					while ( have_posts() ) {
+						the_post();
+						if ( ! in_array( get_the_ID(), $fr_vazute, true ) ) {
+							echo fr_card_articol( get_post(), 'card' ); // phpcs:ignore WordPress.Security.EscapeOutput
+						}
+					}
+					?>
+				</div>
+			</section>
+			<?php the_posts_pagination( array( 'mid_size' => 1, 'prev_text' => '‹ Mai noi', 'next_text' => 'Mai vechi ›' ) ); ?>
+		<?php endif; ?>
+
+	<?php elseif ( $fr_cupa && $fr_t->parent && 'stiri' === $fr_fila ) : // grupă: articolele cluburilor ei, filtrabile pe club ?>
+		<?php
+		$fr_grupa = array();
+		foreach ( fr_cupa_grupe( $fr_cupa ) as $g ) {
+			if ( $g['term']->term_id === $fr_t->term_id ) {
+				$fr_grupa = $g['cluburi'];
+			}
+		}
+		$fr_f_club = isset( $_GET['club'] ) ? sanitize_title( wp_unslash( $_GET['club'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
+		$fr_ids    = wp_list_pluck( $fr_grupa, 'term_id' );
+		foreach ( $fr_grupa as $c ) {
+			if ( $fr_f_club && $c->slug === $fr_f_club ) {
+				$fr_ids = array( $c->term_id );
+			}
+		}
+		$fr_q = fr_cupa_articole( $fr_cupa, $fr_ids ?: array( 0 ), 12, max( 1, (int) get_query_var( 'paged' ) ) );
+		$fr_baza_g = get_term_link( $fr_t );
+		?>
+		<?php if ( $fr_grupa ) : ?>
+			<nav class="fr-pastile fr-pastile--link" aria-label="Filtrează pe club">
+				<a class="fr-pastila" href="<?php echo esc_url( $fr_baza_g ); ?>"<?php echo $fr_f_club ? '' : ' aria-current="page"'; ?>>Toate</a>
+				<?php foreach ( $fr_grupa as $c ) : ?>
+					<a class="fr-pastila" href="<?php echo esc_url( add_query_arg( 'club', $c->slug, $fr_baza_g ) ); ?>"<?php echo $fr_f_club === $c->slug ? ' aria-current="page"' : ''; ?>><?php echo esc_html( $c->name ); ?></a>
+				<?php endforeach; ?>
+			</nav>
+		<?php endif; ?>
+		<?php if ( $fr_q->have_posts() ) : ?>
+			<div class="fr-grila">
+				<?php
+				while ( $fr_q->have_posts() ) {
+					$fr_q->the_post();
+					echo fr_card_articol( get_post(), 'card' ); // phpcs:ignore WordPress.Security.EscapeOutput
+				}
+				wp_reset_postdata();
+				?>
+			</div>
+			<?php
+			echo wp_kses_post( paginate_links( array( 'total' => $fr_q->max_num_pages, 'current' => max( 1, (int) get_query_var( 'paged' ) ), 'prev_text' => '‹ Mai noi', 'next_text' => 'Mai vechi ›', 'type' => 'list' ) ) );
+			?>
+		<?php else : ?>
+			<div class="fr-card"><p class="fr-gol">Încă nu există articole despre cluburile din <?php echo esc_html( $fr_t->name ); ?>.</p></div>
+		<?php endif; ?>
 
 	<?php else : ?>
 		<?php if ( have_posts() ) : ?>

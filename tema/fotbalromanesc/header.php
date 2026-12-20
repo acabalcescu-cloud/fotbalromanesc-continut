@@ -49,5 +49,10 @@ defined( 'ABSPATH' ) || exit;
 			<?php get_search_form(); ?>
 		</div>
 	</div>
-<?php if ( ! ( is_tax( 'competitie' ) && ( in_array( get_queried_object()->slug, array( 'liga-2' ), true ) || 0 === strpos( get_queried_object()->slug, 'liga-3-' ) ) ) ) { echo fr_banda_cluburi(); } // phpcs:ignore WordPress.Security.EscapeOutput ?>
+<?php
+$fr_banda_loc = ( is_tax( 'competitie' ) && 'superliga' !== get_queried_object()->slug ) ? fr_banda_competitie( get_queried_object() ) : '';
+if ( ! $fr_banda_loc ) {
+	echo fr_banda_cluburi(); // phpcs:ignore WordPress.Security.EscapeOutput
+}
+?>
 </header>

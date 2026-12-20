@@ -332,8 +332,87 @@ function fr_banda_cluburi() {
 
 
 /**
- * Banda cu siglele cluburilor dintr-o competiție (Liga 2, o serie din Liga 3), în ordinea clasamentului.
- * Clubul fără siglă primește un monogram. Se pune în antetul paginii competiției. Cache 1 oră.
+ * Steagurile federațiilor (naționale): nume în date (engleză) => [cod ISO, nume în română].
+ */
+function fr_steaguri_nationale() {
+	return array(
+		'Romania' => array( 'ro', 'România' ), 'Sweden' => array( 'se', 'Suedia' ), 'Poland' => array( 'pl', 'Polonia' ),
+		'Estonia' => array( 'ee', 'Estonia' ), 'Bosnia and Herzegovina' => array( 'ba', 'Bosnia și Herțegovina' ),
+		'Austria' => array( 'at', 'Austria' ), 'Cyprus' => array( 'cy', 'Cipru' ), 'San Marino' => array( 'sm', 'San Marino' ),
+		'Kosovo' => array( 'xk', 'Kosovo' ), 'Moldova' => array( 'md', 'Moldova' ), 'Serbia' => array( 'rs', 'Serbia' ),
+		'Bulgaria' => array( 'bg', 'Bulgaria' ), 'Hungary' => array( 'hu', 'Ungaria' ), 'Greece' => array( 'gr', 'Grecia' ),
+		'Turkey' => array( 'tr', 'Turcia' ), 'Ukraine' => array( 'ua', 'Ucraina' ), 'Croatia' => array( 'hr', 'Croația' ),
+		'Slovenia' => array( 'si', 'Slovenia' ), 'Slovakia' => array( 'sk', 'Slovacia' ), 'Czechia' => array( 'cz', 'Cehia' ),
+		'Czech Republic' => array( 'cz', 'Cehia' ), 'Germany' => array( 'de', 'Germania' ), 'France' => array( 'fr', 'Franța' ),
+		'Italy' => array( 'it', 'Italia' ), 'Spain' => array( 'es', 'Spania' ), 'Portugal' => array( 'pt', 'Portugalia' ),
+		'England' => array( 'gb-eng', 'Anglia' ), 'Scotland' => array( 'gb-sct', 'Scoția' ), 'Wales' => array( 'gb-wls', 'Țara Galilor' ),
+		'Netherlands' => array( 'nl', 'Olanda' ), 'Belgium' => array( 'be', 'Belgia' ), 'Switzerland' => array( 'ch', 'Elveția' ),
+		'Denmark' => array( 'dk', 'Danemarca' ), 'Norway' => array( 'no', 'Norvegia' ), 'Finland' => array( 'fi', 'Finlanda' ),
+		'Iceland' => array( 'is', 'Islanda' ), 'Ireland' => array( 'ie', 'Irlanda' ), 'Northern Ireland' => array( 'gb-nir', 'Irlanda de Nord' ),
+		'Albania' => array( 'al', 'Albania' ), 'North Macedonia' => array( 'mk', 'Macedonia de Nord' ), 'Montenegro' => array( 'me', 'Muntenegru' ),
+		'Georgia' => array( 'ge', 'Georgia' ), 'Armenia' => array( 'am', 'Armenia' ), 'Azerbaijan' => array( 'az', 'Azerbaidjan' ),
+		'Israel' => array( 'il', 'Israel' ), 'Lithuania' => array( 'lt', 'Lituania' ), 'Latvia' => array( 'lv', 'Letonia' ),
+		'Belarus' => array( 'by', 'Belarus' ), 'Luxembourg' => array( 'lu', 'Luxemburg' ), 'Malta' => array( 'mt', 'Malta' ),
+		'Andorra' => array( 'ad', 'Andorra' ), 'Liechtenstein' => array( 'li', 'Liechtenstein' ), 'Faroe Islands' => array( 'fo', 'Insulele Feroe' ),
+		'Kazakhstan' => array( 'kz', 'Kazahstan' ), 'Gibraltar' => array( 'gi', 'Gibraltar' ),
+	);
+}
+
+/**
+ * Echipele unei competiții pentru bandă: din clasament, altfel din meciuri; fără date proprii, din subcompetiții (grupe, categorii).
+ * Fiecare element: nume, club (termen sau null), sigla, steag.
+ */
+function fr_echipe_banda( $t, $adancime = 0 ) {
+	$d    = get_option( 'fr_date_' . $t->term_id );
+	$nume = array();
+	if ( ! empty( $d['clasament'] ) ) {
+		$nume = array_column( $d['clasament'], 'echipa' );
+	} elseif ( ! empty( $d['meciuri'] ) && count( $d['meciuri'] ) < 80 ) {
+		foreach ( $d['meciuri'] as $m ) {
+			$nume[] = $m['gazde'];
+			$nume[] = $m['oaspeti'];
+		}
+		$nume = array_values( array_unique( $nume ) );
+		sort( $nume );
+	}
+	$sigle = is_array( $d ) && ! empty( $d['sigle'] ) ? $d['sigle'] : array();
+	$out   = array();
+	foreach ( $nume as $n ) {
+		$out[] = array( 'nume' => $n, 'sigla_date' => $sigle[ $n ] ?? '' );
+	}
+	if ( ! $out && $adancime < 2 ) {
+		$copii = get_terms( array( 'taxonomy' => 'competitie', 'parent' => $t->term_id, 'hide_empty' => false, 'meta_key' => 'fr_ordine', 'orderby' => 'meta_value_num' ) );
+		foreach ( is_wp_error( $copii ) ? array() : $copii as $c ) {
+			$out = array_merge( $out, fr_echipe_banda( $c, $adancime + 1 ) );
+		}
+	}
+	$steaguri = fr_steaguri_nationale();
+	$vazute   = array();
+	$rez      = array();
+	foreach ( $out as $e ) {
+		$club = function_exists( 'fr_club_dupa_nume_date' ) ? fr_club_dupa_nume_date( $e['nume'] ) : null;
+		$club = is_object( $club ) ? $club : null;
+		$cheie = $club ? 'c' . $club->term_id : 'n' . $e['nume'];
+		if ( isset( $vazute[ $cheie ] ) ) {
+			continue;
+		}
+		$vazute[ $cheie ] = true;
+		$sigla = $club ? get_term_meta( $club->term_id, 'fr_sigla', true ) : '';
+		$sigla = $sigla ?: $e['sigla_date'];
+		$steag = '';
+		$afis  = $club ? $club->name : $e['nume'];
+		if ( ! $club && isset( $steaguri[ $e['nume'] ] ) ) {
+			$steag = 'https://flagcdn.com/w80/' . $steaguri[ $e['nume'] ][0] . '.png';
+			$afis  = $steaguri[ $e['nume'] ][1];
+		}
+		$rez[] = array( 'nume' => $afis, 'club' => $club, 'sigla' => $sigla, 'steag' => $steag );
+	}
+	return $rez;
+}
+
+/**
+ * Banda cu siglele cluburilor / steagurile federațiilor dintr-o competiție, în antetul paginii. Cache 1 oră.
+ * Cluburile au link spre pagina lor; la fără siglă, monogram. Peste 15 echipe: pe 2 rânduri de la 700 px în sus.
  */
 function fr_banda_competitie( $t ) {
 	if ( ! $t instanceof WP_Term ) {
@@ -345,36 +424,70 @@ function fr_banda_competitie( $t ) {
 		return $html;
 	}
 	$html = '';
-	$d    = get_option( 'fr_date_' . $t->term_id );
-	if ( ! empty( $d['clasament'] ) ) {
-		$vazute = array();
-		foreach ( $d['clasament'] as $r ) {
-			$c = function_exists( 'fr_club_dupa_nume_date' ) ? fr_club_dupa_nume_date( $r['echipa'] ) : null;
-			if ( ! is_object( $c ) || isset( $vazute[ $c->term_id ] ) ) {
-				continue;
+	$n    = 0;
+	foreach ( fr_echipe_banda( $t ) as $e ) {
+		if ( $e['sigla'] ) {
+			$in = '<img src="' . esc_url( $e['sigla'] ) . '" alt="' . esc_attr( $e['nume'] ) . '" width="40" height="40" loading="lazy" decoding="async">';
+		} elseif ( $e['steag'] ) {
+			$in = '<img class="fr-banda-cluburi__steag" src="' . esc_url( $e['steag'] ) . '" alt="' . esc_attr( $e['nume'] ) . '" width="40" height="28" loading="lazy" decoding="async">';
+		} else {
+			$cuv = preg_split( '/[\s\-]+/u', trim( preg_replace( '/\((feminin)\)|\b(FC|CS|CSM|ACS|AFC|SC|FK|CSC)\b|\d{4}/u', '', $e['nume'] ) ), -1, PREG_SPLIT_NO_EMPTY );
+			$ini = '';
+			foreach ( array_slice( $cuv ?: array( $e['nume'] ), 0, 2 ) as $w ) {
+				$ini .= mb_strtoupper( mb_substr( $w, 0, 1 ) );
 			}
-			$link = get_term_link( $c );
-			if ( is_wp_error( $link ) ) {
-				continue;
-			}
-			$vazute[ $c->term_id ] = true;
-			$sigla = get_term_meta( $c->term_id, 'fr_sigla', true );
-			if ( $sigla ) {
-				$in = '<img src="' . esc_url( $sigla ) . '" alt="' . esc_attr( $c->name ) . '" width="40" height="40" loading="lazy" decoding="async">';
-			} else {
-				$cuv = preg_split( '/[\s\-]+/u', trim( preg_replace( '/\b(FC|CS|CSM|ACS|AFC|SC|FK|CSC)\b|\d{4}/u', '', $c->name ) ), -1, PREG_SPLIT_NO_EMPTY );
-				$ini = '';
-				foreach ( array_slice( $cuv ?: array( $c->name ), 0, 2 ) as $w ) {
-					$ini .= mb_strtoupper( mb_substr( $w, 0, 1 ) );
-				}
-				$in = '<span class="fr-banda-cluburi__mono" aria-hidden="true">' . esc_html( $ini ) . '</span>';
-			}
-			$html .= '<a href="' . esc_url( $link ) . '" title="' . esc_attr( $c->name ) . '">' . $in . '</a>';
+			$in = '<span class="fr-banda-cluburi__mono" aria-hidden="true">' . esc_html( $ini ) . '</span>';
 		}
+		$link = $e['club'] ? get_term_link( $e['club'] ) : '';
+		if ( $link && ! is_wp_error( $link ) ) {
+			$html .= '<a href="' . esc_url( $link ) . '" title="' . esc_attr( $e['nume'] ) . '">' . $in . '</a>';
+		} else {
+			$html .= '<span class="fr-banda-cluburi__fara" title="' . esc_attr( $e['nume'] ) . '">' . $in . '</span>';
+		}
+		$n++;
 	}
 	if ( $html ) {
-		$html = '<nav class="fr-banda-cluburi fr-banda-cluburi--liga" aria-label="Cluburile din ' . esc_attr( $t->name ) . '"><div class="fr-banda-cluburi__rand">' . $html . '</div></nav>';
+		$clasa = $n >= 16 ? ' fr-banda-cluburi--2r' : '';
+		$html  = '<nav class="fr-banda-cluburi fr-banda-cluburi--liga' . $clasa . '" style="--fr-coloane:' . (int) ceil( $n / 2 ) . '" aria-label="Echipele din ' . esc_attr( $t->name ) . '"><div class="fr-banda-cluburi__rand">' . $html . '</div></nav>';
 	}
 	set_transient( $cheie, $html, $html ? HOUR_IN_SECONDS : 5 * MINUTE_IN_SECONDS );
 	return $html;
+}
+
+/**
+ * Grupele Cupei României: [ [ 'term' => grupa, 'cluburi' => [termeni club] ], … ].
+ */
+function fr_cupa_grupe( $cupa ) {
+	$out   = array();
+	$copii = get_terms( array( 'taxonomy' => 'competitie', 'parent' => $cupa->term_id, 'hide_empty' => false, 'meta_key' => 'fr_ordine', 'orderby' => 'meta_value_num' ) );
+	foreach ( is_wp_error( $copii ) ? array() : $copii as $g ) {
+		$cl = array();
+		foreach ( fr_echipe_banda( $g ) as $e ) {
+			if ( $e['club'] ) {
+				$cl[ $e['club']->term_id ] = $e['club'];
+			}
+		}
+		if ( $cl ) {
+			$out[] = array( 'term' => $g, 'cluburi' => array_values( $cl ) );
+		}
+	}
+	return $out;
+}
+
+/**
+ * Articolele din Cupa României despre anumite cluburi.
+ */
+function fr_cupa_articole( $cupa, $club_ids, $per = 6, $pagina = 1 ) {
+	return new WP_Query( array(
+		'post_type'           => 'post',
+		'posts_per_page'      => $per,
+		'paged'               => $pagina,
+		'ignore_sticky_posts' => true,
+		'no_found_rows'       => false,
+		'tax_query'           => array(
+			'relation' => 'AND',
+			array( 'taxonomy' => 'competitie', 'field' => 'term_id', 'terms' => array( $cupa->term_id ) ),
+			array( 'taxonomy' => 'club', 'field' => 'term_id', 'terms' => array_map( 'intval', $club_ids ) ),
+		),
+	) );
 }

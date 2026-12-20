@@ -686,3 +686,12 @@ h1, h2, h3 { line-height: 1.15; }
 .fr-banda-cluburi--liga { background: transparent; border: 0; margin: 14px 0 4px; }
 .fr-banda-cluburi--liga .fr-banda-cluburi__rand { padding-top: 6px; padding-bottom: 6px; }
 .fr-banda-cluburi__mono { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--fr-navy); color: var(--fr-alb); font: 700 14px var(--fr-corp); line-height: 1; }
+.fr-banda-cluburi__fara { flex: 0 0 auto; display: block; line-height: 0; padding: 2px; }
+.fr-banda-cluburi__steag { width: 40px; height: 28px; object-fit: cover; border-radius: 3px; box-shadow: 0 0 0 1px var(--fr-linie); }
+@media (min-width: 700px) {
+	.fr-banda-cluburi--2r .fr-banda-cluburi__rand { display: grid; grid-template-columns: repeat(var(--fr-coloane, 11), minmax(0, 1fr)); gap: 10px 8px; justify-items: center; overflow: visible; }
+}
+.fr-cupa-grupa { margin: 0 0 28px; }
+.fr-cupa-grupa__cluburi { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 14px; font-size: 14px; }
+.fr-cupa-grupa__cluburi a { display: inline-flex; align-items: center; gap: 6px; color: var(--fr-navy); text-decoration: none; font-weight: 600; }
+.fr-cupa-grupa__cluburi img { object-fit: contain; }
