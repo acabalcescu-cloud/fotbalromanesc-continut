@@ -418,7 +418,7 @@ function fr_banda_competitie( $t ) {
 	if ( ! $t instanceof WP_Term ) {
 		return '';
 	}
-	$cheie = 'fr_banda_comp_' . $t->term_id;
+	$cheie = 'fr_banda_comp_' . FR_VERSIUNE . '_' . $t->term_id;
 	$html  = get_transient( $cheie );
 	if ( false !== $html ) {
 		return $html;
@@ -445,6 +445,9 @@ function fr_banda_competitie( $t ) {
 			$html .= '<span class="fr-banda-cluburi__fara" title="' . esc_attr( $e['nume'] ) . '">' . $in . '</span>';
 		}
 		$n++;
+	}
+	if ( $html && $n > 40 ) { // părinte cu zeci de cluburi (Liga 3): banda rămâne pe seriile ei
+		$html = '';
 	}
 	if ( $html ) {
 		$clasa = $n >= 16 ? ' fr-banda-cluburi--2r' : '';
