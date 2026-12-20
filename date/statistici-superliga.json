@@ -1,32 +1,32 @@
 {
- "actualizat": "2026-12-20T17:40+02:00",
- "meciuri_analizate": 156,
+ "actualizat": "2026-12-20T23:40+02:00",
+ "meciuri_analizate": 158,
  "total": {
-  "meciuri": 156,
-  "goluri": 413,
+  "meciuri": 158,
+  "goluri": 421,
   "gazde": 78,
   "egaluri": 38,
-  "oaspeti": 40,
+  "oaspeti": 42,
   "zero_zero": 13,
-  "autogoluri": 5,
-  "galbene": 696,
-  "penaltiuri_marcate": 38,
+  "autogoluri": 6,
+  "galbene": 706,
+  "penaltiuri_marcate": 39,
   "rosii_directe": 22,
   "goluri_prelungiri_final": 25,
-  "penaltiuri_ratate": 9,
+  "penaltiuri_ratate": 10,
   "rosii_2galbene": 22
  },
  "goluri_pe_interval": [
   44,
-  71,
-  54,
-  83,
-  68,
-  88
+  72,
+  55,
+  86,
+  69,
+  89
  ],
  "goluri_pe_repriza": [
-  183,
-  225
+  186,
+  229
  ],
  "cel_mai_mare_scor": {
   "meci": "CFR Cluj 5-0 FC Voluntari",
@@ -38,6 +38,12 @@
  },
  "golgheteri": [
   {
+   "nume": "J. Lukić",
+   "echipa": "Universitatea Cluj",
+   "valoare": 11,
+   "penaltiuri": 0
+  },
+  {
    "nume": "S. Elisor",
    "echipa": "CS Universitatea Craiova",
    "valoare": 10,
@@ -48,12 +54,6 @@
    "echipa": "FC Rapid 1923",
    "valoare": 9,
    "penaltiuri": 2
-  },
-  {
-   "nume": "J. Lukić",
-   "echipa": "Universitatea Cluj",
-   "valoare": 9,
-   "penaltiuri": 0
   },
   {
    "nume": "A. Cordea",
@@ -122,10 +122,22 @@
    "penaltiuri": 2
   },
   {
+   "nume": "C. Cîrjan",
+   "echipa": "Dinamo Bucuresti",
+   "valoare": 5,
+   "penaltiuri": 3
+  },
+  {
    "nume": "D. Nlundulu",
    "echipa": "Petrolul Ploiesti",
    "valoare": 5,
    "penaltiuri": 2
+  },
+  {
+   "nume": "H. Abdallah",
+   "echipa": "UTA Arad",
+   "valoare": 5,
+   "penaltiuri": 1
   },
   {
    "nume": "M. Coman",
@@ -144,18 +156,6 @@
    "echipa": "Otelul Galati",
    "valoare": 5,
    "penaltiuri": 3
-  },
-  {
-   "nume": "S. Mailat",
-   "echipa": "Botosani",
-   "valoare": 5,
-   "penaltiuri": 3
-  },
-  {
-   "nume": "S. Nsimba",
-   "echipa": "CS Universitatea Craiova",
-   "valoare": 5,
-   "penaltiuri": 1
   }
  ],
  "pasatori": [
@@ -318,8 +318,8 @@
    "penaltiuri": 0
   },
   {
-   "nume": "D. Codrea",
-   "echipa": "Universitatea Cluj",
+   "nume": "C. Grameni",
+   "echipa": "FC Rapid 1923",
    "valoare": 5,
    "penaltiuri": 0
   }
@@ -496,33 +496,34 @@
    "penaltiuri_ratate": 1
   },
   "UTA Arad": {
-   "meciuri": 19,
-   "goluri_date": 21,
-   "goluri_primite": 29,
+   "meciuri": 20,
+   "goluri_date": 23,
+   "goluri_primite": 32,
    "fara_gol_primit": 6,
    "fara_gol_marcat": 8,
    "deplasare_puncte": 7,
    "deplasare_meciuri": 10,
-   "galbene": 44,
+   "galbene": 48,
    "acasa_puncte": 15,
-   "acasa_meciuri": 9,
+   "acasa_meciuri": 10,
    "rosii_directe": 1,
    "rosii_2galbene": 1,
    "penaltiuri_marcate": 1
   },
   "Universitatea Cluj": {
-   "meciuri": 19,
-   "goluri_date": 35,
-   "goluri_primite": 24,
+   "meciuri": 20,
+   "goluri_date": 38,
+   "goluri_primite": 26,
    "fara_gol_primit": 6,
    "fara_gol_marcat": 4,
    "acasa_puncte": 19,
    "acasa_meciuri": 10,
-   "galbene": 48,
-   "deplasare_puncte": 16,
-   "deplasare_meciuri": 9,
+   "galbene": 50,
+   "deplasare_puncte": 19,
+   "deplasare_meciuri": 10,
    "penaltiuri_marcate": 5,
-   "rosii_directe": 3
+   "rosii_directe": 3,
+   "penaltiuri_ratate": 1
   },
   "FCV Farul Constanta": {
    "meciuri": 20,
@@ -553,17 +554,17 @@
    "rosii_2galbene": 3
   },
   "Dinamo Bucuresti": {
-   "meciuri": 19,
-   "goluri_date": 38,
-   "goluri_primite": 15,
+   "meciuri": 20,
+   "goluri_date": 39,
+   "goluri_primite": 17,
    "fara_gol_primit": 8,
    "fara_gol_marcat": 2,
    "deplasare_puncte": 15,
    "deplasare_meciuri": 10,
-   "galbene": 47,
+   "galbene": 48,
    "acasa_puncte": 24,
-   "acasa_meciuri": 9,
-   "penaltiuri_marcate": 4,
+   "acasa_meciuri": 10,
+   "penaltiuri_marcate": 5,
    "rosii_2galbene": 2,
    "penaltiuri_ratate": 1
   },
@@ -597,16 +598,16 @@
    "rosii_2galbene": 3
   },
   "FC Rapid 1923": {
-   "meciuri": 19,
-   "goluri_date": 35,
-   "goluri_primite": 17,
+   "meciuri": 20,
+   "goluri_date": 37,
+   "goluri_primite": 18,
    "fara_gol_primit": 8,
    "fara_gol_marcat": 2,
    "acasa_puncte": 23,
    "acasa_meciuri": 10,
-   "galbene": 45,
-   "deplasare_puncte": 18,
-   "deplasare_meciuri": 9,
+   "galbene": 48,
+   "deplasare_puncte": 21,
+   "deplasare_meciuri": 10,
    "rosii_directe": 2,
    "penaltiuri_marcate": 2
   },
@@ -669,6 +670,13 @@
    "penaltiuri": 1
   },
   {
+   "nume": "R.G. Vidican",
+   "meciuri": 9,
+   "galbene": 57,
+   "rosii": 4,
+   "penaltiuri": 3
+  },
+  {
    "nume": "S. Kovacs",
    "meciuri": 9,
    "galbene": 42,
@@ -690,13 +698,6 @@
    "penaltiuri": 2
   },
   {
-   "nume": "R.G. Vidican",
-   "meciuri": 8,
-   "galbene": 53,
-   "rosii": 4,
-   "penaltiuri": 2
-  },
-  {
    "nume": "Andrei Chivulete",
    "meciuri": 7,
    "galbene": 34,
@@ -708,6 +709,13 @@
    "meciuri": 7,
    "galbene": 33,
    "rosii": 2,
+   "penaltiuri": 1
+  },
+  {
+   "nume": "Viorel Flueran",
+   "meciuri": 7,
+   "galbene": 23,
+   "rosii": 0,
    "penaltiuri": 1
   },
   {
@@ -723,13 +731,6 @@
    "galbene": 34,
    "rosii": 7,
    "penaltiuri": 4
-  },
-  {
-   "nume": "Viorel Flueran",
-   "meciuri": 6,
-   "galbene": 17,
-   "rosii": 0,
-   "penaltiuri": 0
   },
   {
    "nume": "Horia Gabriel Mladinovici",
@@ -892,7 +893,7 @@
   "UTA Arad": {
    "nume": "Arena Francisc Neuman",
    "oras": "Arad",
-   "meciuri": 9,
+   "meciuri": 10,
    "total": 50410,
    "cu_date": 9,
    "max": 10342,
@@ -919,7 +920,7 @@
   "Dinamo Bucuresti": {
    "nume": "Arena Nationala",
    "oras": "Bucureşti",
-   "meciuri": 9,
+   "meciuri": 10,
    "total": 68883,
    "cu_date": 9,
    "max": 14779,
