@@ -1,5 +1,9 @@
 {
  "articole": [
+  "articole/2026-12-21-stire-universitatea-craiova-lider-pauza-iarna-coelho-baiaram-lot-valoros.json",
+  "articole/2026-12-21-stire-otelul-duarte-ciobanu-dupa-craiova-restante-salarii-craciun.json",
+  "articole/2026-12-18-stire-universitatea-cluj-nistor-bergodi-plecare-poli-timisoara.json",
+  "articole/2026-12-18-stire-fc-arges-sierra-sadriu-prelungiri-2029.json",
   "articole/2026-12-21-cs-universitatea-craiova-otelul-galati.json",
   "articole/2026-12-21-stire-slobozia-tas-licenta-superliga-respins-apel.json",
   "articole/2026-12-21-stire-dinamo-bellaarouch-doua-luni-codrut-sandu-revine-corvinul.json",
@@ -51,8 +55,6 @@
   "articole/2026-12-18-fcv-farul-constanta-acs-champions-fc-arges.json",
   "articole/2026-12-18-stire-frf-lpf-conflict-cfr-cluj-depunctare-justitie-civila.json",
   "articole/2026-12-18-stire-otelul-mihai-stoica-refuza-oferta-galati.json",
-  "articole/2026-12-18-stire-universitatea-cluj-nistor-bergodi-plecare-poli-timisoara.json",
-  "articole/2026-12-18-stire-fc-arges-sierra-sadriu-prelungiri-2029.json",
   "articole/2026-12-18-stire-fcsb-radunovic-contract-becali-botosani.json",
   "articole/2026-12-18-stire-cfr-cluj-cordea-yunnan-yukun-china-varga-milion.json",
   "articole/2026-12-18-stire-cfr-cluj-corvinul-drazic-gripa-ultimul-meci-an.json",
@@ -597,10 +599,7 @@
   "articole/2026-09-10-nationala-feminin-wu17-romania-moldova-doua-victorii.json",
   "articole/2026-09-06-nationala-hagi-lot-preliminar-48-jucatori.json",
   "articole/2026-10-26-fc-metaloglobus-bucuresti-ramnicu-valcea.json",
-  "articole/2026-10-25-comunal-selimbar-asa-targu-mures.json",
-  "articole/2026-10-25-cs-afumati-steaua-bucuresti.json",
-  "articole/2026-10-25-chindia-targoviste-csm-olimpia-satu-mare.json",
-  "articole/2026-10-24-asu-politehnica-timisoara-fc-bacau.json"
+  "articole/2026-10-25-comunal-selimbar-asa-targu-mures.json"
  ],
  "actualizate": [
   "articole/2026-11-20-stire-fc-botosani-marius-croitoru-demis.json",
