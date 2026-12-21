@@ -1,15 +1,15 @@
 {
- "actualizat": "2026-12-21T17:40+02:00",
- "meciuri_analizate": 158,
+ "actualizat": "2026-12-21T23:40+02:00",
+ "meciuri_analizate": 159,
  "total": {
-  "meciuri": 158,
-  "goluri": 421,
-  "gazde": 78,
+  "meciuri": 159,
+  "goluri": 427,
+  "gazde": 79,
   "egaluri": 38,
   "oaspeti": 42,
   "zero_zero": 13,
   "autogoluri": 6,
-  "galbene": 706,
+  "galbene": 710,
   "penaltiuri_marcate": 39,
   "rosii_directe": 22,
   "goluri_prelungiri_final": 25,
@@ -20,17 +20,17 @@
   44,
   72,
   55,
-  86,
-  69,
-  89
+  89,
+  70,
+  91
  ],
  "goluri_pe_repriza": [
-  186,
-  229
+  187,
+  234
  ],
  "cel_mai_mare_scor": {
-  "meci": "CFR Cluj 5-0 FC Voluntari",
-  "data": "2026-07-27"
+  "meci": "CS Universitatea Craiova 6-0 Otelul Galati",
+  "data": "2026-12-21"
  },
  "cele_mai_multe_goluri": {
   "meci": "UTA Arad 2-6 CS Universitatea Craiova",
@@ -46,7 +46,7 @@
   {
    "nume": "S. Elisor",
    "echipa": "CS Universitatea Craiova",
-   "valoare": 10,
+   "valoare": 11,
    "penaltiuri": 0
   },
   {
@@ -122,10 +122,22 @@
    "penaltiuri": 2
   },
   {
+   "nume": "S. Nsimba",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 6,
+   "penaltiuri": 1
+  },
+  {
    "nume": "C. Cîrjan",
    "echipa": "Dinamo Bucuresti",
    "valoare": 5,
    "penaltiuri": 3
+  },
+  {
+   "nume": "D. Matei",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 5,
+   "penaltiuri": 0
   },
   {
    "nume": "D. Nlundulu",
@@ -144,18 +156,6 @@
    "echipa": "UTA Arad",
    "valoare": 5,
    "penaltiuri": 0
-  },
-  {
-   "nume": "M. Eppel",
-   "echipa": "Miercurea Ciuc",
-   "valoare": 5,
-   "penaltiuri": 0
-  },
-  {
-   "nume": "Pedro Nuno",
-   "echipa": "Otelul Galati",
-   "valoare": 5,
-   "penaltiuri": 3
   }
  ],
  "pasatori": [
@@ -172,14 +172,14 @@
    "penaltiuri": 0
   },
   {
-   "nume": "Pedro Nuno",
-   "echipa": "Otelul Galati",
-   "valoare": 7,
+   "nume": "Ș. Baiaram",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 8,
    "penaltiuri": 0
   },
   {
-   "nume": "Ș. Baiaram",
-   "echipa": "CS Universitatea Craiova",
+   "nume": "Pedro Nuno",
+   "echipa": "Otelul Galati",
    "valoare": 7,
    "penaltiuri": 0
   },
@@ -193,6 +193,12 @@
    "nume": "C. Mora",
    "echipa": "CS Universitatea Craiova",
    "valoare": 6,
+   "penaltiuri": 0
+  },
+  {
+   "nume": "D. Matei",
+   "echipa": "CS Universitatea Craiova",
+   "valoare": 5,
    "penaltiuri": 0
   },
   {
@@ -240,12 +246,6 @@
   {
    "nume": "C. Braun",
    "echipa": "CFR Cluj",
-   "valoare": 4,
-   "penaltiuri": 0
-  },
-  {
-   "nume": "D. Matei",
-   "echipa": "CS Universitatea Craiova",
    "valoare": 4,
    "penaltiuri": 0
   }
@@ -449,16 +449,16 @@
    "rosii_2galbene": 1
   },
   "Otelul Galati": {
-   "meciuri": 19,
+   "meciuri": 20,
    "goluri_date": 21,
-   "goluri_primite": 29,
+   "goluri_primite": 35,
    "fara_gol_primit": 3,
-   "fara_gol_marcat": 5,
+   "fara_gol_marcat": 6,
    "acasa_puncte": 16,
    "acasa_meciuri": 10,
    "deplasare_puncte": 3,
-   "deplasare_meciuri": 9,
-   "galbene": 42,
+   "deplasare_meciuri": 10,
+   "galbene": 44,
    "penaltiuri_ratate": 1,
    "rosii_directe": 2,
    "penaltiuri_marcate": 3,
@@ -480,14 +480,14 @@
    "penaltiuri_ratate": 1
   },
   "CS Universitatea Craiova": {
-   "meciuri": 18,
-   "goluri_date": 44,
+   "meciuri": 19,
+   "goluri_date": 50,
    "goluri_primite": 13,
-   "fara_gol_primit": 10,
+   "fara_gol_primit": 11,
    "fara_gol_marcat": 2,
-   "acasa_puncte": 24,
-   "acasa_meciuri": 9,
-   "galbene": 36,
+   "acasa_puncte": 27,
+   "acasa_meciuri": 10,
+   "galbene": 38,
    "deplasare_puncte": 18,
    "deplasare_meciuri": 9,
    "rosii_directe": 2,
@@ -754,6 +754,13 @@
    "penaltiuri": 2
   },
   {
+   "nume": "A. Chivulete",
+   "meciuri": 2,
+   "galbene": 7,
+   "rosii": 0,
+   "penaltiuri": 0
+  },
+  {
    "nume": "Florin Andrei",
    "meciuri": 2,
    "galbene": 5,
@@ -794,13 +801,6 @@
    "galbene": 9,
    "rosii": 1,
    "penaltiuri": 2
-  },
-  {
-   "nume": "A. Chivulete",
-   "meciuri": 1,
-   "galbene": 3,
-   "rosii": 0,
-   "penaltiuri": 0
   },
   {
    "nume": "Horatiu Fesnic",
@@ -848,7 +848,7 @@
   "CS Universitatea Craiova": {
    "nume": "Stadionul Ion Oblemenco",
    "oras": "Craiova",
-   "meciuri": 9,
+   "meciuri": 10,
    "total": 123667,
    "cu_date": 9,
    "max": 27696,
