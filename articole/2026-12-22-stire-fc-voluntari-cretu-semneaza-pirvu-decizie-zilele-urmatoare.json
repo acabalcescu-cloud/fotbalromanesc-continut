@@ -1,17 +1,34 @@
 {
- "id": "2026-12-22-stire-fc-voluntari-cretu-semneaza-pirvu-decizie-zilele-urmatoare",
- "titlu": "FC Voluntari: Crețu se pregătește să semneze, iar viitorul lui Pîrvu se decide în zilele următoare",
- "rezumat": "Fundașul de 37 de ani, scos de la FCSB, ar fi ales ilfovenii în fața Poli Timișoara. Președintele Bogdan Bălănescu amână decizia despre Florin Pîrvu după o analiză.",
- "competitie": "superliga",
- "cluburi": ["FC Voluntari", "FCSB"],
- "redactor": "FR31",
- "etichete": ["SuperLiga", "FC Voluntari", "Transferuri", "2026/2027"],
- "hashtaguri": ["Valentin Crețu", "Florin Pîrvu", "Bogdan Bălănescu", "FC Voluntari", "FCSB", "Poli Timișoara", "transferuri", "SuperLiga"],
- "data_publicare": "2026-12-22 14:30",
- "surse": [
-  "https://www.prosport.ro/fotbal-intern/superliga/valentin-cretu-semneaza-contract-superliga-20593797",
-  "https://www.fanatik.ro/se-pregateste-o-noua-demitere-de-antrenor-in-superliga-vom-lua-o-decizie-zilele-urmatoare-21621684",
-  "https://www.primasport.ro/se-pregateste-o-noua-demitere-de-antrenor-in-superliga-vom-face-o-analiza-si-vom-lua-decizia-23078447"
- ],
- "continut": "<p>FC Voluntari se pregătește de iarnă pe două fronturi: aduce un fundaș cu experiență și își lămurește banca tehnică. Valentin Crețu, 37 de ani, ar urma să semneze cu ilfovenii, iar președintele Bogdan Bălănescu a anunțat că viitorul lui Florin Pîrvu se va decide în zilele următoare.</p><h2>Crețu, de la FCSB la Voluntari</h2><p>Fundașul a jucat la FCSB din august 2019 și avea contract până în vara lui 2027. Și-ar fi dorit să rămână, dar a fost trecut pe lista plecărilor din această iarnă, alături de alți șase fotbaliști, printre care muntenegreanul Risto Radunovic.</p><p>Potrivit informațiilor apărute în presă, Crețu a avut discuții avansate și cu Poli Timișoara, antrenată de Dan Alexa. A ales însă Voluntariul, iar motivul principal ar fi distanța: nu voia să plece departe de București. Clubul ilfovean îl mai căutase și în vară, când Gigi Becali vorbea despre rezilierea contractului. Până acum nu există un anunț oficial al clubului.</p><h2>Pîrvu, înaintea unei zile de analiză</h2><p>Voluntari a promovat în SuperLiga cu aproape același lot și ocupă acum locul 15, cu 10 puncte. Bălănescu recunoaște că rezultatele nu sunt cele sperate.</p><p>„A fost o primă jumătate a anului bună, am promovat în SuperLiga, dar rezultatele din prima parte a sezonului nu sunt cele așteptate, chiar dezamăgitoare, dar asta e situația”, a declarat președintele pentru Fanatik. Tot el spune că echipa are nevoie de întăriri: „Acum ne trebuie întăriri și sper să o scoatem la capăt.”</p><p>Despre Florin Pîrvu nu a dat nicio garanție. „O să vedem zilele următoare ce se întâmplă și cu Florin Pîrvu. Am avut și o problemă medicală, n-am avut timp să ne vedem, dar stabilim zilele următoare. Vom avea o discuție, vom face o analiză și vom lua decizia”, a spus Bălănescu.</p><p>Președintele a subliniat și părțile bune: meciurile cu Rapid și cu Universitatea Craiova au fost, în opinia lui, reușite, iar calificarea din grupele Cupei României este „o performanță”.</p><h2>Ce urmează</h2><p>Pentru Voluntari, pauza competițională vine într-un moment tensionat: clubul trebuie să decidă ce antrenor conduce echipa în retur și să își completeze lotul. Semnătura lui Crețu ar fi prima mutare vizibilă a iernii. Dacă se confirmă, ilfovenii vor avea un fundaș cu mulți ani de SuperLiga în picioare, într-un retur în care lupta pentru evitarea retrogradării abia începe.</p>"
+  "id": "2026-12-22-stire-fc-voluntari-cretu-semneaza-pirvu-decizie-zilele-urmatoare",
+  "titlu": "FC Voluntari: Crețu se pregătește să semneze, iar viitorul lui Pîrvu se decide în zilele următoare",
+  "rezumat": "Fundașul de 37 de ani, scos de la FCSB, ar fi ales ilfovenii în fața Poli Timișoara. Președintele Bogdan Bălănescu amână decizia despre Florin Pîrvu după o analiză.",
+  "competitie": "superliga",
+  "cluburi": [
+    "FC Voluntari",
+    "FCSB"
+  ],
+  "redactor": "FR31",
+  "etichete": [
+    "SuperLiga",
+    "FC Voluntari",
+    "Transferuri",
+    "2026/2027"
+  ],
+  "hashtaguri": [
+    "Valentin Crețu",
+    "Florin Pîrvu",
+    "Bogdan Bălănescu",
+    "FC Voluntari",
+    "FCSB",
+    "Poli Timișoara",
+    "transferuri",
+    "SuperLiga"
+  ],
+  "data_publicare": "2026-12-22 14:30",
+  "surse": [
+    "https://www.prosport.ro/fotbal-intern/superliga/valentin-cretu-semneaza-contract-superliga-20593797",
+    "https://www.fanatik.ro/se-pregateste-o-noua-demitere-de-antrenor-in-superliga-vom-lua-o-decizie-zilele-urmatoare-21621684",
+    "https://www.primasport.ro/se-pregateste-o-noua-demitere-de-antrenor-in-superliga-vom-face-o-analiza-si-vom-lua-decizia-23078447"
+  ],
+  "continut": "<p>FC Voluntari se pregătește de iarnă pe două fronturi: aduce un fundaș cu experiență și își lămurește banca tehnică. Valentin Crețu, 37 de ani, ar urma să semneze cu ilfovenii, iar președintele Bogdan Bălănescu a anunțat că viitorul lui Florin Pîrvu se va decide în zilele următoare. Detaliile au fost relatate și de <em>Prima Sport</em>.</p><h2>Crețu, de la FCSB la Voluntari</h2><p>Fundașul a jucat la FCSB din august 2019 și avea contract până în vara lui 2027. Și-ar fi dorit să rămână, dar a fost trecut pe lista plecărilor din această iarnă, alături de alți șase fotbaliști, printre care muntenegreanul Risto Radunovic.</p><p>Potrivit informațiilor apărute în presă, Crețu a avut discuții avansate și cu Poli Timișoara, antrenată de Dan Alexa. A ales însă Voluntariul, iar motivul principal ar fi distanța: nu voia să plece departe de București. Clubul ilfovean îl mai căutase și în vară, când Gigi Becali vorbea despre rezilierea contractului. Până acum nu există un anunț oficial al clubului.</p><h2>Pîrvu, înaintea unei zile de analiză</h2><p>Voluntari a promovat în SuperLiga cu aproape același lot și ocupă acum locul 15, cu 10 puncte. Bălănescu recunoaște că rezultatele nu sunt cele sperate.</p><p>„A fost o primă jumătate a anului bună, am promovat în SuperLiga, dar rezultatele din prima parte a sezonului nu sunt cele așteptate, chiar dezamăgitoare, dar asta e situația”, a declarat președintele pentru Fanatik. Tot el spune că echipa are nevoie de întăriri: „Acum ne trebuie întăriri și sper să o scoatem la capăt.”</p><p>Despre Florin Pîrvu nu a dat nicio garanție. „O să vedem zilele următoare ce se întâmplă și cu Florin Pîrvu. Am avut și o problemă medicală, n-am avut timp să ne vedem, dar stabilim zilele următoare. Vom avea o discuție, vom face o analiză și vom lua decizia”, a spus Bălănescu.</p><p>Președintele a subliniat și părțile bune: meciurile cu Rapid și cu Universitatea Craiova au fost, în opinia lui, reușite, iar calificarea din grupele Cupei României este „o performanță”.</p><h2>Ce urmează</h2><p>Pentru Voluntari, pauza competițională vine într-un moment tensionat: clubul trebuie să decidă ce antrenor conduce echipa în retur și să își completeze lotul. Semnătura lui Crețu ar fi prima mutare vizibilă a iernii. Dacă se confirmă, ilfovenii vor avea un fundaș cu mulți ani de SuperLiga în picioare, într-un retur în care lupta pentru evitarea retrogradării abia începe.</p>"
 }
