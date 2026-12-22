@@ -16,6 +16,7 @@ Fotbalromanesc.ro scrie despre tot fotbalul românesc, de la SuperLiga la Liga 3
 - **Declarațiile** pot veni dintr-o singură sursă, cu citat scurt, exact și atribuit („a declarat pentru Monitorul de Neamț”).
 - **Nimic inventat**: nici minute, nici atmosferă („tribuna a vibrat”) dacă nu apare în surse.
 - **Textul e scris de la zero**: altă structură, alt unghi, alt titlu decât sursele. Nu reformulăm frază cu frază.
+- **Regulă generală (22.12.2026):** în fiecare articol numești în text, scurt și o singură dată, o sursă: cea mai puțin importantă dintre cele avute (audiență mică, ziar sau site local, nu central); dacă nu ai niciuna, alegi oricare alta. Prevalează asupra frazei de mai jos despre atribuire.
 - Fără paragraf „Surse” la final (regulă din 15.12.2026): faptele verificabile din mai multe publicații nu se atribuie în text; se atribuie, scurt, doar exclusivitățile și declarațiile apărute pe un singur site. Adresele folosite merg în câmpul `surse` din JSON.
 
 ## Cronica unui meci (Liga 2, SuperLiga)
