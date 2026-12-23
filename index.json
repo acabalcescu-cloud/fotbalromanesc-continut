@@ -1,5 +1,7 @@
 {
  "articole": [
+  "articole/2026-12-23-stire-universitatea-craiova-rotaru-socios-14-februarie-nsimba-prelungire.json",
+  "articole/2026-12-23-stire-sepsi-dioszegi-burca-ramane-obiectiv-locurile-11-12.json",
   "articole/2026-12-23-stire-fcsb-tanase-omonia-inlocuitor-kastanos-dimitriou.json",
   "articole/2026-12-23-stire-universitatea-cluj-stanciu-alba-iulia-constantea-trofeu.json",
   "articole/2026-12-23-stire-uta-arad-coman-oferta-china-300000-350000.json",
@@ -597,16 +599,7 @@
   "articole/2026-09-24-stire-laurentiu-reghecampf-antrenor-fcsb.json",
   "articole/2026-09-20-superliga-dinamo-bucuresti-farul-constanta.json",
   "articole/2026-09-19-superliga-universitatea-craiova-fcsb.json",
-  "articole/2026-09-18-superliga-rapid-bucuresti-fc-arges.json",
-  "articole/2026-10-20-asa-targu-mures-chindia-targoviste.json",
-  "articole/2026-10-18-fc-bacau-cs-gloria-bistrita.json",
-  "articole/2026-10-17-ramnicu-valcea-asu-politehnica-timisoara.json",
-  "articole/2026-10-17-steaua-bucuresti-fc-metaloglobus-bucuresti.json",
-  "articole/2026-10-17-popesti-leordeni-cs-afumati.json",
-  "articole/2026-10-17-csm-slatina-fc-unirea-2004-slobozia.json",
-  "articole/2026-10-17-csm-resita-cetatea-suceava.json",
-  "articole/2026-10-17-csm-olimpia-satu-mare-metalul-buzau.json",
-  "articole/2026-10-17-csc-dumbravita-fc-bihor-oradea.json"
+  "articole/2026-09-18-superliga-rapid-bucuresti-fc-arges.json"
  ],
  "actualizate": [
   "articole/2026-12-22-stire-dinamo-soro-semnat-pana-2029-clauza-dupa-luni-negocieri.json",
