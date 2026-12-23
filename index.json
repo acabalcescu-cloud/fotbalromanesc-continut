@@ -1,5 +1,7 @@
 {
  "articole": [
+  "articole/2026-12-23-stire-fcsb-maxim-gaziantep-sumudica-pintilii-interes.json",
+  "articole/2026-12-23-stire-superliga-programul-etapei-22-craiova-rapid-uta-fcsb.json",
   "articole/2026-12-23-stire-cfr-cluj-tas-lausanne-zavaleanu-21-zile-optimist.json",
   "articole/2026-12-23-stire-farul-ahlinvi-oferte-mls-belgia-serie-b-milion-euro.json",
   "articole/2026-12-23-stire-universitatea-cluj-cantonament-antalya-gangwon-banik-ostrava.json",
@@ -597,13 +599,7 @@
   "articole/2026-10-17-csm-slatina-fc-unirea-2004-slobozia.json",
   "articole/2026-10-17-csm-resita-cetatea-suceava.json",
   "articole/2026-10-17-csm-olimpia-satu-mare-metalul-buzau.json",
-  "articole/2026-10-17-csc-dumbravita-fc-bihor-oradea.json",
-  "articole/2026-10-17-csl-stefanesti-cs-dinamo-bucuresti.json",
-  "articole/2026-10-17-concordia-chiajna-comunal-selimbar.json",
-  "articole/2026-10-11-fc-bihor-oradea-fc-bacau.json",
-  "articole/2026-10-11-cs-afumati-csl-stefanesti.json",
-  "articole/2026-10-10-csm-resita-csm-slatina.json",
-  "articole/2026-10-10-fc-metaloglobus-bucuresti-popesti-leordeni.json"
+  "articole/2026-10-17-csc-dumbravita-fc-bihor-oradea.json"
  ],
  "actualizate": [
   "articole/2026-12-22-stire-dinamo-soro-semnat-pana-2029-clauza-dupa-luni-negocieri.json",
