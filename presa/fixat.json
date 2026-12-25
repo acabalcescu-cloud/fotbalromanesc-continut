@@ -1,20 +1,22 @@
 {
-  "id": "2026-12-24-stire-fc-botosani-iftime-politic-fcsb-nu-imprumut",
-  "subiect": "Dennis Politic, dorit de FC Botoșani: Iftime exclude împrumutul",
-  "acoperire": 12,
+  "id": "2026-12-25-stire-fcsb-becali-craciun-tanase-inca-trei-transferuri-titlu-pierdut",
+  "subiect": "Becali de Crăciun: Tănase, încă 2-3 transferuri, titlul „cam pierdut”",
+  "acoperire": 13,
   "publicatii": [
+    "adevarul.ro",
     "as.ro",
     "digisport.ro",
     "fanatik.ro",
     "golazo.ro",
     "gsp.ro",
-    "hotnews.ro",
     "iamsport.ro",
+    "orangesport.ro",
+    "primasport.ro",
     "prosport.ro",
     "sport.ro",
-    "sportpesurse.ro",
-    "spotmedia.ro"
+    "spotmedia.ro",
+    "hotnews.ro"
   ],
-  "fixat_la": "2026-12-25 09:00",
-  "pana_la": "2026-12-26 05:00"
+  "fixat_la": "2026-12-25 15:00",
+  "pana_la": "2026-12-26 11:00"
 }
