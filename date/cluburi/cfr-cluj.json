@@ -10,7 +10,9 @@
     "maps": "https://maps.google.com/?q=Stadionul+Dr.+Constantin+Radulescu+Cluj-Napoca"
   },
   "antrenor": {
-    "nume": "Post vacant (Marius Șumudică a plecat)"
+    "nume": "Sandro Perkovic",
+    "nationalitate": "Croația",
+    "varsta": 42
   },
   "lot": [
     {
@@ -266,7 +268,7 @@
     }
   ],
   "stema": "https://upload.wikimedia.org/wikipedia/ro/thumb/c/cc/CFR_Cluj.svg/250px-CFR_Cluj.svg.png",
-  "actualizat": "2026-12-19",
+  "actualizat": "2026-12-27",
   "surse": [
     "https://cfr1907.ro/",
     "https://lpf.ro/cluburi/fc-cfr-1907-cluj/5",
@@ -280,6 +282,7 @@
     "https://en.wikipedia.org/wiki/Stadionul_Dr._Constantin_Rădulescu",
     "https://www.prosport.ro/fotbal-intern/superliga/unde-va-juca-acasa-cfr-cluj-in-noul-sezon-20464631",
     "https://www.primasport.ro/sumudica-a-mai-pierdut-un-jucator-la-cfr-cluj-nu-va-mai-reveni-pana-in-iarna-22998563",
-    "https://golazo.ro/marius-sumudica-cfr-cluj-despartire-eugen-neagoe-195203"
+    "https://golazo.ro/marius-sumudica-cfr-cluj-despartire-eugen-neagoe-195203",
+    "https://www.digisport.ro/fotbal/liga-1/gata-sandro-perkovic-este-noul-antrenor-al-lui-cfr-cluj-4683377"
   ]
 }
