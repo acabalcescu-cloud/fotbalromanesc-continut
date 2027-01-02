@@ -1,5 +1,8 @@
 {
  "articole": [
+  "articole/2027-01-02-stire-sepsi-csikszereda-ungaria-sfarsit-finantare-tao-academii.json",
+  "articole/2027-01-02-stire-cfr-cluj-fcsb-fifa-solidaritate-mondialul-cluburilor-bani.json",
+  "articole/2027-01-02-stire-fcsb-cisotti-ultimele-sase-luni-contract-prelungire-amanata.json",
   "articole/2027-01-02-stire-rapid-pancu-prea-multi-jucatori-celik-genoa-jambor-talisson.json",
   "articole/2027-01-01-stire-rapid-pancu-trofeu-ori-demis-refuz-fcsb.json",
   "articole/2027-01-01-stranieri-edi-iordanescu-watford-qpr-0-1-an-nou.json",
@@ -596,19 +599,7 @@
   "articole/2026-09-26-liga3-seria1-runda6.json",
   "articole/2026-10-24-liga3-seria4-runda10.json",
   "articole/2026-10-24-liga3-seria3-runda10.json",
-  "articole/2026-10-24-liga3-seria7-runda10.json",
-  "articole/2026-10-24-liga3-seria2-runda10.json",
-  "articole/2026-10-24-liga3-seria8-runda10.json",
-  "articole/2026-10-24-liga3-seria6-runda10.json",
-  "articole/2026-10-24-liga3-seria1-runda10.json",
-  "articole/2026-10-24-liga3-seria5-runda10.json",
-  "articole/2026-10-31-liga3-seria8-runda11.json",
-  "articole/2026-10-31-liga3-seria7-runda11.json",
-  "articole/2026-10-31-liga3-seria6-runda11.json",
-  "articole/2026-10-31-liga3-seria5-runda11.json",
-  "articole/2026-10-31-liga3-seria4-runda11.json",
-  "articole/2026-10-31-liga3-seria3-runda11.json",
-  "articole/2026-10-31-liga3-seria2-runda11.json"
+  "articole/2026-10-24-liga3-seria7-runda10.json"
  ],
  "actualizate": [
   "articole/2026-12-22-stire-dinamo-soro-semnat-pana-2029-clauza-dupa-luni-negocieri.json",
